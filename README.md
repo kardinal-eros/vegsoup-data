@@ -188,7 +188,7 @@ We don't estimate the cover of any sub-strata in the terrestrial herb layer (upp
 > `litter` cover of litter  
 > `rock` cover of rocks  
 > `bare` cover of bare soil  
-> `soil` cover of debris  
+> `stones` cover of debris  
 > `water` cover of free water  
 
 *Height of vegetation*
