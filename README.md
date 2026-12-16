@@ -154,7 +154,7 @@ We supply the stratum/layer notation as defined in Mucina et al. 2000 (E₀, E�
 
 *Cover of tree layer* in % (***E₃***)
 
-> `htl` cover of *tree* layer (***E₃***)  
+> `tcov` cover of *tree* layer (***E₃***)  
 > `t1cov` cover of *canopy* layer (***E₃ γ***)  
 > `t2cov` cover of *sub-canopy* layer (***E₃ β***)  
 > `t3cov` cover of *lower tree layer* layer (***E₃ α***)  
@@ -222,7 +222,7 @@ The height of the cryptogam layer (***E₀***) is not estimated/measured.
 > `comment` optional notes  
 > `geology` type of (bed-)rock  
 > `hydrology` water regime  
-> `soil` type and/or texture of the soil  
+> `soiltype` type and/or texture of the soil  
 
 References
 ==========
