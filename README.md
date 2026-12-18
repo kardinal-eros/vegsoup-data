@@ -123,11 +123,14 @@ Principal standards of the phytosociological relevé follow the notation of Muci
 > `plot` designation of sample plot (relevé)  
 > `date` date of sampling (ISO 8601, yyyy-mm-dd)  
 > `observer` name(s) of the author(s) of the relevé  
-> `alliance` provisional classification into syntaxon  
+> `alliance.code` code of the alliance in the EuroVegChecklist version 4 (EVC code, e.g. `MOL-01A`)  
+> `alliance` provisional classification into an alliance, name with author citation as in EuroVegChecklist version 4 (e.g. `Arrhenatherion elatioris Koch 1926`)  
 > `association` optional  
 > `plsx` edge length of plot, parallel to the hillside  
 > `plsy` edge length of plot, orthogonal to a hillside  
 > `plras` radius of a circular plot  
+
+Alliance names and codes follow the EuroVegChecklist version 4 ([FloraVeg.EU](https://floraveg.eu/download/)). The alliances occurring in Austria are listed in [`evc1 alliances austria.csv`](https://github.com/kardinal-eros/vegsoup-standards/tree/master/vegetation%20of%20europe) of the vegsoup-standards repository. Both columns are taken from there (`evc.code` and `alliance.author`). Lower ranks such as suballiances are not used in `alliance`.
 
 **Geographic data**  
 
