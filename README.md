@@ -123,11 +123,14 @@ Principal standards of the phytosociological relevé follow the notation of Muci
 > `plot` designation of sample plot (relevé)  
 > `date` date of sampling (ISO 8601, yyyy-mm-dd)  
 > `observer` name(s) of the author(s) of the relevé  
-> `alliance` provisional classification into syntaxon  
+> `alliance.code` code of the alliance in the EuroVegChecklist version 4 (EVC code, e.g. `MOL-01A`)  
+> `alliance` provisional classification into an alliance, name with author citation as in EuroVegChecklist version 4 (e.g. `Arrhenatherion elatioris Koch 1926`)  
 > `association` optional  
 > `plsx` edge length of plot, parallel to the hillside  
 > `plsy` edge length of plot, orthogonal to a hillside  
 > `plras` radius of a circular plot  
+
+Alliance names and codes follow the EuroVegChecklist version 4 ([FloraVeg.EU](https://floraveg.eu/download/)). The alliances occurring in Austria are listed in [`evc1 alliances austria.csv`](https://github.com/kardinal-eros/vegsoup-standards/tree/master/vegetation%20of%20europe) of the vegsoup-standards repository. Both columns are taken from there (`evc.code` and `alliance.author`). Lower ranks such as suballiances are not used in `alliance`.
 
 **Geographic data**  
 
@@ -154,7 +157,7 @@ We supply the stratum/layer notation as defined in Mucina et al. 2000 (E₀, E�
 
 *Cover of tree layer* in % (***E₃***)
 
-> `htl` cover of *tree* layer (***E₃***)  
+> `tcov` cover of *tree* layer (***E₃***)  
 > `t1cov` cover of *canopy* layer (***E₃ γ***)  
 > `t2cov` cover of *sub-canopy* layer (***E₃ β***)  
 > `t3cov` cover of *lower tree layer* layer (***E₃ α***)  
@@ -188,7 +191,7 @@ We don't estimate the cover of any sub-strata in the terrestrial herb layer (upp
 > `litter` cover of litter  
 > `rock` cover of rocks  
 > `bare` cover of bare soil  
-> `soil` cover of debris  
+> `stones` cover of debris  
 > `water` cover of free water  
 
 *Height of vegetation*
@@ -222,7 +225,7 @@ The height of the cryptogam layer (***E₀***) is not estimated/measured.
 > `comment` optional notes  
 > `geology` type of (bed-)rock  
 > `hydrology` water regime  
-> `soil` type and/or texture of the soil  
+> `soiltype` type and/or texture of the soil  
 
 References
 ==========
