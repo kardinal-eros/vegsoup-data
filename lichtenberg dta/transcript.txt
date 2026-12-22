@@ -1,0 +1,62 @@
+BEGIN HEAD
+plot                                       sss
+                                           aaa
+                                           lll
+                                           bbb
+                                           000
+                                           123
+richness                                   222
+                                           799
+                                              
+END HEAD
+BEGIN TABLE
+Alchemilla monticola                    hl +r.
+Alopecurus pratensis                       21+
+Anthoxanthum odoratum s.str.               222
+Bellis perennis                            1+.
+Carex brizoides                            1.+
+Carex leporina                             2.2
+Carex pallescens                           1..
+Festuca pratensis s.str.                   121
+Festuca rubra ssp. rubra                   221
+Homalotrichon pubescens ssp. pubescens     1.1
+Juncus filiformis                          2.3
+Leontodon hispidus ssp. hispidus           r..
+Lychnis flos-cuculi                        ++2
+Myosotis scorpioides ssp. scorpioides      1.+
+Phleum pratense s.str.                     1..
+Plantago lanceolata                        221
+Poa pratensis                              11.
+Ranunculus acris ssp. acris                222
+Ranunculus repens                          +1.
+Rhinanthus minor                           2+.
+Rumex acetosa                              +1+
+Stellaria graminea                         1..
+Taraxacum sect. Ruderalia                  +1.
+Trifolium pratense ssp. pratense           +1.
+Trisetum flavescens ssp. flavescens        121
+Veronica arvensis                          +..
+Veronica chamaedrys ssp. chamaedrys        r2+
+Achillea millefolium agg.                  .2.
+Agrostis capillaris                        .11
+Arrhenatherum elatius                      .1.
+Cerastium holosteoides                     .1.
+Dactylis glomerata ssp. glomerata          .1.
+Leucanthemum ircutianum                    .r.
+Lolium perenne                             .1.
+Pimpinella major var. major                .12
+Poa trivialis                              .2.
+Prunella vulgaris                          .++
+Trifolium repens ssp. repens               .+.
+Vicia cracca s.str.                        .++
+Angelica sylvestris ssp. sylvestris        ..1
+Carex elata ssp. elata                     ..2
+Carex nigra                                ..1
+Carex panicea                              ..1
+Filipendula ulmaria                        ..+
+Geum rivale                                ..r
+Molinia caerulea s.str.                    ..+
+Potentilla erecta                          ..r
+Ranunculus auricomus agg.                  ..1
+Vicia sepium                               ..r
+END TABLE
