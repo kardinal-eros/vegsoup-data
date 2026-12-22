@@ -1,45 +1,112 @@
 BEGIN HEAD
-plot                                           uu
-                                               ii
-                                               00
-                                               12
-richness                                       22
-                                               26
-                                                 
+plot                                              uuuuuuuu
+                                                  iiiiiiii
+                                                  00000000
+                                                  12345678
+richness                                          22464442
+                                                  26838497
+                                                          
 END HEAD
 BEGIN TABLE
-Achillea millefolium agg.                   hl r1
-Agrostis capillaris                            r2
-Arenaria serpyllifolia s.str.                  1.
-Brachypodium pinnatum s.str.                   23
-Briza media                                    +2
-Calamagrostis epigejos                         r+
-Dactylis glomerata ssp. glomerata              r.
-Draba verna s.str.                             r.
-Euphorbia cyparissias                          11
-Festuca nigrescens                             11
-Galium album s.str.                            ++
-Hieracium pilosella                            11
-Knautia arvensis ssp. arvensis                 ++
-Leontodon hispidus ssp. hispidus               4.
-Lotus corniculatus s.str.                      r.
-Ononis repens ssp. procurrens                  11
-Pinus sylvestris                               +.
-Plantago lanceolata                            r.
-Polygala comosa                                rr
-Prunella vulgaris                              r.
-Sanguisorba minor ssp. minor                   1+
-Thymus pulegioides ssp. pulegioides            21
-Campanula patula ssp. patula                   .+
-Campanula rapunculoides ssp. rapunculoides     .1
-Campanula rotundifolia s.str.                  .+
-Carex caryophyllea                             .2
-Centaurea jacea ssp. jacea                     .1
-Clinopodium vulgare ssp. vulgare               .1
-Hypericum perforatum                           .r
-Leucanthemum ircutianum                        .1
-Medicago falcata                               .1
-Silene nutans ssp. nutans                      .1
-Teucrium chamaedrys ssp. chamaedrys            .+
-Trifolium medium ssp. medium                   .2
+Achillea millefolium agg.                      hl r1+.2222
+Agrostis capillaris                               r222111.
+Arenaria serpyllifolia s.str.                     1.....++
+Brachypodium pinnatum s.str.                      23..2221
+Briza media                                       +2122221
+Calamagrostis epigejos                            r+.+.r+2
+Dactylis glomerata ssp. glomerata                 r..+..+.
+Draba verna s.str.                                r.......
+Euphorbia cyparissias                             11..+121
+Festuca nigrescens                                11+.1+2.
+Galium album s.str.                               ++.+++++
+Hieracium pilosella                               11rr+r..
+Knautia arvensis ssp. arvensis                    +++++111
+Leontodon hispidus ssp. hispidus                  4.222222
+Lotus corniculatus s.str.                         r.12221+
+Ononis repens ssp. procurrens                     11..11+r
+Pinus sylvestris                                  +.......
+Plantago lanceolata                               r.11+1.1
+Polygala comosa                                   rr..2222
+Prunella vulgaris                                 r...++..
+Sanguisorba minor ssp. minor                      1++++11+
+Thymus pulegioides ssp. pulegioides               21..3322
+Campanula patula ssp. patula                      .+r11++.
+Campanula rapunculoides ssp. rapunculoides        .1..11..
+Campanula rotundifolia s.str.                     .+......
+Carex caryophyllea                                .2.....r
+Centaurea jacea ssp. jacea                        .111111+
+Clinopodium vulgare ssp. vulgare                  .1......
+Hypericum perforatum                              .r...r+.
+Leucanthemum ircutianum                           .1222.2.
+Medicago falcata                                  .1...+..
+Silene nutans ssp. nutans                         .1.11+.+
+Teucrium chamaedrys ssp. chamaedrys               .+......
+Trifolium medium ssp. medium                      .21.2121
+Aegopodium podagraria                             ..rr....
+Anthoxanthum odoratum s.str.                      ..+1+11.
+Arrhenatherum elatius                             ..+1+122
+Bromus erectus                                    ..r1r...
+Calystegia sepium s.str.                          ..+r....
+Carex acutiformis                                 ..1.....
+Carex hirta                                       ..2+....
+Crepis biennis                                    ..2+r...
+Daucus carota ssp. carota                         ..+1111.
+Dianthus carthusianorum ssp. carthusianorum       ..121+..
+Equisetum arvense                                 ..r.....
+Erigeron annuus ssp. annuus                       ..++2.21
+Festuca pratensis s.str.                          ..1+....
+Festuca rubra ssp. rubra                          ..2.....
+Festuca stricta ssp. trachyphylla                 ..+r..r.
+Holcus lanatus                                    ..11111.
+Lathyrus pratensis ssp. pratensis                 ..++.+..
+Lychnis flos-cuculi                               ..r+....
+Lysimachia vulgaris                               ..r+r...
+Medicago lupulina                                 ..11+.++
+Origanum vulgare ssp. vulgare                     ..+2....
+Potentilla anserina                               ..++....
+Potentilla reptans                                ..1+..r.
+Ranunculus acris ssp. acris                       ..++....
+Rhinanthus alectorolophus ssp. alectorolophus     ..542+++
+Rhinanthus minor                                  ..r.r11.
+Rumex obtusifolius ssp. obtusifolius              ..r.....
+Scabiosa columbaria s.str.                        ..++..+.
+Solidago gigantea ssp. serotina                   ..+rr...
+Taraxacum sect. Ruderalia                         ..+r.r..
+Trifolium pratense ssp. pratense                  ..11+.+.
+Trifolium repens ssp. repens                      ..++....
+Trisetum flavescens ssp. flavescens               ..12..1.
+Vicia cracca s.str.                               ..++....
+Arabis hirsuta s.str.                             ...r....
+Armoracia rusticana                               ...+....
+Artemisia vulgaris                                ...+....
+Centaurea scabiosa ssp. scabiosa                  ...r1r..
+Cirsium arvense                                   ...+....
+Cynosurus cristatus                               ...+....
+Festuca rubra                                     ...12222
+Homalotrichon pubescens ssp. pubescens            ...11.1.
+Melilotus albus                                   ...r....
+Poa angustifolia                                  ...+++11
+Poa pratensis                                     ...+.++.
+Rhinanthus serotinus s.str.                       ...11.+.
+Rubus sect. Rubus                                 ...1r.r.
+Rumex obtusifolius s.lat.                         ...r....
+Salvia pratensis ssp. pratensis                   ...r....
+Stellaria graminea                                ...+....
+Symphyotrichum novi-belgii                        ...r....
+Symphytum officinale                              ...r....
+Verbascum nigrum                                  ...r....
+Cerastium holosteoides                            ....+++.
+Pimpinella major var. major                       ....+...
+Verbascum thapsus s.str.                          ....r.r.
+Veronica chamaedrys ssp. chamaedrys               ....++..
+Viola hirta                                       ....+...
+Agrostis gigantea                                 .....+1.
+Hieracium piloselloides s.str.                    .....+1.
+Luzula campestris s.str.                          .....r..
+Orobanche alba                                    .....r..
+Agrimonia eupatoria                               ......r.
+Eupatorium cannabinum                             ......r.
+Heracleum sphondylium ssp. sphondylium            ......r.
+Orobanche caryophyllacea                          ......r+
+Populus tremula                                   .......1
 END TABLE

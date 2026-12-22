@@ -1,3 +1,9 @@
 plot,cov,t1cov,t2cov,scov,hcov,mcov,htl1,htl2,hsl1,hhl1,hhl2,plsx,plsy,plrad,expo,slope,rock,bare,stones,date,latitude,longitude,accuracy,marks,comment,alliance.code,alliance,association,soil,location,observer
 ui01,95,0,0,0,85,10,0,0,0,"0,15","0,05",16,16,,E,7,0,5,0,2021-08-01,48.084216,13.095989,10,not marked,,FES-01A,Bromion erecti Koch 1926,unclassified,,S Unterirnprechting,J. Pleyer
 ui02,100,0,0,0,98,2,0,0,0,"0,2","0,05",2,8,,E,5,0,0,0,2021-08-01,48.083892,13.096458,10,not marked,,FES-01A,Bromion erecti Koch 1926,unclassified,,S Unterirnprechting,J. Pleyer
+ui03,99,0,0,0,97,7,0,0,0,"0,65","0,4",4,4,,NNE,3,0,0,0,2025-06-11,48.083787,13.096691,5,not marked,,FES-01A,Bromion erecti Koch 1926,unclassified,,S Unterirnprechting,R. Kaiser
+ui04,93,0,0,0,93,15,0,0,0,"0,8","0,4",4,4,,S,1,0,0,0,2025-06-11,48.083829,13.096380,5,not marked,,FES-01A,Bromion erecti Koch 1926,unclassified,,S Unterirnprechting,R. Kaiser
+ui05,97,0,0,0,85,80,0,0,0,"0,9","0,2",4,4,,SSW,3,0,0,0,2025-06-11,48.083929,13.096059,5,not marked,,FES-01A,Bromion erecti Koch 1926,unclassified,,S Unterirnprechting,R. Kaiser
+ui06,99,0,0,0,80,85,0,0,0,"0,6","0,15",4,4,,WSW,3,0,0,0,2025-06-11,48.084049,13.095733,5,not marked,,FES-01A,Bromion erecti Koch 1926,unclassified,,S Unterirnprechting,R. Kaiser
+ui07,97,0,0,0,85,80,0,0,0,"0,8","0,2",4,4,,WSW,1,0,0,0,2025-06-11,48.084064,13.095921,5,not marked,,FES-01A,Bromion erecti Koch 1926,unclassified,,S Unterirnprechting,R. Kaiser
+ui08,99,0,0,0,60,95,0,0,0,"0,5","0,1",4,4,,NE,1,0,0,0,2025-06-11,48.084088,13.096087,5,not marked,,FES-01A,Bromion erecti Koch 1926,unclassified,,S Unterirnprechting,R. Kaiser
