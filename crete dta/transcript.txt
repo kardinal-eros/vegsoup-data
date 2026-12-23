@@ -3,6 +3,9 @@ plot                                                   ccccccccccccccccccccccccc
                                                        rrrrrrrrrrrrrrrrrrrrrrrrrrr
                                                        000000000111111111122222222
                                                        123456789012345678901234567
+accuracy                                               111111111111111111111111111
+                                                       000000000000000000000000000
+                                                                                  
 cov                                                              1           1    
                                                        136695199902789796374801899
                                                        555000000005055000005005000
@@ -18,14 +21,6 @@ hhl2                                                                         1
                                                               832338 776 331163245
                                                        378334500500050505005505500
                                                                                   
-hsl1                                                                   0          
-                                                       NNNNNNN7NNNNNNNN.11N23N4NN2
-                                                       AAAAAAA0AAAAAAAA500A00A0AA0
-                                                                                  
-hsl2                                                          1            21     
-                                                       NNNNNNN0NNNNNNNN 25N22N5NN6
-                                                       AAAAAAA0AAAAAAAA150A00A0AA0
-                                                                                  
 ink                                                           1         1812     2
                                                        000500000000000000500005305
                                                                                   
@@ -40,17 +35,22 @@ plsy                                                                0
                                                                     .             
                                                        111111152222252222222222222
                                                                                   
+stones                                                  11     1        3NN4 N3   
+                                                       255555310530005130AA53A0235
+                                                                                  
+hsl1                                                                   0          
+                                                       NNNNNNN7NNNNNNNN.11N23N4NN2
+                                                       AAAAAAA0AAAAAAAA500A00A0AA0
+                                                                                  
+hsl2                                                          1            21     
+                                                       NNNNNNN0NNNNNNNN 25N22N5NN6
+                                                       AAAAAAA0AAAAAAAA150A00A0AA0
+                                                                                  
 rock                                                   NNNNNNN1NNNNN1NNN17NNNNNNN 
                                                        AAAAAAA0AAAAA5AAA00AAAAAAA5
                                                                                   
 scov                                                   NNNNNNN4NNNNNNNN251N21N NN1
                                                        AAAAAAA0AAAAAAAA550A05A5AA5
-                                                                                  
-stones                                                  11     1        3NN4 N3   
-                                                       255555310530005130AA53A0235
-                                                                                  
-accuracy                                               111111111111111111111111111
-                                                       000000000000000000000000000
                                                                                   
 richness                                               111221 544512 44631434 1314
                                                        526169901212042263255822488
