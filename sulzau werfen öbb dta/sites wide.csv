@@ -1,5 +1,5 @@
 plot,cov,t1cov,t2cov,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,stones,date,latitude,longitude,accuracy,type,alliance.code,alliance,association,soil,comment,location,observer
-szwf01,93,0,0,0,93,15,0,0,0,"1,1","0,3",4,4,F,0,0,7,0,2023-05-30,47.496064,13.178313,5,meadow,MOL-01A,Arrhenatherion elatioris Luquet 1926,,,,,T. Eberl & R. Kaiser
+szwf01,93,0,0,0,93,15,0,0,0,"1,1","0,3",4,4,F,0,0,7,0,2023-05-30,47.496064,13.178313,5,meadow,MOL-01A,Arrhenatherion elatioris Koch 1926,,,,,T. Eberl & R. Kaiser
 szwf02,93,0,0,0,93,3,0,0,0,"1,1","0,3",4,4,F,0,0,8,0,2023-05-30,47.509351,13.171522,5,meadow,FES-01A,Bromion erecti Koch 1926,,,,,T. Eberl & R. Kaiser
 szwf03,99,0,0,0,85,80,0,0,0,"0,5","0,15",4,4,W,43,0,1,0,2023-05-30,47.524584,13.168000,5,meadow,FES-01A,Bromion erecti Koch 1926,,,,,T. Eberl & R. Kaiser
 szwf04,97,0,0,0,95,93,0,0,0,"0,75","0,25",4,4,W,40,0,3,0,2023-05-30,47.523885,13.167915,5,meadow,FES-01A,Bromion erecti Koch 1926,,,,,T. Eberl & R. Kaiser
