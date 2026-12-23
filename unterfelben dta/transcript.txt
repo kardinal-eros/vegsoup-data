@@ -8,8 +8,8 @@ richness                                                     11
                                                                
 END HEAD
 BEGIN TABLE
-Asplenium × poscharskyanum (=A. adulterinum × A. viride)  hl r.
-Asplenium adulterinum                                        1.
+Asplenium adulterinum                                     hl 1.
+Asplenium × poscharskyanum (=A. adulterinum × A. viride)     r.
 Asplenium viride                                             r+
 Athyrium filix-femina                                        r.
 Avenella flexuosa                                            +.

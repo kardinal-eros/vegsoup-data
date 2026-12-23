@@ -73,7 +73,7 @@ aspe neil          @hl . . 2 1 . . . . . + + 2 + 1 . . 1 . . . .
 leon hisp hyos     @hl . . . . . . . . . . . r + + . + . . + + .
 lina alpi alpi     @hl . . . . . . 1 1 1 . . . . . . . . . . . .
 aden alpi          @hl . . . + . . . . . . . . . . . . . + . . .
-aëth saxa          @hl . . . . . . . . . . . . r r . . . . . . .
+aeth saxa          @hl . . . . . . . . . . . . r r . . . . . . .
 gali meli          @hl . . . . . . + . + . . . . . . . . . . . .
 sedu atra atra     @hl . . . . . + . . . . . . . . . + . . . . .
 

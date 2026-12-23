@@ -35,6 +35,128 @@ replace `fest rubr` with `fest rubr slat` and delete from reference list
 > ./schleißheim dta
 > ./windsfeld dta
 
+abbreviations are pure ASCII, hybrids are written without `×` and follow the same rule as other taxa
+
+rename `acon ×plat` (*Aconitum × platanifolium*) to `acon plat`
+
+> ./frey1995  
+
+rename `aëth saxa` (*Aëthionema saxatile*) to `aeth saxa`
+
+> ./amann2019  
+> ./greimler1992  
+> ./talus slopes dta  
+
+rename `ajug ×hyb` (*Ajuga × hybrida (=A. genevensis × reptans)*) to `ajug hybr`
+
+> ./golling dta  
+
+rename `aspl ×alt` (*Asplenium × alternifolium nsubsp. alternifolium (= A. septentrionale ssp. septentrionale × A. trichomanes ssp. trichomanes)*) to `aspl alte alte`
+
+> ./talus slopes dta  
+
+rename `aspl ×pos` (*Asplenium × poscharskyanum (=A. adulterinum × A. viride)*) to `aspl posc`
+
+> ./unterfelben dta  
+
+rename `cirs ×och` (*Cirsium × ochroleucum (=C. erisithales × palustre)*) to `cirs ochr`
+
+> ./stadl-paura dta  
+
+rename `drab ×stu` (*Draba × sturii*) to `drab stur`
+
+> ./petrik2005  
+
+rename `dros ×obo` (*Drosera × obovata (=D. anglica × rotundifolia)*) to `dros obov`
+
+> ./überling dta  
+
+rename `prun ×emi` (*Prunus × eminens*) to `prun emin`
+
+> ./chytry1996  
+
+rename `quer ×ros` (*Quercus × rosacea*) to `quer rosa`
+
+> ./ibmer moos dta  
+> ./kapuzinerberg dta  
+> ./staufen dta  
+
+rename `rhod ×int` (*Rhododendron × intermedium (=R. ferrugineum × hirsutum)*) to `rhod inte`
+
+> ./gernkogel dta  
+> ./hagengebirge dta  
+> ./windsfeld dta  
+
+rename `sali ×vau` (*Salix × vaudensis (=S. cinerea × myrsinifolia)*) to `sali vaud`
+
+> ./rinnkogel dta  
+> ./tschirgant dta  
+
+rename `sile ×ham` (*Silene × hampeana*) to `sile hamp`
+
+> ./chytry1995  
+
+rename `tili ×vul` (*Tilia × vulgaris (=T. cordata × platyphyllos)*) to `tili vulg`
+
+> ./bad ischl dta  
+> ./gaisberg dta  
+> ./hohewand dta  
+> ./kapuzinerberg dta  
+> ./luegpalfen dta  
+> ./mondsee dta  
+> ./mönchsberg dta  
+> ./petersberg dta  
+> ./rinnkogel dta  
+> ./schwarzer berg dta  
+> ./staufen dta  
+> ./steyr and ennstal dta  
+> ./talus slopes dta  
+> ./taugl-au dta  
+> ./traunsee dta  
+> ./wolfgangsee dta  
+
+rename `viol ×bav` (*Viola × bavarica (=V. reichenbachiana × riviniana)*) to `viol bava`
+
+> ./gaissau dta  
+> ./stadl-paura dta  
+> ./staufen dta  
+> ./strauch1992  
+> ./strauch2010  
+
+rename `viol ×sca` (*Viola × scabra (=V. hirta × odorata)*) to `viol scab`
+
+> ./chytry1995  
+
+rename `viol ×umbr` (*Viola × umbrosa (=V. collina × hirta)*) to `viol umbr`
+
+> ./schwarzer berg dta  
+
+renamed as well, not used in any data set
+
+> `acon ×cam` (*Aconitum × cammarum*) to `acon camm`  
+> `aspl ×alt heuf` (*Asplenium × alternifolium nsubsp. heufleri (= A. septentrionale ssp. septentrionale × A. trichomanes ssp. quadrivalens)*) to `aspl alte heuf`  
+> `aspl ×adu` (*Asplenium × adulteriniforme (=A. trichomanes ssp. inexpectans × A. viride)*) to `aspl adul orme`  
+> `aspl ×pro` (*Asplenium × protoadulterinum (=A. trichomanes ssp. trichomanes × A. viride)*) to `aspl prot`  
+> `aspl ×bav` (*Asplenium × bavaricum (=A. trichomanes ssp. quadrivalens × A. viride)*) to `aspl bava`  
+> `aspl ×tri` (*Asplenium × trichomaniforme (=A. adulterinum × A. trichomanes s.lat.)*) to `aspl tric`  
+> `care ×cok` (*Carex × cokae (=C. elata × nigra)*) to `care coka`  
+> `care ×xan` (*Carex × xanthocarpa (=C. hostiana × flava)*) to `care xant`  
+> `care ×leu` (*Carex × leutzii (=C. hostiana × lepidocarpa)*) to `care leut`  
+> `care ×ful` (*Carex × fulva (=C. demissa × hostiana)*) to `care fulv`  
+> `dryo ×ulig` (*Dryopteris × uliginosa (=D. carthusiana × cristata)*) to `dryo ulig`  
+> `junc ×mon` (*Juncus arcticus × filiformis = J. × montelii*) to `junc mont`  
+> `narc poët` (*Narcissus poëticus s.str.*) to `narc poet`  
+> `prim ×med` (*Primula × media (=P. veris × elatior)*) to `prim medi`  
+> `prim ×dig` (*Primula × digenea (=P. elatior × vulgaris)*) to `prim dige`  
+> `prim ×bre` (*Primula × brevistyla (=P. veris × vulgaris)*) to `prim brev`  
+> `prun ×spu` (*Prunella × spuria (=P. grandiflora × vulgaris)*) to `prun spur`  
+> `sali appe ×wal` (*Salix appendiculata × waldsteiniana*) to `sali appe wald`  
+> `symp ×upl` (*Symphytum × uplandicum (=S. asperum × officinale)*) to `symp upla`  
+> `vibu ×bod` (*Viburnum × bodnantense (=V. farreri × grandiflorum)*) to `vibu bodn`  
+> `viol ×adu` (*Viola × adulterina (=V. alba × hirta)*) to `viol adul`  
+> `viol ×bur` (*Viola × burnatii (=V. rupestris × riviniana)*) to `viol burn`  
+> `viol ×wit` (*Viola × wittrockiana*) to `viol witt`  
+
 
 Lichens
 -------

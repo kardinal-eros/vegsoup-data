@@ -35,12 +35,12 @@ Pinus sylvestris                                   .....2....................
 Acer platanoides                                   ......221...122...+112.12.
 Carpinus betulus                                   ......33.223.......1331332
 Crataegus monogyna                                 ......1...................
-Quercus × rosacea                                  ......2..2..............1.
 Quercus petraea s.lat.                             ......1...12............1.
+Quercus × rosacea                                  ......2..2..............1.
 Tilia cordata                                      ......2...2..2.......11..1
 Ulmus glabra                                       ......22......2....+..1++.
-Tilia × vulgaris (=T. cordata × platyphyllos)      .......1...1...2.......211
 Tilia platyphyllos                                 .......2..22.32.......2...
+Tilia × vulgaris (=T. cordata × platyphyllos)      .......1...1...2.......211
 Quercus robur                                      .........2........2......1
 Laburnum anagyroides                               ...........2..............
 Hedera helix                                       ............1..........+..
@@ -68,8 +68,8 @@ Acer platanoides                                   ......+++...11.....111.+.+
 Carpinus betulus                                   ......11++11.......11..11+
 Crataegus monogyna                                 ......++.........+.....+++
 Quercus × rosacea                                  ......1...................
-Tilia × vulgaris (=T. cordata × platyphyllos)      ......1................2..
 Tilia cordata                                      ......1.......+.....+1..+.
+Tilia × vulgaris (=T. cordata × platyphyllos)      ......1................2..
 Ulmus glabra                                       ......11......+....++..+.+
 Ulmus minor ssp. minor                             ......+...................
 Cornus mas                                         .......2...r..............

@@ -106,8 +106,8 @@ Solidago virgaurea ssp. virgaurea                  +1++
 Sorbus aucuparia ssp. aucuparia                    ++++
 Symphytum tuberosum s.lat.                         +...
 Taxus baccata                                      ++++
-Tilia × vulgaris (=T. cordata × platyphyllos)      +..+
 Tilia cordata                                      112+
+Tilia × vulgaris (=T. cordata × platyphyllos)      +..+
 Ulmus glabra                                       +.1+
 Viburnum lantana                                   r11r
 Vincetoxicum hirundinaria                          +1+.

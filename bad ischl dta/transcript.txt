@@ -21,8 +21,8 @@ Viscum album s.str.                                +..rrr.
 Quercus robur                                      .2111..
 Acer platanoides                                   ..1+.1.
 Hedera helix                                       ..+....
-Tilia × vulgaris (=T. cordata × platyphyllos)      ....2.2
 Tilia cordata                                      ....+..
+Tilia × vulgaris (=T. cordata × platyphyllos)      ....2.2
 Carpinus betulus                                sl 1+++2++
 Clematis vitalba                                   1+..+..
 Corylus avellana                                   2112+1+
@@ -42,8 +42,8 @@ Cornus sanguinea s.lat.                            ....+.1
 Hippocrepis emerus ssp. emerus                     ....+..
 Pyrus pyraster                                     ....r..
 Rosa canina s.str.                                 ....+..
-Tilia × vulgaris (=T. cordata × platyphyllos)      ....+..
 Tilia cordata                                      ....+.+
+Tilia × vulgaris (=T. cordata × platyphyllos)      ....+..
 Acer platanoides                                   .....2.
 Juglans regia                                      .....r.
 Amelanchier ovalis                                 ......+
