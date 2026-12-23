@@ -1,4 +1,4 @@
-plot,cov,t1cov,t2cov,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,stones,date,latitude,longitude,accuracy,alliance,association,soil,comment,location,observer
-is01,,,,,,,,,,,,,,,,,,,2016-04-04,47.231712N,9.602757E,10,Tilenion platyphylli,,,,Illschlucht,R. Kaiser
-is02,,,,,,,,,,,,,,,,,,,2016-04-04,47.232460N,9.601447E,10,Quercion pubescentis-petraeae,,,,Illschlucht,R. Kaiser
-is03,,,,,,,,,,,,,,,,,,,2016-04-04,47.233231N,9.600945E,10,Cephalanthero-Fagenion,,,,Illschlucht,R. Kaiser
+plot,cov,t1cov,t2cov,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,stones,date,latitude,longitude,accuracy,alliance.code,alliance,suballiance,association,soil,comment,location,observer
+is01,,,,,,,,,,,,,,,,,,,2016-04-04,47.231712N,9.602757E,10,FAG-05B,Melico-Tilion platyphylli Passarge et G. Hofmann 1968,Tilenion platyphylli,,,,Illschlucht,R. Kaiser
+is02,,,,,,,,,,,,,,,,,,,2016-04-04,47.232460N,9.601447E,10,PUB-01B,Quercion pubescenti-petraeae Br.-Bl. 1932 nom. mut.,,,,,Illschlucht,R. Kaiser
+is03,,,,,,,,,,,,,,,,,,,2016-04-04,47.233231N,9.600945E,10,FAG-02B,Fagion sylvaticae Luquet 1926,Cephalanthero-Fagenion,,,,Illschlucht,R. Kaiser
