@@ -5,20 +5,20 @@ path <- "~/Documents/vegsoup-data/ybbs dta"
 bib <- read.bib(file.path(path, "references.bib"), encoding = "UTF-8"); key <- bib$key
 
 file <- file.path(path, "species wide fer.csv")
-X1 <- stackSpecies(file = file)[, c(1:4)]
+X1 <- stackSpecies(file = file, sep = ",")[, c(1:4)]
 
 #sprintf("%03d", as.numeric(Y$plot))
 
 file <- file.path(path, "species wide leu.csv")
-X2 <- stackSpecies(file = file)[, c(1:4)]
+X2 <- stackSpecies(file = file, sep = ",")[, c(1:4)]
 
 file <- file.path(path, "species wide mat.csv")
-X3 <- stackSpecies(file = file)[, c(1:4)]
+X3 <- stackSpecies(file = file, sep = ",")[, c(1:4)]
 
 X <- vegsoup::bind(X1, X2, X3)
 
 file <- file.path(path, "sites wide.csv")
-Y <- stackSites(file = file)
+Y <- stackSites(file = file, sep = ",")
 
 file <- "~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv"
 XZ <- SpeciesTaxonomy(x = X, file.y = file)

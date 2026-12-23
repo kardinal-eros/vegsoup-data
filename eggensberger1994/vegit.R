@@ -7,7 +7,7 @@ setwd("~/Documents/vegsoup-data/eggensberger1994")
 #	match taxa
 file <- "Eggensberger1994Tab10"
 x <- paste0(file, ".csv")
-csv2txt(x,  header.rows = 8, vertical = FALSE, width = 4, overwrite = FALSE)
+csv2txt(x,  header.rows = 8, vertical = FALSE, width = 4, overwrite = FALSE, sep = ",")
 
 x <- readLines(paste0(file, ".txt"))
 
@@ -35,7 +35,7 @@ if (FALSE) {
 
 file <- "Eggensberger1994Tab11"
 x <- paste0(file, ".csv")
-csv2txt(x,  header.rows = 9, vertical = FALSE, width = 4, overwrite = FALSE)
+csv2txt(x,  header.rows = 9, vertical = FALSE, width = 4, overwrite = FALSE, sep = ",")
 
 x <- readLines(paste0(file, ".txt"))
 

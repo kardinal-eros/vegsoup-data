@@ -14,7 +14,7 @@ x <- data.frame(abbr = rownames(x),
 X <- stackSpecies(x)[, 1:4]
 
 file <- "~/Documents/vegsoup-data/dirnböck1997/Dirnböck1997Tab3Locations.csv"
-Y <- stackSites(file = file, sep = ";", schema = "Aufahmenummer")
+Y <- stackSites(file = file, sep = ",", schema = "Aufahmenummer")
 
 file <- "~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv"
 # promote to class "SpeciesTaxonomy"

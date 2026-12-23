@@ -1,9 +1,11 @@
 CSV schema
 ==========
 
-Github offers nice CSV rendering, however, only for comma separated files. Up to now everything is separated with semi-colons. This may change?
+All csv files are separated with comma, encoded as UTF-8 and use LF line endings. Values containing a comma are enclosed in double quotes. The standard lists in the [vegsoup-standards](https://github.com/kardinal-eros/vegsoup-standards) repository remain separated with semicolon.
 
-`./oberndorf dta` is the first data that has file `species.csv` seperated with comma.
+Github offers nice CSV rendering, however, only for comma separated files. Therefore, all files separated with semicolon were changed to comma and the *R* scripts (`MakeVegsoup.R`, `linktaxa.R` and `vegit.R`) were adapted accordingly.
+
+The only exception is `./strauch2010/Strauch2010SupplementTabT16-19-20-21Locations.csv`, which is separated with tabs.
 
 
 Interpreted taxa from literature

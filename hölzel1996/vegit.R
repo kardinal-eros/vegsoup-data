@@ -50,7 +50,7 @@ if (FALSE) {
 	
 	#	... and save temporary file
 	#	contents to be copied to write.csv(species(xx), paste0(file,"FooterSpecies.csv"))
-	write.csv2(a, "tmp.csv")	
+	write.csv(a, "tmp.csv")	
 }
 
 #	defaults write com.macromates.TextMate fontLeadingDelta -float -4

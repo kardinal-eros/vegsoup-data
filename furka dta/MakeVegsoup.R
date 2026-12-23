@@ -6,15 +6,15 @@ bib <- read.bib(file.path(path, "references.bib"), encoding = "UTF-8"); key <- b
 
 file <- file.path(path, "species wide.csv")
 #	promote to class "Species"
-X <- stackSpecies(file = file, sep = ";")[, 1:4]
+X <- stackSpecies(file = file, sep = ",")[, 1:4]
 
 file <- file.path(path, "sites wide.csv")
 #	promote to class "Sites"
-Y <- stackSites(file = file, sep = ";", dec = ",")
+Y <- stackSites(file = file, sep = ",", dec = ",")
 
 file <- "~/Documents/vegsoup-data/furka dta/taxonomy.csv"
 #	promote to class "SpeciesTaxonomy"
-XZ <- SpeciesTaxonomy(X, file.y = file)
+XZ <- SpeciesTaxonomy(X, file.y = file, sep = ",")
 
 #	build "Vegsoup" object
 obj <- Vegsoup(XZ, Y, coverscale = Coverscale("swiss", code = c("r", "-", "+", "1", "2", "3", "4", "5"),

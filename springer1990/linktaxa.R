@@ -19,13 +19,13 @@ if (FALSE) {
 
 	xy <- linktaxa(x, y, order = FALSE)
 #	edited results stored as taxon2standard.csv
-	write.csv2(xy, "~/Documents/vegsoup-data/springer1990/taxon2standard.csv")
+	write.csv(xy, "~/Documents/vegsoup-data/springer1990/taxon2standard.csv")
 #	read an join abbr
 	x <- read.csv2("~/Documents/vegsoup-data/springer1990/taxon2standard.csv",
-		colClasses = "character")
+		colClasses = "character", sep = ",")
 	a <- yy$abbr[match(x$matched.taxon, y)]
 	x$abbr <- a
 #	saved to file
-	write.csv2(x, "~/Documents/vegsoup-data/surina2004/taxon2standard.csv",
+	write.csv(x, "~/Documents/vegsoup-data/surina2004/taxon2standard.csv",
 	row.names = FALSE)
 }

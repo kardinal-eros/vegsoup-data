@@ -24,7 +24,7 @@ species(X) <- zz
 #   sites data including coordinates
 file <- file.path(path, "Wittmann1997Tab1Locations.csv")
 #	promote to class "Sites"
-Y <- stackSites(file = file, zeros = FALSE)
+Y <- stackSites(file = file, zeros = FALSE, sep = ",")
 
 #	taxonomy reference list
 file <- "~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv"

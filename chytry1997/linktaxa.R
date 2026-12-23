@@ -5,7 +5,7 @@ library(stringr)
 path <- "/Users/roli/Documents/vegsoup-data/chytry1997"
 file <- file.path(path, "Chytry1997.csv")
 
-x <- read.csv2(file, stringsAsFactors = FALSE)
+x <- read.csv2(file, stringsAsFactors = FALSE, sep = ",")
 j <- ncol(x)
 x <- x[, -c((j - 1), j)]
 i <- max(which(x[, 1] == ""))
@@ -23,7 +23,7 @@ if (FALSE) {
 
 	xy <- linktaxa(x, y, order = FALSE)
 #	must manually edit results
-	write.csv2(xy, file.path(path, "translate.csv"), row.names = FALSE)
+	write.csv(xy, file.path(path, "translate.csv"), row.names = FALSE)
 #	backup
 	sh <- paste0("tar -zcvf",
 		paste0(" \"", file.path(path, "translate.tar.gz"), "\""),
@@ -31,7 +31,7 @@ if (FALSE) {
 	system(sh)
 #	read and join abbr
 	x <- read.csv2(file.path(path, "translate.csv"),
-		colClasses = "character")
+		colClasses = "character", sep = ",")
 	x$abbr <- yy$abbr[match(x$matched.taxon, y)]
 	nas <- is.na(x$abbr)
 	if (any(nas)) {
@@ -39,7 +39,7 @@ if (FALSE) {
 		stop()	
 	}
 #	overwrite file
-	write.csv2(x, file.path(path, "translate.csv"),	row.names = FALSE, quote = FALSE)
+	write.csv(x, file.path(path, "translate.csv"),	row.names = FALSE)
 }
 
 #	tidy up

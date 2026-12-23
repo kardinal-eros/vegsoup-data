@@ -8,12 +8,12 @@ bib <- read.bib(file.path(path, "references.bib"), encoding = "UTF-8"); key <- b
 file <- file.path(path, "species.csv")
 # promote to class "Species"
 
-X <- species(file, sep = ";")
+X <- species(file, sep = ",")
 X <- X[, 1:4]
 
 file <- file.path(path, "sites.csv")
 # promote to class "Sites"
-Y <- sites(file, sep = ";")
+Y <- sites(file, sep = ",")
 Y$value <- gsub(",", ".", Y$value)
 
 file <- "~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv"

@@ -6,12 +6,12 @@ bib <- read.bib(file.path(path, "references.bib"), encoding = "UTF-8"); key <- b
 
 file <- file.path(path, "species.csv")
 #	promote to class "Species"
-X <- species(file, sep = ";")[, 1:4]
+X <- species(file, sep = ",")[, 1:4]
 X$plot <- as.character(as.numeric(X$plot))
 
 file <- file.path(path, "sites.csv")
 #	promote to class "Sites"
-Y <- sites(file, sep = ";")
+Y <- sites(file, sep = ",")
 Y$plot <- as.character(as.numeric(Y$plot))
 
 file <- "~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv"

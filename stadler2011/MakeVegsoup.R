@@ -7,10 +7,10 @@ bib <- read.bib(file.path(path, "references.bib"), encoding = "UTF-8"); key <- b
 key <- bib$key
 
 file <- file.path(path, "species wide.csv")
-X <- stackSpecies(file = file, schema = c("taxon", "layer"))[, 1:4]
+X <- stackSpecies(file = file, schema = c("taxon", "layer"), sep = ",")[, 1:4]
 
 file <- file.path(path, "sites wide.csv")
-Y <- stackSites(file = file, sep = ";")
+Y <- stackSites(file = file, sep = ",")
 
 #	reference list
 Z <- read.csv2("~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv",

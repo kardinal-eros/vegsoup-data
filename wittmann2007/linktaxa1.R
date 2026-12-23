@@ -5,7 +5,7 @@ library(stringr)
 path <- "/Users/roli/Documents/vegsoup-data/wittmann2007"
 file <- file.path(path, "Wittmann2007Tab1Appendix.csv")
 
-x <- read.csv2(file, stringsAsFactors = FALSE)[, 1]
+x <- read.csv2(file, stringsAsFactors = FALSE, sep = ",")[, 1]
 
 #	taxonomic reference
 file <- "~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv"
@@ -19,7 +19,7 @@ if (FALSE) {
 
 	xy <- linktaxa(x, y, order = FALSE)
 #	must manually edit results
-	write.csv2(xy, file.path(path, "translate1.csv"), row.names = FALSE, quote = FALSE)
+	write.csv(xy, file.path(path, "translate1.csv"), row.names = FALSE)
 #	backup
 	sh <- paste0("tar -zcvf",
 		paste0(" \"", file.path(path, "translate1.tar.gz"), "\""),
@@ -27,7 +27,7 @@ if (FALSE) {
 	system(sh)
 #	read and join abbr
 	x <- read.csv2(file.path(path, "translate1.csv"),
-		colClasses = "character")
+		colClasses = "character", sep = ",")
 	x$abbr <- yy$abbr[match(x$matched.taxon, y)]
 	nas <- is.na(x$abbr)
 	if (any(nas)) {
@@ -35,7 +35,7 @@ if (FALSE) {
 		stop()	
 	}
 #	overwrite file
-	write.csv2(x, file.path(path, "translate1.csv"),	row.names = FALSE, quote = FALSE)
+	write.csv(x, file.path(path, "translate1.csv"),	row.names = FALSE)
 }
 
 #	tidy up

@@ -13,7 +13,7 @@ X0$plot <- gsub(".", "", X0$plot, fixed = TRUE)
 
 #	and footer taxa
 file <- file.path(path, "Pils1994Tab8FooterSpecies.csv")
-X1 <- read.csv2(file, colClasses = "character")
+X1 <- read.csv2(file, colClasses = "character", sep = ",")
 X1 <- X1[, -grep("taxon", names(X1))]
 X1 <- species(X1)
 X <- vegsoup::bind(X0, X1)

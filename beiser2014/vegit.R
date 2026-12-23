@@ -28,7 +28,7 @@ if (FALSE) {
 	
 	#	... and save temporary file
 	#	with contents to be copied to "Amann2004Tab2 species wide.csv"
-	write.csv2(a, "tmp.csv")	
+	write.csv(a, "tmp.csv")	
 
 	###	footer species
 	#	transform to matrix and ...
@@ -48,5 +48,5 @@ if (FALSE) {
 	
 	#	... and save temporary file
 	#	conetents to be copied to write.csv(species(xx), paste0(file,"FooterSpecies.csv"))
-	write.csv2(a, "tmp.csv")
+	write.csv(a, "tmp.csv")
 }

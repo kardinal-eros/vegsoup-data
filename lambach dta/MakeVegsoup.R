@@ -6,7 +6,7 @@ bib <- read.bib(file.path(path, "references.bib"), encoding = "UTF-8"); key <- b
 
 file <- file.path(path, "species wide.csv")
 #	promote to class "Species"
-X <- stackSpecies(file = file, sep = ";")
+X <- stackSpecies(file = file, sep = ",")
 X <- X[, 1:4]
 
 file <- file.path(path, "sites wide.csv")

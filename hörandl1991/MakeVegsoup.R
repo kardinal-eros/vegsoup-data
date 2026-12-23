@@ -10,7 +10,7 @@ file <- file.path(path, "Hörandl1991Tab1.txt")
 x <- read.verbatim(file, colnames = "Aufnahmenummer")
 
 a <- read.csv2(file.path(path, "translate.csv"),
-		colClasses = "character")
+		colClasses = "character", sep = ",")
 a <- a$abbr[match(rownames(x), a$taxon)]
 
 x <- data.frame(abbr = a, layer = "hl", x, check.names = FALSE, stringsAsFactors = FALSE)

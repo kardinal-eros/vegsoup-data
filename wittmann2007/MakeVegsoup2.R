@@ -5,11 +5,11 @@ require(stringr)
 
 #	taxon translation
 file <- file.path(path, "translate2.csv")
-A <- read.csv2(file, stringsAsFactors = FALSE)
+A <- read.csv2(file, stringsAsFactors = FALSE, sep = ",")
 
 #	species
 file <- file.path(path, "Wittmann2007Tab2Appendix.csv")
-X <- read.csv2(file, stringsAsFactors = FALSE)
+X <- read.csv2(file, stringsAsFactors = FALSE, sep = ",")
 names(X) <- gsub("X", "", names(X))
 
 #	join taxa translation with abbreviations
@@ -23,7 +23,7 @@ X <- stackSpecies(x = X, schema = c("abbr", "layer", "taxon"))[, 1:4]
 file <- file.path(path, "Wittmann2007Tab2AppendixLocations.csv")
 
 #	build object of class "Sites"
-Y <- stackSites(file = file, sep = ";")
+Y <- stackSites(file = file, sep = ",")
 
 #	build object of class "SpeciesTaxonomy", tests matching to reference list
 file <- "~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv"

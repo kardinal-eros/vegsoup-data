@@ -5,7 +5,7 @@ path <- "~/Documents/vegsoup-data/sonnberger2009"
 bib <- read.bib(file.path(path, "references.bib"), encoding = "UTF-8"); key <- bib$key
 
 file <- file.path(path, "species wide.csv")
-X <- stackSpecies(file = file)[, 1:4]
+X <- stackSpecies(file = file, sep = ",")[, 1:4]
 
 file <- file.path(path, "sites wide.csv")
 Y <- stackSites(file = file, sep = ",", dec = ".")

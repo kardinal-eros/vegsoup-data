@@ -12,7 +12,7 @@ file <- file.path(path, "Franz2000Tab1.txt")
 x <- read.verbatim(file, colnames = "Laufende Nr.")
 
 a <- read.csv2(file.path(path, "translate.csv"),
-		colClasses = "character")
+		colClasses = "character", sep = ",")
 a <- a$abbr[ match(rownames(x), a$taxon) ]
 
 x <- data.frame(abbr = a, layer = "hl", x, check.names = FALSE, stringsAsFactors = FALSE)
@@ -26,7 +26,7 @@ x$abbr <- gsub(".", " ", x$abbr, fixed = TRUE)
 x$abbr <- gsub("Carex sp ", "Carex sp.", x$abbr, fixed = TRUE)
 
 a <- read.csv2(file.path(path, "translate footer species.csv"),
-		colClasses = "character")
+		colClasses = "character", sep = ",")
 a <- a$abbr[ match(x$abbr, a$taxon) ]
 x <- data.frame(plot = x$plot, abbr = a, layer = "hl", cov = x$cov, stringsAsFactors = FALSE)
 x$layer[ c(1,2,10,17,23:26) ] <- "ml"

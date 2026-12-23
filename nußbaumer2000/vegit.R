@@ -21,7 +21,7 @@ if (FALSE) {
 		
 	#	 ... and read edits
 	y <- read.csv2(paste0(file, "taxon2standard.csv"),
-		colClasses = "character")
+		colClasses = "character", sep = ",")
 	
 	#	replace and save to file with suffix
 	r <- replaceTaxon(x, y, z, col = 25, row = 24,
@@ -40,12 +40,12 @@ if (FALSE) {
 		file = "Krisai1996Tab8taxon2standardFooterSpecies.csv", overwrite = TRUE)	
 	
 	#	... and read edits
-	x <- read.csv2("Krisai1996Tab7taxon2standardFooterSpecies.csv", colClasses = "character")
-	x <- read.csv2("Krisai1996Tab8taxon2standardFooterSpecies.csv", colClasses = "character")
+	x <- read.csv2("Krisai1996Tab7taxon2standardFooterSpecies.csv", colClasses = "character", sep = ",")
+	x <- read.csv2("Krisai1996Tab8taxon2standardFooterSpecies.csv", colClasses = "character", sep = ",")
 		
 	#	... replace
 	a <- z$abbr[match(x$matched.taxon, z$taxon)]
 	
 	#	... and save temporary file
-	write.csv2(a, "tmp.csv")	
+	write.csv(a, "tmp.csv")	
 }

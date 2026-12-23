@@ -7,7 +7,7 @@ setwd("~/Documents/vegsoup-data/faber1936")
 #	match taxa
 file <- "Faber1936Tab2"
 x <- paste0(file, ".csv")
-csv2txt(x, header.rows = 0, vertical = FALSE, width = 6, overwrite = FALSE)
+csv2txt(x, header.rows = 0, vertical = FALSE, width = 6, overwrite = FALSE, sep = ",")
 x <- readLines(paste0(file, ".txt"))
 
 z <- read.csv2("~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv",

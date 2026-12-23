@@ -27,5 +27,5 @@ if (FALSE) {
 	
 	#	... and save temporary file
 	#	with contents to be copied to "Amann2004Tab2 species wide.csv"
-	write.csv2(a, "tmp.csv")	
+	write.csv(a, "tmp.csv")	
 }

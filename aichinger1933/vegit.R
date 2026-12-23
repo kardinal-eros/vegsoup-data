@@ -7,7 +7,7 @@ setwd("~/Documents/vegsoup-data/aichinger1933")
 #	match taxa
 file <- "Aichinger1933Tab4"
 x <- paste0(file, ".csv")
-csv2txt(x, header.rows = 7, vertical = FALSE, width = 6, overwrite = FALSE)
+csv2txt(x, header.rows = 7, vertical = FALSE, width = 6, overwrite = FALSE, sep = ",")
 x <- readLines(paste0(file, ".txt"))
 
 z <- read.csv2("~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv",
@@ -49,7 +49,7 @@ if (FALSE) {
 	
 	#	... and save temporary file
 	#	contents to be copied to write.csv(species(xx), paste0(file,"FooterSpecies.csv"))
-	write.csv2(a, "tmp.csv")			
+	write.csv(a, "tmp.csv")			
 }
 
 #	defaults write com.macromates.TextMate fontLeadingDelta -float 0

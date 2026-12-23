@@ -18,7 +18,7 @@ X$cov <- as.numeric(X$cov)
 file <- file.path(path, "sites wide.csv")
 
 #	promote to class "Sites"
-Y <- stackSites(file = file, sep = ";")
+Y <- stackSites(file = file, sep = ",")
 
 file <- "~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv"
 #	promote to class "SpeciesTaxonomy"

@@ -18,7 +18,7 @@ table(unique(X$cov))
 file <- file.path(path, "sites wide.csv")
 
 #	promote to class "Sites"
-Y <- stackSites(file = file, sep = ";")
+Y <- stackSites(file = file, sep = ",")
 
 file <- "~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv"
 #	promote to class "SpeciesTaxonomy"
@@ -48,7 +48,7 @@ assign(key, obj)
 do.call("save", list(key, file = file.path(path, paste0(key, ".rda"))))
 write.verbatim(obj, file.path(path, "transcript.txt"), sep = "", add.lines = TRUE)
 
-write.csv2(taxon(obj), file.path(path, "taxa.csv"))
+write.csv(taxon(obj), file.path(path, "taxa.csv"))
 
 #	tidy up
 rm(list = ls()[-grep(key, ls())])

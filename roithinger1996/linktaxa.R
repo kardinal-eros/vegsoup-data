@@ -25,33 +25,33 @@ if (FALSE) {
 
 	xy <- linktaxa(x, y, order = FALSE)
 #	edited results stored as taxon2standard.csv
-	write.csv2(xy, "~/Documents/vegsoup-data/roithinger1996/taxon2standard.csv")
+	write.csv(xy, "~/Documents/vegsoup-data/roithinger1996/taxon2standard.csv")
 #	read an join abbr
 	x <- read.csv2("~/Documents/vegsoup-data/roithinger1996/taxon2standard.csv",
-		colClasses = "character")
+		colClasses = "character", sep = ",")
 	a <- yy$abbr[match(x$matched.taxon, y)]
 	x$abbr <- a
 #	save (overwrite!) file
-	write.csv2(x, "~/Documents/vegsoup-data/roithinger1996/taxon2standard.csv",
+	write.csv(x, "~/Documents/vegsoup-data/roithinger1996/taxon2standard.csv",
 	row.names = FALSE)
 	
 #	footer species
 #	transform to matrix and save for later use			
 	zz <- castFooter("~/Documents/vegsoup-data/roithinger1996/Roithinger1996TabAFooterSpecies.txt",
 		schema = c(":", ",", " "))
-	write.csv2(zz, "~/Documents/vegsoup-data/roithinger1996/Roithinger1996TabAFooterSpecies.csv")
+	write.csv(zz, "~/Documents/vegsoup-data/roithinger1996/Roithinger1996TabAFooterSpecies.csv")
 #	get taxon names			
 	x <- zz[,3]
 	xy <- linktaxa(x, y, order = FALSE)
 #	save matches and edit file
-	write.csv2(xy, "~/Documents/vegsoup-data/roithinger1996/taxon2standard footer species.csv")
+	write.csv(xy, "~/Documents/vegsoup-data/roithinger1996/taxon2standard footer species.csv")
 #	read edits ...
 	x <- read.csv2("~/Documents/vegsoup-data/roithinger1996/taxon2standard footer species.csv",
-		colClasses = "character")
+		colClasses = "character", sep = ",")
 #	... and get abbreviations		
 	a <- yy$abbr[match(x$matched.taxon, y)]
 #	saved as temporary file paste column abbr to Roithinger1996TabAFooterSpecies.csv
-	write.csv2(a, "~/Documents/vegsoup-data/roithinger1996/tmp.csv")	
+	write.csv(a, "~/Documents/vegsoup-data/roithinger1996/tmp.csv")	
 }
 
 #	NOT RUN:
@@ -63,7 +63,7 @@ if (FALSE) {
 	close(con)
 	
 	xx <- read.csv2("~/Documents/vegsoup-data/roithinger1996/taxon2standard.csv",
-		stringsAsFactors = FALSE)	
+		stringsAsFactors = FALSE, sep = ",")	
 	xx <- xx[!is.na(xx[,1]),]
 	
 	#	width: maximum number of letters of in taxon names 

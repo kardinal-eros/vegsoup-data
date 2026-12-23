@@ -6,7 +6,7 @@ bib <- read.bib(file.path(path, "references.bib"), encoding = "UTF-8"); key <- b
 
 #	species
 file <- file.path(path, "Strauch2010SupplementTabT16-19-20-21.csv")
-X <- stackSpecies(file = file)[, 1:4]
+X <- stackSpecies(file = file, sep = ",")[, 1:4]
 
 #	sites
 file <- file.path(path, "Strauch2010SupplementTabT16-19-20-21Locations.csv")

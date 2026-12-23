@@ -6,16 +6,16 @@ bib <- read.bib(file.path(path, "references.bib"), encoding = "UTF-8"); key <- b
 
 file <- file.path(path, "species.csv")
 #	promote to class "Species"
-X <- species(file, sep = ";")
+X <- species(file, sep = ",")
 X <- X[, 1:4]
 
 file <- file.path(path, "sites.csv")
 #	promote to class "Sites"
-Y <- sites(file, sep = ";")
+Y <- sites(file, sep = ",")
 
 file <- "~/Documents/vegsoup-data/crete dta/taxonomy.csv"
 #	promote to class "SpeciesTaxonomy"
-XZ <- SpeciesTaxonomy(X, file.y = file)
+XZ <- SpeciesTaxonomy(X, file.y = file, sep = ",")
 
 #	build "Vegsoup" object
 obj <- Vegsoup(XZ, Y, coverscale = "braun.blanquet")

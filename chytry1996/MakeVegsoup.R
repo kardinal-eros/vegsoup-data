@@ -8,11 +8,11 @@ bib <- read.bib(file.path(path, "references.bib"), encoding = "UTF-8"); key <- b
 
 #	taxon translation
 file <- file.path(path, "translate.csv")
-A <- read.csv2(file, stringsAsFactors = FALSE)
+A <- read.csv2(file, stringsAsFactors = FALSE, sep = ",")
 
 #	species
 file <- file.path(path, "Chytry1996.csv")
-x <- read.csv2(file, stringsAsFactors = FALSE)
+x <- read.csv2(file, stringsAsFactors = FALSE, sep = ",")
 j <- ncol(x)
 x <- x[, -c((j - 1), j)]
 

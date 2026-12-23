@@ -7,7 +7,7 @@ setwd("~/Documents/vegsoup-data/krisai1996")
 file <- "Krisai1996Tab8"
 file <- "Krisai1996Tab7"
 x <- paste0(file, ".csv")
-csv2txt(x, 8, overwrite = FALSE)
+csv2txt(x, 8, overwrite = FALSE, sep = ",")
 x <- readLines(paste0(file, ".txt"))
 
 z <- read.csv2("~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv",
@@ -24,7 +24,7 @@ if (FALSE) {
 		
 	#	 ... and read edits
 	y <- read.csv2(paste0(file, "taxon2standard.csv"),
-		colClasses = "character")
+		colClasses = "character", sep = ",")
 	
 	#	replace and save to file with suffix
 	r <- replaceTaxon(x, y, z, col = 25, row = 24,
@@ -43,12 +43,12 @@ if (FALSE) {
 		file = "Krisai1996Tab8taxon2standardFooterSpecies.csv", overwrite = TRUE)	
 	
 	#	... and read edits
-	x <- read.csv2("Krisai1996Tab7taxon2standardFooterSpecies.csv", colClasses = "character")
-	x <- read.csv2("Krisai1996Tab8taxon2standardFooterSpecies.csv", colClasses = "character")
+	x <- read.csv2("Krisai1996Tab7taxon2standardFooterSpecies.csv", colClasses = "character", sep = ",")
+	x <- read.csv2("Krisai1996Tab8taxon2standardFooterSpecies.csv", colClasses = "character", sep = ",")
 		
 	#	... replace
 	a <- z$abbr[match(x$matched.taxon, z$taxon)]
 	
 	#	... and save temporary file
-	write.csv2(a, "tmp.csv")	
+	write.csv(a, "tmp.csv")	
 }

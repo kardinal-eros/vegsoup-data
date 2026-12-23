@@ -10,7 +10,7 @@ file <- file.path(path, "Griehser1993Tab1.txt")
 x <- xx <- read.verbatim(file, colnames = "Aufnahmenummer")
 
 a <- read.csv2(file.path(path, "translate.csv"),
-		colClasses = "character")
+		colClasses = "character", sep = ",")
 a <- a$abbr[match(rownames(x), a$taxon)]
 
 x <- data.frame(abbr = a, layer = "hl", x, check.names = FALSE, stringsAsFactors = FALSE)
@@ -20,7 +20,7 @@ X <- stackSpecies(x)[, 1:4]
 
 #	read prepared digitized table
 file <- "~/Documents/vegsoup-data/griesher1993/Griehser1993Tab1FooterSpecies.csv"
-x <- read.csv2(file, colClasses = "character")
+x <- read.csv2(file, colClasses = "character", sep = ",")
 x <- x[, -grep("taxon", names(x))]
 XX <- species(x)
 X <- vegsoup::bind(X, XX)

@@ -7,7 +7,7 @@ setwd("~/Documents/vegsoup-data/zimmermann2019")
 #	match taxa
 file <- "Zimmermann2019Tab1"
 x <- paste0(file, ".csv")
-csv2txt(x,  header.rows = 3, vertical = FALSE, width = 5, overwrite = FALSE)
+csv2txt(x,  header.rows = 3, vertical = FALSE, width = 5, overwrite = FALSE, sep = ",")
 x <- readLines(paste0(file, ".txt"))
 
 z <- read.csv2("~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv",

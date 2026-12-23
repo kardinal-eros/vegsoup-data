@@ -9,7 +9,7 @@ x <- readLines(con)
 close(con)
 
 xx <- read.csv2("~/Documents/vegsoup-data/surina2004/taxon2standard.csv",
-	stringsAsFactors = FALSE)	
+	stringsAsFactors = FALSE, sep = ",")	
 xx <- xx[!is.na(xx[,1]),]
 
 #	width: number of letters of taxon names 
@@ -40,7 +40,7 @@ X <- stackSpecies(x.df)
 
 #   sites data including coordinates
 file <- "~/Documents/vegsoup-data/surina2004/Surina2004Tab1Locations.csv"
-Y <- read.csv2(file, colClasses = "character")
+Y <- read.csv2(file, colClasses = "character", sep = ",")
 names(Y)[1] <- "plot"
 # promote to class "Sites"
 Y <- stackSites(Y)

@@ -14,7 +14,7 @@ if (FALSE) {
 	y <- linktaxa(x, z$taxon, order = FALSE, file = "taxon2standard.csv")
 		
 	#	read edits
-	y <- read.csv2("taxon2standard.csv", colClasses = "character")
+	y <- read.csv2("taxon2standard.csv", colClasses = "character", sep = ",")
 	
 	#	replace and save to file with suffix
 	r <- replaceTaxon(x, y, z, col = 38, row = 4,

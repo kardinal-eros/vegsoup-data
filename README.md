@@ -113,6 +113,11 @@ Whenever possible, we use square plots. We record both edge lengths of the plot 
 
 Detailed forest surveys use circular plots with a radius of 11m (ca. 380 m²).
 
+CSV files
+---------
+
+All csv files are separated with comma, encoded as UTF-8 and use LF line endings. Values containing a comma are enclosed in double quotes. The standard lists in the [vegsoup-standards](https://github.com/kardinal-eros/vegsoup-standards) repository remain separated with semicolon.
+
 Attributes of the sampling units (relevés) that are recorded in the field
 ------------------------------------------------------------------------
 

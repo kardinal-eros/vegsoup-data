@@ -7,7 +7,7 @@ key <- bib$key
 key <- key[[1]]
 
 file <- "~/Documents/vegsoup-data/meroth2013/species wide.csv"
-X <- stackSpecies(file = file)[, 1:4]
+X <- stackSpecies(file = file, sep = ",")[, 1:4]
 
 file <- "~/Documents/vegsoup-data/meroth2013/sites wide.csv"
 Y <- stackSites(file = file, sep = ",", dec = ".")

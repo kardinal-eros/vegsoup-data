@@ -14,7 +14,7 @@ X1 <- species(x)
 
 #	and footer taxa
 file <- file.path(path, "Roithinger1996TabAFooterSpecies.csv")
-X2 <- species(file, sep = ";")[, 1:4]
+X2 <- species(file, sep = ",")[, 1:4]
 X2$plot <- sprintf("%03d", as.numeric(X2$plot))
 X <- vegsoup::bind(X1, X2)
 

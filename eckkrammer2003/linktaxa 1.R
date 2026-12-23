@@ -3,7 +3,7 @@ library(linktaxa)
 
 if (FALSE) {
 xx <- read.csv2("~/Documents/vegsoup-data/eckkrammer2003/species wide 1.csv",
-	colClasses = "character")
+	colClasses = "character", sep = ",")
 x <- xx$taxon	
 yy <- read.csv2("~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv", colClasses = "character")
 y <- yy$taxon
@@ -11,13 +11,13 @@ y <- yy$taxon
 #	main table
 xy <- linktaxa(x, y, order = FALSE)
 edited results stored as taxon2standard.csv
-write.csv2(xy, "~/Documents/vegsoup-data/eckkrammer2003/taxon2standard 1.csv")
+write.csv(xy, "~/Documents/vegsoup-data/eckkrammer2003/taxon2standard 1.csv")
 
 x <- read.csv2("~/Documents/vegsoup-data/eckkrammer2003/taxon2standard 1.csv",
-	colClasses = "character")
+	colClasses = "character", sep = ",")
 a <- yy$abbr[match(x$matched.taxon, y)]
 saved and pasted into table
-write.csv2(a, "~/Documents/vegsoup-data/eckkrammer2003/tmp.csv")
+write.csv(a, "~/Documents/vegsoup-data/eckkrammer2003/tmp.csv")
 
 #	footer species
 zz <- read.csv2("~/Documents/vegsoup-data/eckkrammer2003/footer species 1.txt",
@@ -25,11 +25,11 @@ zz <- read.csv2("~/Documents/vegsoup-data/eckkrammer2003/footer species 1.txt",
 x <- zz$taxon
 xy <- linktaxa(x, y, order = FALSE)
 edited results stored as taxon2standard footer species 1.csv
-write.csv2(xy, "~/Documents/vegsoup-data/eckkrammer2003/taxon2standard footer species 1.csv")
+write.csv(xy, "~/Documents/vegsoup-data/eckkrammer2003/taxon2standard footer species 1.csv")
 
 x <- read.csv2("~/Documents/vegsoup-data/eckkrammer2003/taxon2standard footer species 1.csv",
-	colClasses = "character")
+	colClasses = "character", sep = ",")
 a <- yy$abbr[match(x$matched.taxon, y)]
 saved and pasted into table
-write.csv2(a, "~/Documents/vegsoup-data/eckkrammer2003/tmp.csv")
+write.csv(a, "~/Documents/vegsoup-data/eckkrammer2003/tmp.csv")
 }

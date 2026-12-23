@@ -7,13 +7,13 @@ X0 <- species(x)
 
 #	and footer taxa
 file <- file.path(path, "Krisai1996Tab7FooterSpecies.csv")
-X1 <- species(file, sep = ";")[, 1:4]
+X1 <- species(file, sep = ",")[, 1:4]
 
 X <- vegsoup::bind(X0, X1)
 
 #   sites data including coordinates
 file <- file.path(path, "Krisai1996Tab7Locations.csv")
-Y <- stackSites(file = file)
+Y <- stackSites(file = file, sep = ",")
 
 # taxonomy reference list
 file <- "~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv"
