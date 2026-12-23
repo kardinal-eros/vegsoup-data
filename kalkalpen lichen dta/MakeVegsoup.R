@@ -17,6 +17,8 @@ X$cov <- gsub(",", ".", X$cov, fixed = TRUE)
 file <- "~/Documents/vegsoup-data/kalkalpen lichen dta/sites.csv"
 # promote to class "Sites"
 Y <- sites(file, sep = ",")
+#	plot numbers are padded with blanks
+Y$plot <- trimws(Y$plot)
 #Y$plot <- sprintf("kal%03d", as.numeric(Y$plot))
 
 file <- "~/Documents/vegsoup-data/kalkalpen lichen dta/taxonomy.csv"

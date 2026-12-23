@@ -1,5 +1,6 @@
-require(vegsoup)
-require(raster)
+library(terra)
+library(vegsoup)
+require(bibtex)
 
 path <- "~/Documents/vegsoup-data/prebersee dta"
 bib <- read.bib(file.path(path, "references.bib"), encoding = "UTF-8"); key <- bib$key
@@ -24,9 +25,10 @@ i <- is.na(obj$ph)
 
 #	measurement taken from wells
 file <- file.path(path, "variables.tif")
-r <- brick(file)
+r <- rast(file)
+pt <- project(vect(coordinates(obj), crs = "epsg:4326"), crs(r))
 names(r) <- c("ph", "conductivity", "watertable")
-r <- as.data.frame(extract(r, obj))
+r <- as.data.frame(terra::extract(r, pt, ID = FALSE))
 obj$ph[i] <- round(r$ph[i], 1)
 obj$conductivity[i] <- round(r$conductivity[i], 0)
 obj$watertable[i] <- round(r$watertable[i], 0) * -1
@@ -36,12 +38,12 @@ obj$watertable[!i] <- obj$watertable[!i] - obj$wellheight[!i]
 #	interpolated slope and aspect map from high precision GNSS measurements
 #	taken at each plot
 file <- file.path(path, "slope.tif")
-r <- raster(file)
-obj$slope <- extract(r, obj)
+r <- rast(file)
+obj$slope <- terra::extract(r, pt, ID = FALSE)[, 1]
 
 file <- file.path(path, "aspect.tif")
-r <- raster(file)
-obj$aspect <- compass(extract(r, obj))
+r <- rast(file)
+obj$aspect <- compass(terra::extract(r, pt, ID = FALSE)[, 1])
 
 #	order layer
 layers(obj)	 <- c("sl", "hl", "ml")
@@ -62,5 +64,3 @@ write.verbatim(obj, file.path(path, "transcript.txt"), sep = "", add.lines = TRU
 
 #	tidy up
 rm(list = ls()[-grep(key, ls())])
-
-detach("package:raster")

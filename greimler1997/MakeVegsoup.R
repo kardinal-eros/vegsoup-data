@@ -21,20 +21,19 @@ make <- function (tab = 16) {
 	x1 <- species(x)
 	
 	file <- file.path(path, paste0("Greimler1997Tab", tab, "FooterSpecies.txt"))
-	x2 <- castFooter(file, first = FALSE, layers = "@")
-	x2 <- species(x2)
+	x2 <- castFooter(file, abundance.first = FALSE, layers = "@")
 	
 	X <- vegsoup::bind(x1, x2)
 	species(X) <- zz
 	
-	y1 <- header(x)
+	y1 <- header(x)[, -1]
 	names(y1) <- c("elevation", "slope", "expo", "pls", "hcov", "mcov")
 	y1$elevation <- y1$elevation * 10
 	y1 <- cbind(plot = as.character(rownames(y1)), y1)	
-	y1 <- stackSites(x = y1, zeros = TRUE)
+	y1 <- stackSites(x = y1, zeros = FALSE)
 	
 	file <- file.path(path, paste0("Greimler1997Tab", tab, "Locations.csv"))
-	y2 <- stackSites(file = file, sep = ",", zeros = TRUE)
+	y2 <- stackSites(file = file, sep = ",", zeros = FALSE)
 	Y <- vegsoup::bind(y1, y2)
 	
 	obj <- Vegsoup(X, Y, Z, coverscale = "braun.blanquet2")

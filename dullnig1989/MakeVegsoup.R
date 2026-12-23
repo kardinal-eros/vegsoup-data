@@ -1,3 +1,4 @@
+library(terra)
 library(vegit)
 library(vegsoup)
 require(bibtex)
@@ -62,7 +63,7 @@ obj <- sapply(1:4, make)
 obj <- do.call("bind", obj)
 
 p <- vect("~/Documents/vegsoup-data/dullnig1989/Dullnig1989.shp")
-p <- p[match(p$PLOT, rownames(obj)), ]
+p <- p[match(rownames(obj), p$PLOT), ]
 obj$longitude <- geom(p, df = TRUE)$x
 obj$latitude <- geom(p, df = TRUE)$y
 obj$accuracy <- p$ACCURACY

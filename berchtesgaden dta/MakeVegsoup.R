@@ -24,7 +24,7 @@ obj <- Vegsoup(XZ, Y, coverscale = "domin")
 
 #	add coordinates from polygon
 pg <- vect("~/Documents/vegsoup-data/berchtesgaden dta/sites.shp")
-pg0 <- project(pg, CRS("+init=epsg:3857"))
+pg0 <- project(pg, "epsg:3857")
 #	calculate accuracy
 #	initialize a vector to store maximum diameters
 d <- numeric(nrow(pg0))
