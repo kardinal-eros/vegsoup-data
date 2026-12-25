@@ -192,6 +192,10 @@ replace `fest prat appe` (*Festuca appenina*) with `fest apen` (*Festuca apennin
 
 > ./berchtesgaden dta  
 
+rename `circ lute` (*Circaea lutetiana*) to `circ lute lute` (*Circaea lutetiana ssp. lutetiana*)
+
+> ./monte negro dta  
+
 
 Lichens
 -------
