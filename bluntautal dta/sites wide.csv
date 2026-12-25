@@ -5,10 +5,10 @@ bt03,100,30,30,3,99,1,17,7,3,1.1,0.3,16,16,S,40,1,0,100,"2015-03-15, 2015-08-26"
 bt04,100,25,35,20,99,3,13,9,3.5,1.2,0.3,16,16,S,40,1,0,100,"2015-03-15, 2015-08-26",47.580638,13.138311,10,FAG-05B,Melico-Tilion platyphylli Passarge et G. Hofmann 1968,Tilenion platyphylli,,,,"Bluntautal, Hangfuß Schönbachkopf",R. Kaiser
 bt05,100,30,45,25,100,1,15,8,4.5,1.3,0.3,16,16,S,45,3,0,100,"2015-03-15, 2015-08-26",47.580696,13.138653,10,FAG-05B,Melico-Tilion platyphylli Passarge et G. Hofmann 1968,Tilenion platyphylli,,,,"Bluntautal, Hangfuß Schönbachkopf",R. Kaiser
 bt06,100,20,40,1,100,3,14,10,3,1.1,0.3,16,16,S,45,0,0,100,"2015-03-15, 2015-08-26",47.580778,13.139270,10,FAG-05B,Melico-Tilion platyphylli Passarge et G. Hofmann 1968,Tilenion platyphylli,,,,"Bluntautal, Hangfuß Schönbachkopf",R. Kaiser
-bt07,50,30,3,1,35,1,13,7,2,0.7,0.2,16,16,S,45,0,0,100,"2015-03-15, 2015-08-26",47.580629,13.139725,10,,unclassified,,,,,"Bluntautal, Hangfuß Schönbachkopf",R. Kaiser
+bt07,50,30,3,1,35,1,13,7,2,0.7,0.2,16,16,S,45,0,0,100,"2015-03-15, 2015-08-26",47.580629,13.139725,10,UNC,unclassified,,,,,"Bluntautal, Hangfuß Schönbachkopf",R. Kaiser
 btx01,,,,,,,,,,,,,,,,,,,2017-03-12,47.57996,13.13456,20,FAG-05B,Melico-Tilion platyphylli Passarge et G. Hofmann 1968,Tilenion platyphylli,,,"planned, easy","Bluntautal, Hangfuß Schönbachkopf",R. Kaiser
-btx02,,,,,,,,,,,,,,,,,,,2017-03-12,47.57913,13.13184,20,,unclassified,,,,"planned, easy","Bluntautal, Hangfuß Schönbachkopf",R. Kaiser
-btx03,,,,,,,,,,,,,,,,,,,2017-03-12,47.57943,13.13053,20,,unclassified,,,,"planned, easy","Bluntautal, Hangfuß Schönbachkopf",R. Kaiser
+btx02,,,,,,,,,,,,,,,,,,,2017-03-12,47.57913,13.13184,20,UNC,unclassified,,,,"planned, easy","Bluntautal, Hangfuß Schönbachkopf",R. Kaiser
+btx03,,,,,,,,,,,,,,,,,,,2017-03-12,47.57943,13.13053,20,UNC,unclassified,,,,"planned, easy","Bluntautal, Hangfuß Schönbachkopf",R. Kaiser
 btx04,,,,,,,,,,,,,,,,,,,2017-03-12,47.57831,13.12787,20,FAG-02B,Fagion sylvaticae Luquet 1926,Lonicero alpigenae-Fagenion,,,"planned, easy","Bluntautal, Hangfuß Schönbachkopf",R. Kaiser
 btx05,,,,,,,,,,,,,,,,,,,2017-03-12,47.57838,13.12739,20,FAG-05B,Melico-Tilion platyphylli Passarge et G. Hofmann 1968,Tilenion platyphylli,,,"planned, easy","Bluntautal, Hangfuß Schönbachkopf",R. Kaiser
 btx06,,,,,,,,,,,,,,,,,,,2017-03-12,47.57830,13.12664,20,FAG-05B,Melico-Tilion platyphylli Passarge et G. Hofmann 1968,Tilenion platyphylli,,,"planned, easy","Bluntautal, Hangfuß Schönbachkopf",R. Kaiser
