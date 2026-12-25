@@ -38,7 +38,7 @@ ii <- c(
 	"ruttner1994",
 	"sobotik1998",
 	"schwarz1989",
-	"stadler1991", # to be deleted
+	"stadler1991",
 	"stadler1992", # to be deleted
 	"surina2004",
 #	occurrence plots only
