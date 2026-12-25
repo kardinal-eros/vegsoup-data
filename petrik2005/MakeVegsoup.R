@@ -1,7 +1,7 @@
 library(vegsoup)
 require(bibtex)
 
-path <- "~/Documents/vegsoup-data/Petrik2005"
+path <- "~/Documents/vegsoup-data/petrik2005"
 bib <- read.bib(file.path(path, "references.bib"), encoding = "UTF-8"); key <- bib$key
 
 #	read digitized table 
