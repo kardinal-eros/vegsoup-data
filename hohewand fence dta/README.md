@@ -44,6 +44,7 @@ Meaning of columns is as follows:
 + `scree`: proportion of stones and loose gravel  (sums to 100 with parameters rock and soil)
 + `soil`: proportion of bare soil  (sums to 100 with parameters rock and scree)
 + `litter`: cover of plant litter
++ `alliance.code`, `alliance`: EuroVegChecklist alliance, `UNC` (unclassified) for all plots so far
 
 File `species.csv`: (;-separated, UTF-8) contains species frequency data of sampling frames.
 
