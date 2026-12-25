@@ -14,9 +14,9 @@ X <- species(file, sep = ",")[, 1:4]
 X$cov <- gsub(",", ".", X$cov, fixed = TRUE)
 #X$plot <- sprintf("kal%03d", as.numeric(X$plot))
 
-file <- "~/Documents/vegsoup-data/kalkalpen lichen dta/sites.csv"
+file <- "~/Documents/vegsoup-data/kalkalpen lichen dta/sites wide.csv"
 # promote to class "Sites"
-Y <- sites(file, sep = ",")
+Y <- stackSites(file = file, sep = ",", dec = ".")
 #	plot numbers are padded with blanks
 Y$plot <- trimws(Y$plot)
 #Y$plot <- sprintf("kal%03d", as.numeric(Y$plot))

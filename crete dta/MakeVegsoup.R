@@ -9,9 +9,9 @@ file <- file.path(path, "species.csv")
 X <- species(file, sep = ",")
 X <- X[, 1:4]
 
-file <- file.path(path, "sites.csv")
+file <- file.path(path, "sites wide.csv")
 #	promote to class "Sites"
-Y <- sites(file, sep = ",")
+Y <- stackSites(file = file, sep = ",", dec = ".")
 
 file <- "~/Documents/vegsoup-data/crete dta/taxonomy.csv"
 #	promote to class "SpeciesTaxonomy"
