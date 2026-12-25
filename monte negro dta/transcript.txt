@@ -1,0 +1,113 @@
+BEGIN HEAD
+plot                                          mmmmmm
+                                              nnnnnn
+                                              000000
+                                              123456
+richness                                      11 432
+                                              329320
+                                                    
+END HEAD
+BEGIN TABLE
+Abies alba                                tl1 ...2..
+Acer pseudoplatanus                           ....1.
+Fagus sylvatica                               ....1.
+Acer heldreichii ssp. heldreichii             .....4
+Abies alba                                tl2 ...11.
+Fagus sylvatica                               ...121
+Acer pseudoplatanus                           ....2.
+Acer pseudoplatanus                        sl ...1+.
+Fagus sylvatica                               ...122
+Fraxinus excelsior                            ...+..
+Rhamnus fallax                                ...21.
+Ribes petraeum                                ...+..
+Sambucus nigra                                ...2..
+Acer heldreichii ssp. heldreichii             ....12
+Carex acuta                                hl 3.4...
+Carex hartmanii                               2.....
+Cirsium sp.                                   +.....
+Filipendula ulmaria s.lat.                    1.....
+Galium palustre s.lat.                        1.....
+Geum rivale                                   1.....
+Mentha aquatica                               1.....
+Parnassia palustris                           +.....
+Potentilla erecta                             +.....
+Ranunculus auricomus agg.                     1.....
+Ranunculus repens                             2.+...
+Allium sp.                                    .+....
+Asplenium ceterach                            .2....
+Asplenium trichomanes s.lat.                  .1....
+Erysimum sylvestre s.str.                     .1....
+Galium sp.                                    .1....
+Leontodon hispidus s.lat.                     .1....
+Melica ciliata s.str.                         .2....
+Pseudoturritis turrita                        .+....
+Sedum album                                   .1....
+Sedum dasyphyllum                             .1....
+Sedum sp.                                     .1....
+Silene vulgaris s.lat.                        .2....
+Cirsium arvense                               ..r...
+Equisetum arvense                             ..+...
+Eupatorium cannabinum                         ..+...
+Lycopus europaeus s.lat.                      ..1...
+Lysimachia vulgaris                           ..2...
+Ranunculus aquatilis agg.                     ..+...
+Rorippa palustris                             ..1...
+Abies alba                                    ...11.
+Acer pseudoplatanus                           ...1+.
+Actaea spicata                                ...2+.
+Anthriscus nitidus                            ...r..
+Aremonia agrimonoides ssp. agrimonoides       ...+..
+Asarum europaeum ssp. caucasicum              ...1..
+Athyrium filix-femina                         ...12.
+Campanula pichleri Vis.                       ...r..
+Cardamine bulbifera                           ...111
+Cardamine enneaphyllos                        ...11.
+Clinopodium grandiflorum                      ...r..
+Dryopteris carthusiana s.str.                 ...1..
+Dryopteris filix-mas s.str.                   ...221
+Euphorbia amygdaloides ssp. amygdaloides      ...+..
+Fagus sylvatica                               ...1+2
+Galeobdolon luteum agg.                       ...11+
+Galium odoratum                               ...12.
+Geranium reflexum                             ...+..
+Geranium robertianum s.str.                   ...+1+
+Impatiens noli-tangere                        ...+..
+Lactuca muralis                               ...+..
+Lilium martagon                               ...+.+
+Lunaria rediviva                              ...+..
+Oxalis acetosella                             ...++1
+Paris quadrifolia                             ...11.
+Polystichum aculeatum s.str.                  ...+..
+Polygonatum verticillatum                     ...1+.
+Prenanthes purpurea                           ...1+.
+Ranunculus aconitifolius                      ...+..
+Rubus sect. Rubus                             ...2..
+Salvia glutinosa                              ...+..
+Sanicula europaea                             ...+..
+Saxifraga rotundifolia ssp. rotundifolia      ...++1
+Senecio hercynicus ssp. dalmaticus            ...++.
+Symphytum tuberosum s.lat.                    ...1..
+Thalictrum aquilegiifolium                    ...+..
+Urtica dioica s.lat.                          ...+1.
+Veronica montana                              ...+..
+Viola reichenbachiana                         ...+.+
+Acer heldreichii ssp. heldreichii             ....11
+Adenostyles alliariae ssp. orientalis         ....22
+Aegopodium podagraria                         ....11
+Allium ursinum ssp. ursinum                   ....22
+Anemone nemorosa                              ....1.
+Circaea alpina                                ....+.
+Circaea lutetiana ssp. lutetiana              ....+.
+Doronicum austriacum                          ....+.
+Geranium sylvaticum                           ....++
+Milium effusum ssp. alpicolum                 ....+.
+Myosotis sylvatica s.str.                     ....+1
+Ranunculus lanuginosus                        ....1.
+Stellaria nemorum s.str.                      ....23
+Adoxa moschatellina                           .....+
+Plantago reniformis                           .....+
+Rumex alpinus                                 .....2
+Veratrum album ssp. album                     .....1
+Calliergonella cuspidata                   ml 2.....
+Drepanocladus aduncus                         1.....
+END TABLE
