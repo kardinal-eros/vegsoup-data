@@ -20,7 +20,7 @@ XZ <- SpeciesTaxonomy(X, file.y = file)
 obj <- Vegsoup(XZ, Y, coverscale = "braun.blanquet")
 
 #	order layer
-layers(obj)	 <- c("tl", "sl", "hl")
+layers(obj)	 <- c("tl1", "tl2", "sl", "hl", "ml")
 
 #	assign result object
 assign(key, obj)
