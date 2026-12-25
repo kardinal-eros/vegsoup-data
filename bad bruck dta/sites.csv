@@ -12,7 +12,7 @@ bb01a,hhl1,"0,8"
 bb01a,hhl2,"0,3"
 bb01a,plsx,5
 bb01a,plsy,5
-bb01a,expo,0
+bb01a,expo,F
 bb01a,slope,0
 bb01a,date,2010-05-24
 bb01a,soil,
@@ -30,7 +30,7 @@ bb01b,hhl1,"0,7"
 bb01b,hhl2,"0,2"
 bb01b,plsx,5
 bb01b,plsy,5
-bb01b,expo,0
+bb01b,expo,F
 bb01b,slope,0
 bb01b,date,2010-05-24
 bb01b,soil,
@@ -66,7 +66,7 @@ bb03a,hhl1,"1,5"
 bb03a,hhl2,"0,8"
 bb03a,plsx,4
 bb03a,plsy,8
-bb03a,expo,0
+bb03a,expo,F
 bb03a,slope,0
 bb03a,date,2010-05-24
 bb03a,soil,
