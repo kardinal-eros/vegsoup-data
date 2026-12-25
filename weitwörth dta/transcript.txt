@@ -56,7 +56,7 @@ Leucanthemum ircutianum                       ...2
 Lotus corniculatus s.str.                     ...+
 Luzula campestris s.str.                      ...+
 Medicago lupulina                             ...+
-Medicago falcata × varia                      ...+
+Medicago × varia                              ...+
 Plantago media                                ...r
 Rubus caesius                                 ...r
 Salix alba                                    ...r
