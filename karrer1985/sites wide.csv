@@ -1,0 +1,5 @@
+plot,cov,tcov,scov,hcov,mcov,htl,hsl,hhl1,hhl2,plsx,plsy,expo,slope,date,latitude,longitude,accuracy,alliance.code,alliance,ibex,rupi,soil,rock.type,rock.soil.verbose,location,observer
+7,5,0,0,5,0,0,0,0.5,0,1,5,S,70,1984-05-16,48.082930N,16.268420E,500,UNC,unclassified,no,no,shallow,precipice,unbekannt,"Niederösterreich, Kalenderberg, Tabelle 1, Karrer 1985, Aufnahme 7",G. Karrer
+8,3,0,0,3,0,0,0,0.5,0,1,6,S,50,1984-05-16,48.082930N,16.268420E,500,UNC,unclassified,no,no,shallow,precipice,unbekannt,"Niederösterreich, Kalenderberg, Tabelle 1, Karrer 1985, Aufnahme 8",G. Karrer
+9,60,0,0,60,0,0,0,0.5,0,1,5,NE,30,1984-05-16,48.082930N,16.268420E,500,UNC,unclassified,no,no,shallow,precipice,unbekannt,"Niederösterreich, Kalenderberg, Tabelle 1, Karrer 1985, Aufnahme 9",G. Karrer
+10,3,0,0,3,0,0,0,0.5,0,1,10,NE,90,1984-05-16,48.082930N,16.268420E,500,UNC,unclassified,no,no,shallow,precipice,unbekannt,"Niederösterreich, Kalenderberg, Tabelle 1, Karrer 1985, Aufnahme 10",G. Karrer

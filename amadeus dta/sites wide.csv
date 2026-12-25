@@ -1,0 +1,20 @@
+plot,cov,t1cov,t2cov,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,date,latitude,longitude,accuracy,altitude,alliance.code,alliance,association,soil,comment,location,observer
+aa01a,100,0,0,0,100,3,0,0,0,0.8,0.3,5,5,F,0,2010-05-11,47.799920N,13.002039E,5,384,UNC,unclassified,Lolietum multiflorae Dietl et Lehmann 1975,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa01b,100,0,0,0,100,3,0,0,0,0.8,0.25,5,5,F,0,2010-05-11,47.801533N,13.001295E,5,386,UNC,unclassified,Lolietum multiflorae Dietl et Lehmann 1975,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa01c,100,0,0,0,100,3,0,0,0,0.7,0.25,5,5,F,0,2010-05-11,47.803912N,13.000013E,5,389,UNC,unclassified,Lolietum multiflorae Dietl et Lehmann 1975,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa01d,100,0,0,0,100,1,0,0,0,0.8,0.3,5,5,F,0,2010-05-18,47.798191N,13.002983E,5,387,UNC,unclassified,Pastinaco-Arrhenatheretum Passarge 1964,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa01e,98,0,0,0,98,5,0,0,0,0.7,0.3,5,5,F,0,2010-05-18,47.798531N,13.002821E,5,388,UNC,unclassified,Pastinaco-Arrhenatheretum Passarge 1964,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa02a,100,0,0,0,100,5,0,0,0,0.9,0.25,5,5,F,0,2010-05-11,47.794705N,12.995930E,5,387,UNC,unclassified,Lolietum multiflorae Dietl et Lehmann 1975,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa02b,100,0,0,0,100,5,0,0,0,0.8,0.4,5,5,F,0,2010-05-11,47.794449N,12.996898E,5,383,UNC,unclassified,Lolietum multiflorae Dietl et Lehmann 1975,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa02c,95,75,0,45,50,5,16,0,3,0.5,0.2,4,10,N,20,2010-05-11,47.795191N,12.995854E,5,390,UNC,unclassified,keine Zuordnung möglich/sinnvoll,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa02d,100,95,0,5,80,5,22,0,5,1,0.1,25,10,F,0,2010-05-11,47.795812N,12.995339E,5,389,UNC,unclassified,Galio sylvatici-Carpinetum Oberd. 1957 p.p.,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa02e,100,0,0,0,100,5,0,0,0,0.8,0.3,5,5,F,0,2010-05-11,47.796105N,12.995731E,5,389,UNC,unclassified,Pastinaco-Arrhenatheretum Passarge 1964,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa02f,97,0,0,0,97,5,0,0,0,8,0.3,5,5,F,0,2010-05-11,47.797720N,12.995287E,5,385,UNC,unclassified,Pastinaco-Arrhenatheretum Passarge 1964,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa03a,98,0,0,0,98,3,0,0,0,0.7,0.2,5,5,F,0,2010-05-11,47.792139N,13.007069E,5,380,UNC,unclassified,Pastinaco-Arrhenatheretum Passarge 1964 p.p.,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa03b,98,0,0,0,95,15,0,0,0,0.6,0.1,5,5,F,0,2010-05-11,47.792483N,13.006996E,5,379,UNC,unclassified,Pastinaco-Arrhenatheretum Passarge 1964 p.p.,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa03c,85,0,0,0,85,2,0,0,0,0.5,0.1,5,5,F,0,2010-05-11,47.792566N,13.008105E,5,380,UNC,unclassified,Trifolio repentis-Veronicetum filiformis N. Müller 1988,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa03d,95,0,0,0,90,10,0,0,0,0.6,0.2,5,5,F,0,2010-05-18,47.793412N,13.006364E,5,375,UNC,unclassified,Pastinaco-Arrhenatheretum Passarge 1964 p.p.,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa03e,100,0,0,0,85,80,0,0,0,0.5,0.2,5,5,F,0,2010-05-18,47.792868N,13.006916E,5,383,UNC,unclassified,Pastinaco-Arrhenatheretum Passarge 1964 p.p.,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa04a,100,0,0,0,100,3,0,0,0,1,0.4,5,5,F,0,2010-05-11,47.787686N,13.000156E,5,393,UNC,unclassified,Ranunculo repentis-Alopecuretum pratensis Ellmauer 1993,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa04b,100,0,0,0,100,3,0,0,0,0.7,0.3,5,5,F,0,2010-05-11,47.787511N,13.000925E,5,387,UNC,unclassified,Ranunculo repentis-Alopecuretum pratensis Ellmauer 1993,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser
+aa04c,100,0,0,0,100,3,0,0,0,0.7,0.3,5,5,F,0,2010-05-11,47.788099N,13.001459E,5,391,UNC,unclassified,Ranunculo repentis-Alopecuretum pratensis Ellmauer 1993,,,Umfeld Flughafen Salzburg,T. Eberl & R. Kaiser

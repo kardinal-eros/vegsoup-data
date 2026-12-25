@@ -1,0 +1,20 @@
+plot,cov,tcov,scov,hcov,mcov,htl,hsl,hhl1,hhl2,plsx,plsy,expo,exp,slope,date,latitude,longitude,altitude,alliance.code,alliance,syntaxon,comment,location,observer
+ga01,98,0,0,90,50,0,0,35,60,10,15,,SSW,30,2008-08-12,47.079429N,13.055867E,1895,UNC,unclassified,Rhododendretum ferruginei Rübel 1911,,Bockhartsee,T. Eberl & R. Kaiser
+ga02,98,0,3,98,2,0,3,45,120,10,15,,S,30,2008-08-12,47.080170N,13.051597E,1895,UNC,unclassified,Rhododendretum ferruginei Rübel 1911,,Bockhartsee,T. Eberl & R. Kaiser
+ga03,85,0,0,85,50,0,0,30,70,10,15,,S,30,2008-08-12,47.080334N,13.048882E,1901,UNC,unclassified,Rhododendretum ferruginei Rübel 1911,,Bockhartsee,T. Eberl & R. Kaiser
+ga04,90,0,0,90,5,0,0,15,30,3,6,,S,40,2008-08-12,47.083015N,13.030201E,2159,UNC,unclassified,Loiseleurio-caricetum curvulae Pitschmann et al. 1980,,Bockhartsee,T. Eberl & R. Kaiser
+ga05,97,0,0,97,1,0,0,40,70,5,5,,SO,30,2008-08-12,47.082643N,13.030224E,2141,UNC,unclassified,Caricetum ferruginei Lüdi 1921,,Bockhartsee,T. Eberl & R. Kaiser
+ga06,100,0,0,100,1,0,0,60,80,6,4,,SO,30,2008-08-12,47.082764N,13.030686E,2116,UNC,unclassified,Caricetum ferruginei Lüdi 1921,,Bockhartsee,T. Eberl & R. Kaiser
+ga07,95,0,0,95,5,0,0,45,90,5,5,,SO,35,2008-08-12,47.083316N,13.032671E,2100,UNC,unclassified,Chaerophyllo villarsii-Agrostietum schradderianae Grabherr 1993,,Bockhartsee,T. Eberl & R. Kaiser
+ga08,100,0,0,70,100,0,0,30,30,7,7,,F,0,2008-08-12,47.080975N,13.038829E,2049,UNC,unclassified,Caricetum goodenowii Braun 1915,,Bockhartsee,T. Eberl & R. Kaiser
+ga09,100,0,0,98,60,0,0,50,90,7,7,,F,0,2008-08-12,47.081002N,13.039086E,2067,UNC,unclassified,Caricetum rostratae Osvald 1923 em. Dierßen 1982,,Bockhartsee,T. Eberl & R. Kaiser
+ga10,98,0,0,98,40,0,0,35,70,7,7,,F,0,2008-08-12,47.080172N,13.038938E,2057,UNC,unclassified,Caricetum goodenowii Braun 1915,,Bockhartsee,T. Eberl & R. Kaiser
+ga11,85,0,0,80,25,0,0,20,50,5,5,,F,0,2008-08-12,47.080798N,13.041644E,2050,UNC,unclassified,Amblystegio intermedii-Scirpetum austriaci Nordhagen 1928 em. Dierßen 1982,,Bockhartsee,T. Eberl & R. Kaiser
+ga12,70,0,0,60,25,0,0,10,20,5,3,,N,5,2008-08-12,47.080310N,13.042200E,2046,UNC,unclassified,Loiseleurio-Cetrarietum Br.-Bl. Et al. 1939,,Bockhartsee,T. Eberl & R. Kaiser
+ga13,100,0,0,98,80,0,0,30,70,7,5,,NO,40,2008-08-12,47.079114N,13.043894E,2011,UNC,unclassified,Rhododendretum ferruginei Rübel 1911,,Bockhartsee,T. Eberl & R. Kaiser
+ga14,100,0,95,85,50,0,5,80,200,10,10,,N,25,2008-08-12,47.078045N,13.045398E,1984,UNC,unclassified,Alnetum viridis Beger 1922,,Bockhartsee,T. Eberl & R. Kaiser
+vsb0227,35,0,0,35,0,0,0,0,0,4,4,NW,,20,2004-07-20,47.10135N,13.04204E,2203,UNC,unclassified,,,Erzwies N Silberpfenning ,T. Eberl & R. Kaiser
+vsb0228,65,0,0,65,0,0,0,0,0,3,3,N,,25,2004-07-20,47.10044N,13.04154E,2238,UNC,unclassified,,"nördlicher fingerartiger Ausläufer, 3m SW eines Stolleneinganges",Erzwies N Silberpfenning ,T. Eberl & R. Kaiser
+vsb0229,35,0,0,35,0,0,0,0,0,4,4,NW,,35,2004-07-20,47.09991N,13.04181E,2256,UNC,unclassified,,,Erzwies N Silberpfenning ,T. Eberl & R. Kaiser
+vsb0230,35,0,0,35,0,0,0,0,0,3,3,N,,30,2004-07-20,47.09896N,13.04101E,2273,UNC,unclassified,,,Erzwies N Silberpfenning ,T. Eberl & R. Kaiser
+vsb0231,45,0,0,45,0,0,0,0,0,3,3,N,,5,2004-07-20,47.09768N,13.04033E,2318,UNC,unclassified,,Flachgelände im nördlichen Zwickelbereich,Erzwies N Silberpfenning ,T. Eberl & R. Kaiser

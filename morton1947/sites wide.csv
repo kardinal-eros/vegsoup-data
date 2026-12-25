@@ -1,0 +1,7 @@
+plot,cov,tcov1,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,stones,date,latitude,longitude,accuracy,precision.vertical,altitude,alliance.code,alliance,soil,comment,location,observer
+Morton1947:1158a,10,0,5,10,1,0,0,1,0,0,20,20,S,35,0,0,0,1947-07-15,47.643642N,13.90885E,200,50,730,UNC,unclassified,,Nr. 1158a,"Gößler Wand (Gösslwand), Wand oberhalb Blockhalde",F. Morton
+Morton1947:1159,10,0,0,10,1,0,0,0,0,0,20,20,S,20,0,0,0,1947-07-15,47.64339N,13.908981E,200,50,720,UNC,unclassified,,Nr. 1159,Schutthalde am Fuße der Gößler Wand (Gösslwand),F. Morton
+Morton1947:1170a,10,0,0,10,1,0,0,0,0,0,20,20,S,85,0,0,0,1939-08-09,47.659161N,13.625504E,200,50,1150,UNC,unclassified,,Nr. 1170a,Ewige Wand bei Anzenau,F. Morton
+Morton1947:453,10,5,5,10,1,8,0,1.5,0,0,20,20,S,35,0,0,0,1939-08-18,47.5287N,14.0637E,200,50,720,UNC,unclassified,,Nr. 453,Schutthang mit Felsbänken zwischen Bahnhaltestelle Pürgg und dem Orte (Burgstall),F. Morton
+Morton1947:453a,10,0,0,10,1,0,0,0,0,0,20,20,S,75,0,0,0,1939-08-18,47.5289N,14.0644E,200,50,720,UNC,unclassified,,Nr. 453a,stark geneigte Platten zwischen Bahnhaltestelle Pürgg und dem Orte (Burgstall),F. Morton
+Morton1947:456,10,0,5,10,1,0,0,2.5,0,0,20,20,S,15,0,0,0,1939-08-18,47.5286N,14.052E,200,50,710,UNC,unclassified,,Nr. 456,Schutthalde bei Untergrimming,F. Morton

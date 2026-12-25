@@ -1,0 +1,72 @@
+plot,cov,tcov,scov,hcov,mcov,htl,hss,hhl,plsx,plsy,exp,slope,date,latitude,longitude,accuracy,alliance.code,alliance,soil,comment,remarks,location,location.verbose,observer
+tc10a,70,45,25,35,5,8,3,0.7,20,10,SE,45,2006-01-01,47.257944N,10.870254E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc11a,85,0,0,85,35,0,0,1,2.5,6,NW,25,2006-01-01,47.293543N,10.840998E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc12a,95,0,0,95,5,0,0,1,3,4,NW,5,2006-01-01,47.291833N,10.841127E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc13a,90,0,0,90,5,0,0,0.6,3,4,NW,5,2006-01-01,47.291737N,10.840624E,10,UNC,unclassified,,zweiter Aufwuchs,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc14a,100,0,0,70,80,0,0,1.8,3,4,F,0,2006-01-01,47.292416N,10.839599E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc14b,100,0,0,90,80,0,0,0.8,3,3,F,0,2006-01-01,47.29233N,10.838739E,10,UNC,unclassified,,,exact date unknown,Tschirgant,Erhebung in Wiese,T. Eberl & R. Kaiser
+tc15a,95,0,0,90,30,0,0,0.75,5,5,NW,3,2006-01-01,47.289979N,10.839325E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc15b,95,0,0,80,80,0,0,0.65,2,4,N,20,2006-01-01,47.28921N,10.838392E,10,UNC,unclassified,,,exact date unknown,Tschirgant,an der Boeschung suedwestlich Stadel,T. Eberl & R. Kaiser
+tc16a,90,0,0,90,5,0,0,0.75,4,4,NW,4,2006-01-01,47.288778N,10.840424E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc17a,95,0,0,95,50,0,0,0.75,5,5,NW,6,2006-01-01,47.288161N,10.839665E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc18a,95,60,15,80,60,12,2,0.5,20,20,NW,4,2006-01-01,47.290524N,10.840269E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc18b,98,65,30,95,60,14,3,1,20,20,W,5,2006-01-01,47.293302N,10.842688E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc18c,100,70,3,95,80,9,3,0.75,20,20,N,3,2006-01-01,47.293137N,10.845265E,10,UNC,unclassified,,,exact date unknown,Tschirgant,suedlich Rueckeweg,T. Eberl & R. Kaiser
+tc1a,90,0,0,0,0,0,0,0.5,4,4,F,0,2006-01-01,47.25536N,10.868828E,10,UNC,unclassified,,zweiter Aufwuchs,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc1b,80,0,0,80,5,0,0,0.8,4,2,S,45,2006-01-01,47.254878N,10.868097E,10,UNC,unclassified,,,exact date unknown,Tschirgant,Boeschung im Suedwesten,T. Eberl & R. Kaiser
+tc27a,100,0,0,100,10,0,0,2,3,3,W,1,2006-01-01,47.292629N,10.840223E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc28a,100,0,0,80,90,0,0,0.75,4,4,F,0,2006-01-01,47.294364N,10.84049E,10,UNC,unclassified,Torf,,exact date unknown,Tschirgant,zentral,T. Eberl & R. Kaiser
+tc29a,100,65,25,85,30,15,5,0.5,20,20,F,0,2006-01-01,47.295365N,10.841954E,10,UNC,unclassified,,,exact date unknown,Tschirgant,im zentralen lichten und grasreichen Teil,T. Eberl & R. Kaiser
+tc2a,80,80,5,5,0,8,4,0.5,10,20,SO,25,2006-01-01,47.255928N,10.868543E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc2b,90,80,50,35,0,8,4,0.5,10,20,SO,25,2006-01-01,47.255828N,10.86878E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc33a,95,75,55,90,20,12,3,0.75,10,20,F,0,2006-01-01,47.297135N,10.842302E,10,UNC,unclassified,Grauer Auboden,,exact date unknown,Tschirgant,im oestlichen Drittel,T. Eberl & R. Kaiser
+tc34a,95,12,8,85,15,6,3,1.5,5,4,W,1,2006-01-01,47.29245N,10.842138E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc35a,98,9,5,60,15,8,4,1,5,4,W,3,2006-01-01,47.293714N,10.842996E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc36a,95,90,5,60,5,0,0,1.5,5,4,NW,5,2006-01-01,47.294937N,10.843087E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc37a,90,0,40,70,65,0,4,50,25,25,N,30,2006-01-01,47.290888N,10.843366E,10,UNC,unclassified,,,exact date unknown,Tschirgant,Naturverjuegung in Schottergrube,T. Eberl & R. Kaiser
+tc38a,95,0,0,90,50,0,0,0.75,3,4,F,0,2006-01-01,47.293663N,10.840352E,10,UNC,unclassified,Anmoor,,exact date unknown,Tschirgant,zentral,T. Eberl & R. Kaiser
+tc39a,100,50,70,80,20,6,3,1,6,20,F,0,2006-01-01,47.294252N,10.841375E,10,UNC,unclassified,,,exact date unknown,Tschirgant,beiderseits an Graben,T. Eberl & R. Kaiser
+tc39b,100,65,50,80,20,10,5,1.5,8,30,F,0,2006-01-01,47.296222N,10.843285E,10,UNC,unclassified,,,exact date unknown,Tschirgant,beiderseits an Graben,T. Eberl & R. Kaiser
+tc3a,100,60,10,80,65,8,4,0.5,10,20,SE,10,2006-01-01,47.254263N,10.866994E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc3b,90,30,70,70,35,6,2.5,0.5,10,20,SE,10,2006-01-01,47.252743N,10.864944E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc40a,100,0,0,100,80,0,0,0.75,4,4,W,5,2006-01-01,47.299695N,10.847258E,10,UNC,unclassified,,,exact date unknown,Tschirgant,gemaehter Mittelteil,T. Eberl & R. Kaiser
+tc41a,98,0,0,95,10,0,0,0.75,4,4,W,5,2006-01-01,47.292695N,10.841559E,10,UNC,unclassified,,,exact date unknown,Tschirgant,etwa in der Mitte,T. Eberl & R. Kaiser
+tc42a,85,0,0,60,70,0,0,0.75,6,3,SSE,5,2006-01-01,47.247376N,10.856516E,10,UNC,unclassified,,,exact date unknown,Tschirgant,westlicher Teil,T. Eberl & R. Kaiser
+tc43a,40,7,20,25,0,7,3,1,15,15,SSE,35,2006-01-01,47.24681N,10.856352E,10,UNC,unclassified,konsolidierter Schotter,,exact date unknown,Tschirgant,Hanganriss Schlierenzau,T. Eberl & R. Kaiser
+tc44a,100,0,0,100,20,0,0,0.75,4,4,SE,15,2006-01-01,47.29945N,10.839455E,10,UNC,unclassified,,,exact date unknown,Tschirgant,offener Bereich Tomahuegel,T. Eberl & R. Kaiser
+tc4a,40,0,5,35,1,0,2.5,0.7,3,4,SE,70,2006-01-01,47.250877N,10.859893E,10,UNC,unclassified,,"in steilem kompaktem plattigem Fels, ca. 15m W Stromleitung",exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc5a,95,65,80,80,30,9,4,1,5,30,SE,20,2006-01-01,47.252499N,10.865259E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc6a,95,65,70,30,10,9,4,1,10,15,SE,10,2006-01-01,47.258046N,10.871616E,10,UNC,unclassified,,"inmhomogener, gestoerter Bestand",exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc7a,30,0,18,15,0,0,4,0.7,20,30,SSE,40,2006-01-01,47.254749N,10.862917E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc8a,70,5,50,60,5,6,4,0.5,20,30,SSE,35,2006-01-01,47.255864N,10.863007E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc9a,98,60,15,95,15,8,3,0.5,20,25,SSE,5,2006-01-01,47.255287N,10.865274E,10,UNC,unclassified,,,exact date unknown,Tschirgant,,T. Eberl & R. Kaiser
+tc9b,75,45,35,70,5,6,2,0.75,10,20,S,15,2006-01-01,47.258996N,10.870424E,10,UNC,unclassified,,junges Stadium,exact date unknown,Tschirgant,oestlich Murgang,T. Eberl & R. Kaiser
+tc9c,95,45,10,90,40,7,3,0.75,15,15,S,15,2006-01-01,47.259382N,10.870573E,10,UNC,unclassified,,aelteres Stadium,exact date unknown,Tschirgant,oestlich Murgang etwas oberhalb von 9b,T. Eberl & R. Kaiser
+tcq1,98,0,0,80,80,0,0,0.3,5,5,N,3,2006-01-01,47.28251N,10.82556E,10,UNC,unclassified,Torf,,exact date unknown,Tschirgant,suedlich kleiner Schlenke,T. Eberl & R. Kaiser
+tcq10,95,0,0,80,45,0,0,0.4,2,4,NW,8,2006-01-01,47.289818N,10.837222E,10,UNC,unclassified,Anmoor,,exact date unknown,Tschirgant,suedoestliches Ufer des Tuempels,T. Eberl & R. Kaiser
+tcq11,80,0,0,80,30,0,0,1,2,4,S,10,2006-01-01,47.297956N,10.847863E,10,UNC,unclassified,Torf,,exact date unknown,Tschirgant,"westlich Wiesenweg, bzw noerdlich Graben",T. Eberl & R. Kaiser
+tcq2,80,0,0,60,50,0,0,0.4,4,4,F,0,2006-01-01,47.281577N,10.825076E,10,UNC,unclassified,Torf,,exact date unknown,Tschirgant,ueberstaute Mulde,T. Eberl & R. Kaiser
+tcq3,90,0,0,45,80,0,0,0.25,4,4,N,5,2006-01-01,47.280681N,10.820058E,10,UNC,unclassified,"Torf, Tuff",,exact date unknown,Tschirgant,bei Pegel,T. Eberl & R. Kaiser
+tcq4,100,0,0,20,100,0,0,0.3,4,3,N,3,2006-01-01,47.280199N,10.821296E,10,UNC,unclassified,Kies,,exact date unknown,Tschirgant,direkt bei Forsthausquelle,T. Eberl & R. Kaiser
+tcq5,95,0,0,85,40,0,0,0.25,7,4,N,8,2006-01-01,47.27852N,10.818571E,10,UNC,unclassified,Anmoor,,exact date unknown,Tschirgant,beiderseits Zaun,T. Eberl & R. Kaiser
+tcq6,85,0,0,80,35,0,0,0.35,5,5,N,10,2006-01-01,47.277985N,10.817258E,10,UNC,unclassified,Torf,,exact date unknown,Tschirgant,5m westlich Zaun,T. Eberl & R. Kaiser
+tcq7,70,0,0,50,40,0,0,0.3,6,5,F,0,2006-01-01,47.277572N,10.817188E,10,UNC,unclassified,"Kies, Schlamm",,exact date unknown,Tschirgant,bei Pegel,T. Eberl & R. Kaiser
+tcq8,100,0,0,98,30,0,0,0.7,5,5,N,3,2006-01-01,47.277116N,10.814448E,10,UNC,unclassified,Anmoor,,exact date unknown,Tschirgant,nordoestlich Mauschlhuettenquelle,T. Eberl & R. Kaiser
+tcq9,90,0,0,10,90,0,0,0.35,2,0.7,NW,5,2006-01-01,47.289809N,10.837142E,10,UNC,unclassified,Anmoor,,exact date unknown,Tschirgant,Quellaustritt im suedwestlichen Bereich des Tuempels,T. Eberl & R. Kaiser
+tcz1,80,0,0,15,80,0,0,0.2,1,1,SE,30,2006-01-01,47.279623N,10.890814E,10,UNC,unclassified,"Dolomitgrus, Tuff",,exact date unknown,Tschirgant,3m unterhalb Rohraustritt,T. Eberl & R. Kaiser
+tcz10,90,0,0,15,90,0,0,0.2,3,2,SE,20,2006-01-01,47.284655N,10.895572E,10,UNC,unclassified,"Fels, Kies",,exact date unknown,Tschirgant,Quelle Bach 1,T. Eberl & R. Kaiser
+tcz11,95,0,0,25,90,0,0,0.3,5,3,SE,20,2006-01-01,47.284554N,10.895889E,10,UNC,unclassified,Torf,,exact date unknown,Tschirgant,neben Bach 1,T. Eberl & R. Kaiser
+tcz12,50,0,0,10,50,0,0,0.1,2,2,F,0,2006-01-01,47.289783N,10.897107E,10,UNC,unclassified,"Kies, Geroell",,exact date unknown,Tschirgant,Quellbereich,T. Eberl & R. Kaiser
+tcz13,95,0,0,80,80,0,0,0.35,2,2,E,15,2006-01-01,47.28885N,10.898525E,10,UNC,unclassified,Anmoor,,exact date unknown,Tschirgant,Quellbereich Bach 8,T. Eberl & R. Kaiser
+tcz14,80,0,0,20,80,0,0,0.15,1,1,E,30,2006-01-01,47.287849N,10.895289E,10,UNC,unclassified,Fels,,exact date unknown,Tschirgant,Quellbereich im Bachbett,T. Eberl & R. Kaiser
+tcz15,95,0,0,95,40,0,0,1,3,3,E,15,2006-01-01,47.28669N,10.896823E,10,UNC,unclassified,Torf,,exact date unknown,Tschirgant,noerdlich Bach 5,T. Eberl & R. Kaiser
+tcz16,85,0,0,85,60,0,0,0.3,3,3,E,15,2006-01-01,47.285613N,10.896336E,10,UNC,unclassified,Anmoor,,exact date unknown,Tschirgant,Quellbereich Bach 2,T. Eberl & R. Kaiser
+tcz17,98,0,0,40,70,0,0,0.15,1,1,NE,10,2006-01-01,47.290144N,10.905942E,10,UNC,unclassified,"Bachgeschiebe,Kies",,exact date unknown,Tschirgant,"direkt am Bach, Kreuzungspunkt",T. Eberl & R. Kaiser
+tcz2,80,0,0,75,25,0,0,0.2,2,2,F,0,2006-01-01,47.2794N,10.89409E,10,UNC,unclassified,,,exact date unknown,Tschirgant,direkt unterhalb Jagdhuettenquelle,T. Eberl & R. Kaiser
+tcz3,80,0,0,80,40,0,0,0.2,4,4,ESE,5,2006-01-01,47.280356N,10.895448E,10,UNC,unclassified,Torf,Viehtritt,exact date unknown,Tschirgant,ca 50 m oberhalb Zusammenfluss zweier Quellbaeche,T. Eberl & R. Kaiser
+tcz4,90,0,0,10,90,0,0,0.2,2,0.5,ENE,3,2006-01-01,47.28052N,10.893136E,10,UNC,unclassified,,,exact date unknown,Tschirgant,Quelle Bach 10,T. Eberl & R. Kaiser
+tcz5,65,0,0,30,50,0,0,0.2,2,2,SE,5,2006-01-01,47.280904N,10.893656E,10,UNC,unclassified,,,exact date unknown,Tschirgant,Quelle Bach 9,T. Eberl & R. Kaiser
+tcz6,90,0,0,5,80,0,0,0.5,1,1,SE,3,2006-01-01,47.28199N,10.896047E,10,UNC,unclassified,Kies,,exact date unknown,Tschirgant,obere Quelle Bach 8,T. Eberl & R. Kaiser
+tcz7,90,0,0,40,85,0,0,0.4,3,3,SE,10,2006-01-01,47.282028N,10.895717E,10,UNC,unclassified,,,exact date unknown,Tschirgant,3m oberhalb z6,T. Eberl & R. Kaiser
+tcz8,50,0,0,15,45,0,0,0.2,1,1.5,SE,45,2006-01-01,47.282977N,10.894735E,10,UNC,unclassified,"Fels, Tuff",,exact date unknown,Tschirgant,Bachbett,T. Eberl & R. Kaiser
+tcz9,90,0,0,50,60,0,0,0.2,2,0.5,F,0,2006-01-01,47.281577N,10.897813E,10,UNC,unclassified,"Schwemmmaterial, Schotter",,exact date unknown,Tschirgant,direkt neben Bach,T. Eberl & R. Kaiser

@@ -9,9 +9,9 @@ file <- "~/Documents/vegsoup-data/javakheti dta/species.csv"
 X <- species(file, sep = ",")
 X <- X[, 1:4]
 
-file <- "~/Documents/vegsoup-data/javakheti dta/sites.csv"
+file <- "~/Documents/vegsoup-data/javakheti dta/sites wide.csv"
 # promote to class "Sites"
-Y <- sites(read.csv2(file, sep = ","))
+Y <- stackSites(file = file, sep = ",", dec = ".")
 
 file <- "~/Documents/vegsoup-data/javakheti dta/taxonomy.csv"
 # promote to class "SpeciesTaxonomy"

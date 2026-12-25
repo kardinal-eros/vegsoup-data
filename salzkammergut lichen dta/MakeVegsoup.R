@@ -8,9 +8,9 @@ X <- species(file, sep = ",")
 X <- X[, 1:4]
 X$cov <- gsub(",", ".", X$cov, fixed = TRUE)
 
-file <- "~/Documents/vegsoup-data/salzkammergut lichen dta/sites.csv"
+file <- "~/Documents/vegsoup-data/salzkammergut lichen dta/sites wide.csv"
 # promote to class "Sites"
-Y <- sites(read.csv2(file, sep = ","))
+Y <- stackSites(file = file, sep = ",", dec = ".")
 
 file <- "~/Documents/vegsoup-data/salzkammergut lichen dta/taxonomy.csv"
 # promote to class "SpeciesTaxonomy"

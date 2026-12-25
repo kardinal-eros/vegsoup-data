@@ -1,0 +1,21 @@
+plot,plsx,plsy,expo,slope,date,latitude,longitude,accuracy,precision.vertical,altitude,alliance.code,alliance,comment,remarks,location,observer
+1,8,10,S,45,2004-01-01,47.102207N,13.498475E,200,20,1200,UNC,unclassified,,date is year of publication,"Lungau, Muhr, Fuß einer Felswand oberhalb Muhr",A. Exner
+2,9,10,S,60,2004-01-01,47.099044N,13.515123E,200,20,1300,UNC,unclassified,,date is year of publication,"Lungau, Muhr, Felsunterkante oberh. Muhr Richtung Mayerhof",A. Exner
+3,10,10,S,55,2004-01-01,47.112043N,13.467066E,200,20,1300,UNC,unclassified,,date is year of publication,"Lungau, W of Jedl, Trockener Felsrasen westl. Jedl",A. Exner
+4,9,10,S,60,2004-01-01,47.112385N,13.466055E,200,20,1250,UNC,unclassified,,date is year of publication,"Lungau, W of Jedl, Felswand ca 200 m westl. Trockener Felsrasen westl. Jedl",A. Exner
+5,7,10,SE,75,2004-01-01,47.08969N,13.547685E,200,20,1000,UNC,unclassified,,date is year of publication,"Lungau, E of Muhr, Trockenfelsen bei Hemerach",A. Exner
+6,9,10,S,30,2004-01-01,47.10385N,13.49588E,200,20,1250,UNC,unclassified,,date is year of publication,"Lungau, Muhr/Jedl, Felsen zwischen Muhr und Jedl kurz vor dem Trawenig-Graben",A. Exner
+7,10,10,S,40,2004-01-01,47.089129N,13.553206E,200,20,1100,UNC,unclassified,,date is year of publication,"Lungau, E of Hemerach, Felsen bei der alten Brücke östl. Hemerach",A. Exner
+8,5,10,S,60,2004-01-01,47.09507N,13.532499E,200,20,1100,UNC,unclassified,,date is year of publication,"Lungau, Maierhof, Felsen oberhalb Maierhof",A. Exner
+9,0,0,S,12,2004-01-01,47.100724N,13.524581E,200,20,1500,UNC,unclassified,,date is year of publication,"Lungau, E of Muhr, Trockenfelsen beim Zeppergraben ca 2 km östl. Muhr",A. Exner
+10,0,0,W,50,2004-01-01,47.020272N,12.340434E,200,20,1560,UNC,unclassified,,date is year of publication,"Ost-Tirol, Virgental, Hinterbichl",A. Exner
+11,0,0,S,40,2004-01-01,47.021712N,12.356865E,200,20,1480,UNC,unclassified,,date is year of publication,"Ost-Tirol, Virgental, near Bichl W of Prägraten",A. Exner
+12,0,0,S,45,2004-01-01,47.004186N,12.424437E,200,20,1300,UNC,unclassified,,date is year of publication,"Ost-Tirol, Virgental, road Obermauer-Bojobach",A. Exner
+13,0,0,S,35,2004-01-01,47.010411N,12.439241E,200,20,1380,UNC,unclassified,,date is year of publication,"Ost-Tirol, Virgental, Obermauern, Steinige steile, verbuschte Heide oberhalb Obermauern",A. Exner
+14,0,0,SE,40,2004-01-01,47.008334N,12.428507E,200,200,1500,UNC,unclassified,,date is year of publication,"Ost-Tirol, Virgental, Budam, Felsiger Steilhang unterhalb Budam",A. Exner
+15,0,0,S,40,2004-01-01,47.006865N,12.423923E,200,20,1410,UNC,unclassified,,date is year of publication,"Ost-Tirol, Virgental, Obermauern-Bojobach, Felsiger Steilhang am Weg Obermauern-Bobojach, östlich des Wegkreuzes",A. Exner
+16,0,0,S,30,2004-01-01,47.005353N,12.434089E,200,20,1400,UNC,unclassified,,date is year of publication,"Ost-Tirol, Virgental, Obermauern; Flachgründiger Trockenhang bei der Burg Obermauern",A. Exner
+17,0,0,S,45,2004-01-01,47.010914N,12.437346E,200,20,1380,UNC,unclassified,,date is year of publication,"Ost-Tirol, Virgental, Obermauern, Treppiger Felsen an der Nilbachbrücke oberhalb Obermauern",A. Exner
+18,0,0,S,40,2004-01-01,47.016658N,12.404584E,200,20,1360,UNC,unclassified,,date is year of publication,"Ost-Tirol, Virgental, Wallhorn, Steiler Felshang unterhalb Wallhorn",A. Exner
+19,0,0,S,40,2004-01-01,47.024059N,12.335408E,200,20,1490,UNC,unclassified,,date is year of publication,"Ost-Tirol, Virgental, Hinterbichl, Felsige Partie oberhalb felsiger Trockenrasen beim Wiesenkreuz oberhalb Hinterbichl",A. Exner
+20,0,0,S,30,2004-01-01,47.018145N,12.404777E,200,20,1410,UNC,unclassified,,date is year of publication,"Ost-Tirol, Virgental, Wallhorn, Verbuschte Weide bei Wallhorn",A. Exner

@@ -1,0 +1,2 @@
+plot,cov,tcov,hcov,mcov,htl,hhl1,hhl2,date,latitude,longitude,accuracy,alliance.code,alliance,syntaxon,rupi,rupi.comment,location,location.verbose,observer
+fv01,80,50,80,1,5,0.3,0.05,2011-05-30,47.818451N,16.101379E,20,UNC,unclassified,Seselietum austriaci,yes,Rupicaprina rupicaprina dung,"Fischauer Vorberge, Burgruine Emmerberg",on top of old limestopne wall,T. Eberl & R. Kaiser

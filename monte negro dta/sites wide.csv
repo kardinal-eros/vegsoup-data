@@ -1,0 +1,7 @@
+plot,cov,tcov1,tcov2,trunk.cov,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,exp,slope,latitude,longitude,precision,altitude,alliance.code,alliance,peat,soil,location,location.verbose
+mn01,70,,,,,70,5,,,,0.1,0.9,4,4,F,0,43.25,18.72,8,1522,UNC,unclassified,no peat,,Stutjeska NP,"lake side, Tranovacko Jezero"
+mn02,30,,,,,25,15,,,,0.2,0.6,4,4,SW,80,43.29,18.69,20,1072,UNC,unclassified,,calcareos rock,Stutjeska NP,"rock beside forest road, valley east of Suha, on the way to Tranovacko Jezero"
+mn03,60,,,,,60,18.68,,,,0.3,0.9,8,2,S,2,42.9,19.6,8,1102,UNC,unclassified,no peat,,Biograska Gora NP,"lake side, Biogradska Jezero"
+mn04,85,25,5,5,35,75,8,40,25,3.5,0.2,1,16,16,SE,15,42.89,19.65,8,1352,UNC,unclassified,,,Biogradska Gora NP,"forest gap, half way to Katun Goles"
+mn05,95,5,25,15,40,85,5,25,9,3,0.2,1,16,16,NW,,42.88,19.6,8,1565,UNC,unclassified,,,Biogradska Gora NP,"forest gap, just below Katun Goles"
+mn06,95,85,5,0,20,90,1,15,10,3.5,0.2,0.7,16,16,N,30,42.88,19.6,8,1728,UNC,unclassified,,,Biogradska Gora NP,"closed forest near timber line with significant snow accumulation, Katun Goles"

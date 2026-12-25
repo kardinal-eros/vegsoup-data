@@ -1,0 +1,3 @@
+plot,cov,tcov,scov,hcov,mcov,htl,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,debris,date,latitude,longitude,accuracy,altitude,alliance.code,alliance,location,observer
+ps01,80,0,0,80,3,0,0,0,0,3,1,W,80,0,0,0,2009-05-11,48.014970N,16.049450E,10,668,UNC,unclassified,Peilstein,T. Eberl & R. Kaiser
+ps02,70,0,1,70,3,0,0,0,0,4,4,W,75,0,0,0,2009-05-11,48.014780N,16.048670E,10,674,UNC,unclassified,Peilstein,T. Eberl & R. Kaiser

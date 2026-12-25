@@ -29,7 +29,7 @@ Meaning of columns is as follows:
 + `abbr`: abbreviation of the scientific species names (see the [vegsoup-standards](https://github.com/kardinal-eros/vegsoup-standards) repository for details, in particular the `austrian standard list 2008` data set).
 + `height`: plant height
 
-File `sites.csv`: (;-separated, UTF-8) contains descriptive data of sampling frames.
+File `sites wide.csv`: (;-separated, UTF-8) contains descriptive data of sampling frames.
 
 Meaning of columns is as follows:
 

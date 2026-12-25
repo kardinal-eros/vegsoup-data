@@ -1,0 +1,6 @@
+plot,cov,t1cov,t2cov,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,date,latitude,longitude,accuracy,altitude,alliance.code,alliance,soil,location,observer
+bb01a,100,0,0,0,99,5,0,0,0,0.8,0.3,5,5,F,0,2010-05-24,47.128303N,13.140203E,10,775,UNC,unclassified,,Bad Bruck,T. Eberl & R. Kaiser
+bb01b,98,0,0,0,95,8,0,0,0,0.7,0.2,5,5,F,0,2010-05-24,47.128475N,13.140667E,10,843,UNC,unclassified,,Bad Bruck,T. Eberl & R. Kaiser
+bb02a,95,0,0,1,95,8,0,0,2,0.6,0.2,2,4,W,7,2010-05-24,47.129166N,13.141387E,10,840,UNC,unclassified,,Bad Bruck,T. Eberl & R. Kaiser
+bb03a,100,0,0,0,100,20,0,0,0,1.5,0.8,4,8,F,0,2010-05-24,47.129242N,13.141263E,10,834,UNC,unclassified,,Bad Bruck,T. Eberl & R. Kaiser
+bb04a,93,0,0,80,40,10,0,0,5,0.8,0.2,10,10,W,10,2010-05-24,47.129068N,13.141754E,10,840,UNC,unclassified,,Bad Bruck,T. Eberl & R. Kaiser

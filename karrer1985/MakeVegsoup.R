@@ -9,9 +9,9 @@ file <- file.path(path, "species.csv")
 X <- species(file, sep = ",")[, 1:4]
 X$plot <- as.character(as.numeric(X$plot))
 
-file <- file.path(path, "sites.csv")
+file <- file.path(path, "sites wide.csv")
 #	promote to class "Sites"
-Y <- sites(file, sep = ",")
+Y <- stackSites(file = file, sep = ",", dec = ".")
 Y$plot <- as.character(as.numeric(Y$plot))
 
 file <- "~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv"

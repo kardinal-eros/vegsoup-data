@@ -1,0 +1,15 @@
+plot,cov,tcov1,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,stones,date,latitude,longitude,accuracy,precision.vertical,altitude,alliance.code,alliance,soil,comment,location,observer
+Morton1950:10/49,10,0,0,10,0,0,0,0,0,0,20,20,S,85,0,0,0,1949-10-12,47.66454N,13.66815E,200,50,1260,UNC,unclassified,,J. Pilz,Zwerchwand,F. Morton
+Morton1950:1322,10,0,0,10,0,10,0,0,0,0,20,20,S,30,0,0,0,1949-08-08,47.494291N,13.952251E,200,50,1100,UNC,unclassified,,Nr. 1322,südexponierte Felsen östlich der Salza Talsperre,F. Morton
+Morton1950:1323,10,0,0,10,1,0,0,0,0,0,20,20,S,15,0,0,0,1949-08-22,47.5283N,14.057188E,200,50,820,UNC,unclassified,,Nr. 1323,Höhenweg von Pürgg nach Stainach. Bei der Wegkapelle links  hinauf zum kleinen Felskogel.Geneigtesplateau unter diesem,F. Morton
+Morton1950:1324,10,0,0,10,1,0,0,0,0,0,20,20,S,0,0,0,0,1949-08-22,47.52839N,14.057189E,200,50,840,UNC,unclassified,,Nr. 1324,Bei der Wegkapelle links hinauf zum kleinen Felskogel (Burgstall),F. Morton
+Morton1950:1327,10,0,0,10,1,0,0,0,0,0,20,20,S,80,0,0,0,1949-08-22,47.527721N,14.056369E,200,50,1000,UNC,unclassified,,Nr. 1327,Felshang ober Pürgg in Richtung Stainach,F. Morton
+Morton1950:1328,10,0,5,10,0,0,0,6,0,0,20,20,S,75,0,0,0,1949-08-22,47.5283N,14.057188E,200,50,840,UNC,unclassified,,Nr. 1328,Südabfall des Burgstalls bei Pürgg,F. Morton
+Morton1950:1330,10,0,0,10,1,0,0,0,0,0,20,20,S,65,0,0,0,1949-08-27,47.64837N,13.69882E,200,50,1360,UNC,unclassified,,Nr. 1330,Leislingwand,F. Morton
+Morton1950:1344,10,0,10,10,1,0,0,2,0,0,20,20,S,80,0,0,0,1949-09-05,47.538026N,14.065879E,200,50,1100,UNC,unclassified,,Nr. 1344,Südwand des Brandanger Kogels,F. Morton
+Morton1950:1344a,10,0,5,10,0,0,0,4,0,0,20,20,S,50,0,0,0,1949-09-22,47.537963N,14.06593E,200,50,1100,UNC,unclassified,,Nr. 1344a,Fuß der Südwand des Brandanger Kogels,F. Morton
+Morton1950:1345,10,0,5,10,0,0,0,0,0,0,20,20,S,25,0,0,0,1949-09-22,47.538608N,14.064903E,200,50,1100,UNC,unclassified,,Nr. 1345,Rote Wand nordwestlich Südwand des Brandanger Kogels,F. Morton
+Morton1950:2/49,10,0,0,10,0,0,0,0,0,0,20,20,SW,70,0,0,0,1949-06-17,47.56223N,13.74431E,200,50,1400,UNC,unclassified,,Nr. I (J. Pilz),Südwestabfall des Rubenkogels,J. Pilz
+Morton1950:5/56,10,0,0,10,1,0,0,0,0,0,20,20,SW,80,0,0,0,1949-07-03,47.67392N,13.70459E,200,50,1350,UNC,unclassified,,Nr. I (J. Pilz),"Höherstein, Südwestwand",J. Pilz
+Morton1950:6/46,10,0,0,10,0,0,0,0,0,0,20,20,S,65,0,0,0,1949-07-03,47.67405N,13.70634E,200,50,1350,UNC,unclassified,,Nr. II (J. Pilz),"Höherstein, Abfall unter der Quote 1377",J. Pilz
+Morton1950:9/49,10,0,0,10,1,0,0,0,0,0,20,20,S,75,0,0,0,1949-10-12,47.60505N,13.53196E,200,50,1310,UNC,unclassified,,J. Pilz,Südabfall des Rosenkogel,J. Pilz
