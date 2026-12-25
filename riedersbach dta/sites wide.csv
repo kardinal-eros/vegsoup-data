@@ -1,42 +1,42 @@
-plot,cov,t1cov,t2cov,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,date,latitude,longitude,accuracy,altitude,alliance.code,alliance,association,soil,plot.alternate,comment,location,observer
-ri01a,98,0,0,0,98,2,0,0,0,0.1,0.9,5,5,F,0,0,0,2009-05-15,48.029434N,12.837934E,10,399,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri01b,98,0,0,0,98,3,0,0,0,0.1,1,5,5,F,0,0,0,2009-05-15,48.028777N,12.836027E,10,376,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri02a,100,0,0,25,100,40,0,0,5,0.5,1.5,10,10,F,0,0,0,2009-05-15,48.027910N,12.836169E,10,388,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri03a,100,0,0,15,100,1,0,0,0,0.5,1,8,8,F,0,0,0,2009-05-15,48.028819N,12.837604E,10,380,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri04a,100,80,30,20,98,5,30,20,5,0.7,1.5,15,20,F,0,0,0,2009-05-15,48.029924N,12.839089E,10,377,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri05a,100,75,30,35,95,5,28,18,5,0.3,1.5,15,20,F,0,0,0,2009-05-15,48.029246N,12.838873E,10,376,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri05b,100,75,10,40,100,15,30,15,5,0.5,1.5,20,20,F,0,0,0,2009-05-15,48.027928N,12.836981E,10,380,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri06a,98,75,0,10,95,5,13,0,5,0.5,1.5,10,10,F,0,0,0,2009-05-15,48.028462N,12.838928E,10,375,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri07a,100,80,0,2,100,2,13,0,4,1,1.8,10,10,F,0,0,0,2009-05-15,48.027873N,12.837681E,10,379,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri09a,80,0,0,0,80,20,0,0,0,0.2,0.8,3,6,F,0,0,20,2009-05-15,48.027807N,12.838071E,10,378,UNC,unclassified,,,,seichte Mulde,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri09b,85,0,0,0,85,5,0,0,0,0.2,1,5,5,F,0,0,0,2009-05-15,48.028222N,12.839164E,10,375,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri10a,100,50,30,25,100,5,30,20,5,0.5,1.5,15,20,F,0,0,0,2009-05-15,48.027636N,12.838413E,10,389,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri11a,100,0,0,20,100,5,0,0,6,1.5,0.8,10,10,F,0,0,0,2009-05-20,48.026819N,12.837938E,10,386,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri12a,100,0,0,0,100,3,0,0,0,0.2,1,5,5,F,0,0,0,2009-05-15,48.026977N,12.838521E,10,381,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri12b,100,0,0,0,100,1,0,0,0,0.1,1.2,5,5,F,0,0,0,2009-05-15,48.025188N,12.841721E,10,378,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri13a,100,90,0,30,90,5,25,0,5,1,0.2,20,20,F,0,0,0,2009-05-20,48.027881N,12.840852E,10,338,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri13b,100,75,20,75,80,15,30,15,5,1.5,0.5,10,25,F,0,0,0,2009-05-20,48.027402N,12.841300E,10,340,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri13c,98,80,20,20,95,15,30,20,5,1.2,0.5,20,20,F,0,0,0,2009-05-20,48.026786N,12.841885E,10,385,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri14a,90,80,0,1,85,30,20,0,5,1,0.1,20,20,F,0,0,0,2009-05-20,48.027377N,12.841921E,10,378,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri15a,100,60,35,60,95,5,30,20,5,2,0.5,20,20,F,0,0,0,2009-05-20,48.028348N,12.835039E,10,388,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri16a,98,60,35,20,85,5,30,20,5,1.5,0.5,40,3,F,0,0,0,2009-05-20,48.026386N,12.843614E,10,372,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri17a,100,95,0,30,95,10,25,0,5,1.3,0.5,20,10,F,0,0,0,2009-05-20,48.026487N,12.838142E,10,384,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri17b,100,95,0,65,50,5,20,0,5,1.5,0.5,20,20,F,0,0,0,2009-05-20,48.025164N,12.839708E,10,388,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri18a,100,75,15,30,95,10,30,18,5,1.3,0.5,10,25,SW,40,0,0,2009-05-20,48.026981N,12.843670E,10,388,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri19a,100,80,20,35,40,15,30,18,4,0.7,0.3,20,20,SW,50,0,0,2009-05-20,48.027969N,12.843069E,10,396,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri19b,95,80,10,55,50,10,30,20,5,1,0.5,20,15,SW,40,0,0,2009-05-20,48.028270N,12.842939E,10,396,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri20a,100,0,0,0,7,95,0,0,0,0.2,0.05,6,5,SW,20,0,0,2009-05-20,48.028213N,12.843114E,10,391,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri20b,95,0,0,3,50,85,0,0,3,1.5,0.3,6,5,SW,25,0,0,2009-05-20,48.027883N,12.843052E,10,382,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri21a,100,85,0,40,40,2,32,0,5,0.7,0.2,20,20,SW,40,0,0,2009-05-20,48.028968N,12.841875E,10,384,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri22a,95,85,0,25,75,10,13,0,4,0.9,0.3,8,10,SW,40,0,0,2009-05-20,48.029472N,12.839871E,10,414,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri25a,100,0,0,0,100,5,0,0,0,0.9,0.2,5,5,F,0,0,0,2009-05-20,48.027649N,12.844250E,10,393,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri26a,95,50,0,60,70,1,15,0,6,1,0.3,3,20,F,0,0,0,2009-05-20,48.028654N,12.843284E,10,389,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri27a,98,0,0,0,98,2,0,0,0,1,0.2,5,5,F,0,0,0,2009-05-20,48.026924N,12.844809E,10,394,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri28a,100,70,0,80,60,20,15,0,5,0.2,1,4,30,SW,45,1,0,2009-05-15,48.025083N,12.839742E,10,378,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri28b,100,0,0,75,100,1,0,0,5,0.3,1.5,4,30,SW,45,1,0,2009-05-15,48.025881N,12.838532E,10,379,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri28c,80,0,0,25,80,5,0,0,2,0.2,1,4,30,SW,45,3,5,2009-05-15,48.027709N,12.835495E,10,383,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri29a,85,0,0,0,85,3,0,0,0.3,1.2,0,4,6,F,0,0,3,2009-05-15,48.025422N,12.839504E,10,379,UNC,unclassified,,,,17 blühende Orchis militaris,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri30a,95,0,0,0,95,2,0,0,0,2,1.5,6,4,F,0,0,0,2009-05-20,48.029160N,12.840451E,10,378,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri30b,100,0,0,0,100,0,0,0,0,1.5,0.5,10,2,F,0,0,0,2009-05-20,48.028144N,12.842061E,10,398,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri31a,100,95,0,10,40,1,30,0,5,0.7,0.2,20,20,W,50,0,0,2009-05-20,48.030162N,12.839813E,10,387,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri32,100,90,0,3,20,1,18,0,3,0.3,0.1,25,10,S,35,0,0,2011-05-05,47.991324N,12.890609E,10,,FAG-02B,Fagion sylvaticae Luquet 1926,Carici albae-Fagetum,,im17,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+plot,cov,t1cov,t2cov,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,date,latitude,longitude,accuracy,altitude,alliance.code,alliance,suballiance,association,soil,plot.alternate,comment,location,observer
+ri01a,98,0,0,0,98,2,0,0,0,0.1,0.9,5,5,F,0,0,0,2009-05-15,48.029434N,12.837934E,10,399,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri01b,98,0,0,0,98,3,0,0,0,0.1,1,5,5,F,0,0,0,2009-05-15,48.028777N,12.836027E,10,376,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri02a,100,0,0,25,100,40,0,0,5,0.5,1.5,10,10,F,0,0,0,2009-05-15,48.027910N,12.836169E,10,388,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri03a,100,0,0,15,100,1,0,0,0,0.5,1,8,8,F,0,0,0,2009-05-15,48.028819N,12.837604E,10,380,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri04a,100,80,30,20,98,5,30,20,5,0.7,1.5,15,20,F,0,0,0,2009-05-15,48.029924N,12.839089E,10,377,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri05a,100,75,30,35,95,5,28,18,5,0.3,1.5,15,20,F,0,0,0,2009-05-15,48.029246N,12.838873E,10,376,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri05b,100,75,10,40,100,15,30,15,5,0.5,1.5,20,20,F,0,0,0,2009-05-15,48.027928N,12.836981E,10,380,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri06a,98,75,0,10,95,5,13,0,5,0.5,1.5,10,10,F,0,0,0,2009-05-15,48.028462N,12.838928E,10,375,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri07a,100,80,0,2,100,2,13,0,4,1,1.8,10,10,F,0,0,0,2009-05-15,48.027873N,12.837681E,10,379,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri09a,80,0,0,0,80,20,0,0,0,0.2,0.8,3,6,F,0,0,20,2009-05-15,48.027807N,12.838071E,10,378,UNC,unclassified,,,,,seichte Mulde,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri09b,85,0,0,0,85,5,0,0,0,0.2,1,5,5,F,0,0,0,2009-05-15,48.028222N,12.839164E,10,375,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri10a,100,50,30,25,100,5,30,20,5,0.5,1.5,15,20,F,0,0,0,2009-05-15,48.027636N,12.838413E,10,389,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri11a,100,0,0,20,100,5,0,0,6,1.5,0.8,10,10,F,0,0,0,2009-05-20,48.026819N,12.837938E,10,386,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri12a,100,0,0,0,100,3,0,0,0,0.2,1,5,5,F,0,0,0,2009-05-15,48.026977N,12.838521E,10,381,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri12b,100,0,0,0,100,1,0,0,0,0.1,1.2,5,5,F,0,0,0,2009-05-15,48.025188N,12.841721E,10,378,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri13a,100,90,0,30,90,5,25,0,5,1,0.2,20,20,F,0,0,0,2009-05-20,48.027881N,12.840852E,10,338,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri13b,100,75,20,75,80,15,30,15,5,1.5,0.5,10,25,F,0,0,0,2009-05-20,48.027402N,12.841300E,10,340,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri13c,98,80,20,20,95,15,30,20,5,1.2,0.5,20,20,F,0,0,0,2009-05-20,48.026786N,12.841885E,10,385,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri14a,90,80,0,1,85,30,20,0,5,1,0.1,20,20,F,0,0,0,2009-05-20,48.027377N,12.841921E,10,378,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri15a,100,60,35,60,95,5,30,20,5,2,0.5,20,20,F,0,0,0,2009-05-20,48.028348N,12.835039E,10,388,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri16a,98,60,35,20,85,5,30,20,5,1.5,0.5,40,3,F,0,0,0,2009-05-20,48.026386N,12.843614E,10,372,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri17a,100,95,0,30,95,10,25,0,5,1.3,0.5,20,10,F,0,0,0,2009-05-20,48.026487N,12.838142E,10,384,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri17b,100,95,0,65,50,5,20,0,5,1.5,0.5,20,20,F,0,0,0,2009-05-20,48.025164N,12.839708E,10,388,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri18a,100,75,15,30,95,10,30,18,5,1.3,0.5,10,25,SW,40,0,0,2009-05-20,48.026981N,12.843670E,10,388,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri19a,100,80,20,35,40,15,30,18,4,0.7,0.3,20,20,SW,50,0,0,2009-05-20,48.027969N,12.843069E,10,396,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri19b,95,80,10,55,50,10,30,20,5,1,0.5,20,15,SW,40,0,0,2009-05-20,48.028270N,12.842939E,10,396,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri20a,100,0,0,0,7,95,0,0,0,0.2,0.05,6,5,SW,20,0,0,2009-05-20,48.028213N,12.843114E,10,391,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri20b,95,0,0,3,50,85,0,0,3,1.5,0.3,6,5,SW,25,0,0,2009-05-20,48.027883N,12.843052E,10,382,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri21a,100,85,0,40,40,2,32,0,5,0.7,0.2,20,20,SW,40,0,0,2009-05-20,48.028968N,12.841875E,10,384,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri22a,95,85,0,25,75,10,13,0,4,0.9,0.3,8,10,SW,40,0,0,2009-05-20,48.029472N,12.839871E,10,414,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri25a,100,0,0,0,100,5,0,0,0,0.9,0.2,5,5,F,0,0,0,2009-05-20,48.027649N,12.844250E,10,393,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri26a,95,50,0,60,70,1,15,0,6,1,0.3,3,20,F,0,0,0,2009-05-20,48.028654N,12.843284E,10,389,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri27a,98,0,0,0,98,2,0,0,0,1,0.2,5,5,F,0,0,0,2009-05-20,48.026924N,12.844809E,10,394,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri28a,100,70,0,80,60,20,15,0,5,0.2,1,4,30,SW,45,1,0,2009-05-15,48.025083N,12.839742E,10,378,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri28b,100,0,0,75,100,1,0,0,5,0.3,1.5,4,30,SW,45,1,0,2009-05-15,48.025881N,12.838532E,10,379,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri28c,80,0,0,25,80,5,0,0,2,0.2,1,4,30,SW,45,3,5,2009-05-15,48.027709N,12.835495E,10,383,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri29a,85,0,0,0,85,3,0,0,0.3,1.2,0,4,6,F,0,0,3,2009-05-15,48.025422N,12.839504E,10,379,UNC,unclassified,,,,,17 blühende Orchis militaris,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri30a,95,0,0,0,95,2,0,0,0,2,1.5,6,4,F,0,0,0,2009-05-20,48.029160N,12.840451E,10,378,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri30b,100,0,0,0,100,0,0,0,0,1.5,0.5,10,2,F,0,0,0,2009-05-20,48.028144N,12.842061E,10,398,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri31a,100,95,0,10,40,1,30,0,5,0.7,0.2,20,20,W,50,0,0,2009-05-20,48.030162N,12.839813E,10,387,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri32,100,90,0,3,20,1,18,0,3,0.3,0.1,25,10,S,35,0,0,2011-05-05,47.991324N,12.890609E,10,,FAG-02B,Fagion sylvaticae Luquet 1926,Cephalanthero-Fagenion,Carici albae-Fagetum,,im17,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
