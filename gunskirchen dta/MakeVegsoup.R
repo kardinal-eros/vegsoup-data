@@ -20,6 +20,9 @@ XZ <- SpeciesTaxonomy(X, file.y = file)
 #	build "Vegsoup" object
 obj <- Vegsoup(XZ, Y, coverscale = "braun.blanquet")
 
+#	aspect "F" (flat) becomes FALSE if there is no other value, restore the text
+obj$expo <- sub("^FALSE$", "F", as.character(obj$expo))
+
 #	order layer
 layers(obj)	 <- c("tl1", "tl2", "sl", "hl")
 
