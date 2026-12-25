@@ -1,0 +1,154 @@
+level,family,abbr,taxon,eiv.l,eiv.t,eiv.k,eiv.f,eiv.r,eiv.n,eiv.source,eiv.comment,authority,synonyms,vernacular.name,evc.taxon,evc.class.code
+vascular plants,Compositae,achi atra,Achillea atrata,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Schwarzrandige Schafgarbe,Achillea atrata,THL
+vascular plants,Compositae,achi clav,Achillea clavennae,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Steinraute,Achillea clavennae,SES
+vascular plants,Rosaceae,alch alpi gena,Alchemilla alpigena,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,Alchemilla alpigena,SES
+vascular plants,Rosaceae,alch cine,Alchemilla cinerea,-,-,-,-,-,-,,,Buser,,,,
+vascular plants,Rosaceae,alch flab,Alchemilla flabellata,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Fächer-Frauenmantel,Alchemilla flabellata,SAC+TRI
+vascular plants,Brassicaceae,alys ovir,Alyssum ovirense,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Primulaceae,andr vill,Androsace villosa,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Zottiger Mannsschild,Androsace villosa subsp. villosa,SES
+vascular plants,Ranunculaceae,anem narc,Anemonastrum narcissiflorum,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Alpen-Berghähnlein,Anemonastrum narcissiflorum subsp. narcissiflorum,SES
+vascular plants,Poaceae,anth alpi,Anthoxanthum alpinum,8,3,3,x,4,2,Karrer,,sensu Fischer et al. 2008,,Alpen-Ruchgras,Anthoxanthum nipponicum,TRI
+vascular plants,Leguminosae,anth vuln alpi,Anthyllis vulneraria ssp. alpicola,8,2,4,4,8,2,,,sensu Fischer et al. 2008,,Alpen-Wundklee,Anthyllis vulneraria subsp. alpicola,SES
+vascular plants,Brassicaceae,arab stel,Arabis stellulata,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Sternhaar-Zwerg-Gänsekresse,Arabis stellulata,ASP
+vascular plants,Brassicaceae,arab voch,Arabis vochinensis,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Ericaceae,arct alpi,Arctostaphylos alpinus,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Alpen-Bärentraube,Arctostaphylos alpina,LOI
+vascular plants,Plumbaginaceae,arme alpi,Armeria alpina,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Alpen-Grasnelke,Armeria alpina subsp. alpina,TRI
+vascular plants,Rubiaceae,aspe aris oreo,Asperula aristata ssp. oreophila,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Aspleniaceae,aspl viri,Asplenium viride,5,4,3,6,8,x,Karrer,,sensu Fischer et al. 2008,,Grüner Streifenfarn,Asplenium viride,ASP
+vascular plants,Compositae,aste alpi,Aster alpinus,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Alpen-Aster,Aster alpinus,BRA+SES
+vascular plants,Leguminosae,astr aust alis,Astragalus australis,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,Astragalus australis subsp. australis,KOB+SES
+vascular plants,Apiaceae,astr bava,Astrantia bavarica,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Apiaceae,atha cret,Athamanta cretensis,9,3,4,4,9,2,Karrer,,sensu Fischer et al. 2008,,Alpen-Augenwurz,Athamanta cretensis,THL
+vascular plants,Orobanchaceae,bart alpi,Bartsia alpina,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Gewöhnlicher Alpenhelm,Bartsia alpina,SES
+vascular plants,Compositae,bell mich,Bellidiastrum michelii,7,3,4,5,8,4,,,sensu Fischer et al. 2008,Aster bellidiastrum,Sternlieb,Bellidiastrum michelii,SES
+vascular plants,Lamiaceae,beto alop,Betonica alopecuros,7,2,4,5,8,3,,,sensu Fischer et al. 2008,,Gelbe Betonie,Betonica alopecuros,SES
+vascular plants,Brassicaceae,bisc laev slat,Biscutella laevigata s.lat.,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Glattes Brillenschötchen,,
+vascular plants,Apiaceae,bupl petr,Bupleurum petraeum,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Poaceae,cala vari,Calamagrostis varia,7,3,4,5,8,3,,,sensu Fischer et al. 2008,,Buntes Reitgras,Calamagrostis varia,ERI+RHO+SES
+vascular plants,Campanulaceae,camp coch,Campanula cochleariifolia,8,3,4,7,x,3,,,sensu Fischer et al. 2008,,Zwerg-Glockenblume,Campanula cochleariifolia,ASP+THL
+vascular plants,Campanulaceae,camp sche,Campanula scheuchzeri,8,2,4,5,x,3,Karrer,,sensu Fischer et al. 2008,,Scheuchzer-Glockenblume,Campanula scheuchzeri,ASP+TRI
+vascular plants,Campanulaceae,camp zoys,Campanula zoysii,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Cyperaceae,care atra,Carex atrata,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Trauer-Segge,Carex atrata,HER+KOB
+vascular plants,Cyperaceae,care capi,Carex capillaris,8,1,?,8,8,2,Karrer,,sensu Fischer et al. 2008,,Haarstiel-Segge,Carex capillaris,KOB
+vascular plants,Cyperaceae,care firm,Carex firma,9,2,4,4,9,2,Karrer,,sensu Fischer et al. 2008,,Polster-Segge,Carex firma,SES
+vascular plants,Cyperaceae,care mucr,Carex mucronata,9,3,4,3,9,1,Karrer,,sensu Fischer et al. 2008,,Stachelspitzige Segge,Carex mucronata,SES
+vascular plants,Cyperaceae,care orni slat,Carex ornithopoda s.lat.,6,x,4,3,9,3,,,sensu Fischer et al. 2008,,Vogelfuß-Segge,,
+vascular plants,Cyperaceae,care semp semp,Carex sempervirens ssp. sempervirens,7,x,2,4,7,3,Karrer,,sensu Fischer et al. 2008,,Horst-Segge,Carex sempervirens subsp. sempervirens,SES+TRI
+vascular plants,Compositae,carl acau caul,Carlina acaulis ssp. caulescens,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Krausblättrige Silberdistel,Carlina acaulis subsp. caulescens,SES
+vascular plants,Caryophyllaceae,cera cari aust,Cerastium carinthiacum ssp. austroalpinum,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,Cerastium carinthiacum subsp. austroalpinum,SES+THL
+vascular plants,Caryophyllaceae,cera subt,Cerastium subtriflorum,-,-,-,-,-,-,,,Dalla Torre & Sarnth.,,,,
+vascular plants,Orchidaceae,cham alpi,Chamorchis alpina,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Zwergständel,Chamorchis alpina,KOB+SES
+vascular plants,Orchidaceae,coel viri,Coeloglossum viride,8,x,x,4,4,2,Karrer,,sensu Fischer et al. 2008,,Hohlzunge,Dactylorhiza viridis,NAR+SES
+vascular plants,Compositae,crep jacq kern,Crepis jacquinii ssp. kerneri,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,Crepis jacquinii subsp. kerneri,SES
+vascular plants,Thymelaeaceae,daph meze,Daphne mezereum,4,x,4,5,7,5,,,sensu Fischer et al. 2008,,Echter Seidelbast,Daphne mezereum,FAG
+vascular plants,Thymelaeaceae,daph stri,Daphne striata,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Streifen-Steinröslein,Daphne striata,ERI+RHO+SES
+vascular plants,Rosaceae,drya octo,Dryas octopetala,9,2,7,4,8,4,Karrer,,sensu Fischer et al. 2008,,Silberwurz,Dryas octopetala,KOB
+vascular plants,Compositae,erig glab slat,Erigeron glabratus s.lat.,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Orobanchaceae,euph mini pulc,Euphrasia minima ssp. pulchella,-,-,-,-,-,-,,,(A.Kern.) Hartl,,,,
+vascular plants,Orobanchaceae,euph offi pict,Euphrasia officinalis ssp. picta,6,2,3,6,6,4,,,sensu Fischer et al. 2008,,Bunter Wiesen-Augentrost,Euphrasia picta,MOL
+vascular plants,Orobanchaceae,euph sali,Euphrasia salisburgensis s.str.,7,3,2,5,8,4,Karrer,,sensu Fischer et al. 2008,,Salzburger Augentrost,Euphrasia salisburgensis,SES
+vascular plants,Poaceae,fest laxa,Festuca laxa,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,Leucopoa laxa,THL
+vascular plants,Poaceae,fest nigr cens,Festuca nigrescens,7,x,4,x,3,2,,,sensu Fischer et al. 2008,,Horst-Rot-Schwingel,Festuca nigrescens,MOL+NAR
+vascular plants,Poaceae,fest niti,Festuca nitida,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Poaceae,fest spec ies,Festuca sp.,n.a.,n.a.,n.a.,n.a.,n.a.,n.a.,,,L.,,Schwingel-Art,,
+vascular plants,Rubiaceae,gali anis,Galium anisophyllon,7,2,4,4,x,3,Karrer,,sensu Fischer et al. 2008,,Alpen-Labkraut,Galium anisophyllon,SES
+vascular plants,Gentianaceae,gent anis,Gentianella anisodonta,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,Gentianella anisodonta,SES
+vascular plants,Gentianaceae,gent cili,Gentianopsis ciliata,7,x,4,3,8,2,Karrer,,sensu Fischer et al. 2008,,Gewöhnlicher Fransenenzian,Gentianopsis ciliata,FES
+vascular plants,Gentianaceae,gent clus clus,Gentiana clusii ssp. clusii,9,3,4,5,9,3,Karrer,,sensu Fischer et al. 2008,,Kalk-Glocken-Enzian,Gentiana clusii subsp. clusii,SES
+vascular plants,Gentianaceae,gent niva,Gentiana nivalis,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Schnee-Enzian,Gentiana nivalis,KOB
+vascular plants,Gentianaceae,gent pumi,Gentiana pumila,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Niedriger Enzian,Gentiana pumila subsp. pumila,SES
+vascular plants,Gentianaceae,gent terg,Gentiana terglouensis,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,Gentiana terglouensis subsp. terglouensis,SES
+vascular plants,Gentianaceae,gent utri,Gentiana utriculosa,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Schlauch-Enzian,Gentiana utriculosa,SES
+vascular plants,Gentianaceae,gent vern vern,Gentiana verna ssp. verna,8,x,4,4,7,2,,,sensu Fischer et al. 2008,,Frühlings-Enzian,Gentiana verna subsp. verna,SES
+vascular plants,Geraniaceae,gera arge,Geranium argenteum,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Plantaginaceae,glob cord,Globularia cordifolia s.str.,9,3,4,4,9,2,Karrer,,sensu Fischer et al. 2008,,Herzblättrige Kugelblume,Globularia cordifolia,ONO+SES
+vascular plants,Compositae,gnap supi,Gnaphalium supinum,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Zwerg-Ruhrkraut,Gnaphalium supinum,ANA+HER
+vascular plants,Caryophyllaceae,gyps repe,Gypsophila repens,9,x,4,5,9,2,Karrer,,sensu Fischer et al. 2008,,Kriech-Gipskraut,Gypsophila repens,ONO+SES+THL
+vascular plants,Leguminosae,hedy hedy hedy,Hedysarum hedysaroides ssp. hedysaroides,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Alpen-Süßklee,Hedysarum hedysaroides subsp. hedysaroides,SES
+vascular plants,Cistaceae,heli alpe,Helianthemum alpestre,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Alpen-Sonnenröschen,Helianthemum alpestre,ONO+SES
+vascular plants,Caryophyllaceae,heli alpe cary,Heliosperma alpestre,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Großer Strahlensame,Heliosperma alpestre,ASP+SED+THL
+vascular plants,Cistaceae,heli numm gran,Helianthemum nummularium ssp. grandiflorum,7,3,4,4,8,3,Karrer,,sensu Fischer et al. 2008,,Großblütiges Gewöhnliches Sonnenröschen,Helianthemum nummularium subsp. grandiflorum,SES
+vascular plants,Compositae,hier bifi,Hieracium bifidum,8,x,3,4,8,3,,,sensu Fischer et al. 2008,,Gabel-Habichtskraut,Hieracium bifidum,SES
+vascular plants,Compositae,hier muro,Hieracium murorum,4,x,3,5,5,4,,,sensu Fischer et al. 2008,,Wald-Habichtskraut,Hieracium murorum,FAG
+vascular plants,Compositae,hier vill,Hieracium villosum,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Zottiges Habichtskraut,Hieracium villosum,ASP+SES
+vascular plants,Compositae,homo alpi,Homogyne alpina,6,4,2,6,4,2,,,sensu Fischer et al. 2008,,Alpen-Brandlattich,Homogyne alpina,FAG+PIC
+vascular plants,Compositae,homo disc,Homogyne discolor,8,1,4,7,8,5,Karrer,,sensu Fischer et al. 2008,,Filz-Brandlattich,Homogyne discolor,SES
+vascular plants,Lycopodiaceae,hupe sela,Huperzia selago ssp. selago,4,3,3,6,3,5,,,sensu Fischer et al. 2008,,Tannen-Teufelsklaue,Huperzia selago subsp. selago,MUG+PIC
+vascular plants,Juncaceae,junc mona,Juncus monanthos,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Einblütige Simse,Juncus monanthos,SES
+vascular plants,Poaceae,koel erio,Koeleria eriostachya,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Pinaceae,lari deci deci,Larix decidua,8,x,6,4,x,3,,,sensu Fischer et al. 2008,,Europäische Lärche,Larix decidua var. decidua,PIC
+vascular plants,Apiaceae,lase peuc,Laserpitium peucedanoides,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Apiaceae,lase sile sile,Laserpitium siler ssp. siler,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Berg-Laserkraut,,
+vascular plants,Compositae,leon alpi,Leontopodium alpinum,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Alpen-Edelweiß,Leontopodium nivale subsp. alpinum,SES
+vascular plants,Compositae,leon hisp slat,Leontodon hispidus s.lat.,8,x,3,5,7,6,,,sensu Fischer et al. 2008,,,,
+vascular plants,Linaceae,linu cath,Linum catharticum,7,x,3,x,7,2,,,sensu Fischer et al. 2008,,Purgier-Lein,Linum catharticum subsp. catharticum,FES
+vascular plants,Linaceae,linu juli,Linum julicum,-,-,-,-,-,-,,,Hayek,,,,
+vascular plants,Liliaceae,lloy sero,Lloydia serotina,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,Lloydia serotina,KOB
+vascular plants,Leguminosae,lotu corn,Lotus corniculatus s.str.,7,x,3,4,7,3,Karrer,,sensu Fischer et al. 2008,,Gewöhnlicher Hornklee,Lotus corniculatus subsp. corniculatus,MOL
+vascular plants,Juncaceae,luzu mult,Luzula multiflora s.str.,7,x,4,5,5,3,,,sensu Fischer et al. 2008,,Vielblütige Hainsimse ieS,Luzula multiflora subsp. multiflora,NAR+TRI+ULI
+vascular plants,Caryophyllaceae,minu aust,Minuartia austriaca,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Österreichische Miere,Minuartia austriaca,THL
+vascular plants,Caryophyllaceae,minu rupe,Minuartia rupestris s.str.,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,Minuartia rupestris subsp. rupestris,ASP
+vascular plants,Caryophyllaceae,minu sedo,Minuartia sedoides,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Zwerg-Miere,Minuartia sedoides,TRI
+vascular plants,Caryophyllaceae,moeh cili,Moehringia ciliata,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Wimper-Nabelmiere.,Moehringia ciliata,THL
+vascular plants,Boraginaceae,myos alpe,Myosotis alpestris,8,2,4,5,9,4,Karrer,,sensu Fischer et al. 2008,,Alpen-Vergissmeinnicht,Myosotis alpestris subsp. alpestris,SES
+vascular plants,Brassicaceae,nocc mini,Noccaea minima,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+bryophytes,Dicranaceae,onco vire,Oncophorus virens,-,-,-,-,-,-,,,(Hedw.) Brid.,,,,
+vascular plants,Leguminosae,oxyt mont,Oxytropis montana s.str.,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Österreichischer Spitzkiel,Oxytropis jacquinii,SES
+vascular plants,Plantaginaceae,paed lute,Paederota lutea,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,Paederota lutea,ASP
+vascular plants,Celastraceae,parn palu,Parnassia palustris,8,x,x,8,7,2,,,sensu Fischer et al. 2008,,Sumpf-Herzblatt,Parnassia palustris,SCH
+vascular plants,Orobanchaceae,pedi rost tata,Pedicularis rostratocapitata ssp. rostratocapitata,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Kopfiges Läusekraut,Pedicularis rostratocapitata,SES
+vascular plants,Orobanchaceae,pedi vert,Pedicularis verticillata,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Quirl-Läusekraut,Pedicularis verticillata,SCH
+vascular plants,Polygonaceae,pers vivi,Persicaria vivipara,7,2,x,5,4,2,Karrer,,sensu Fischer et al. 2008,,Knöllchen-Knöterich,Persicaria vivipara,ARC+KOB+TRI
+vascular plants,Brassicaceae,petr pyre,Petrocallis pyrenaica,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Europäisches Steinschmückel,Petrocallis pyrenaica,ASP+SES
+vascular plants,Campanulaceae,phyt sieb,Phyteuma sieberi,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Sieber-Teufelskralle,Phyteuma sieberi,ASP+SES
+vascular plants,Pinaceae,pice abie,Picea abies,5,3,6,x,x,x,,,sensu Fischer et al. 2008,,Gewöhnliche Fichte,Picea abies subsp. abies,PIC
+vascular plants,Lentibulariaceae,ping alpi,Pinguicula alpina,9,3,5,x,8,2,Karrer,,sensu Fischer et al. 2008,,Alpen-Fettkraut,Pinguicula alpina,MON+SCH
+vascular plants,Pinaceae,pinu mugo,Pinus mugo s.str.,8,3,3,x,x,3,Karrer,,sensu Fischer et al. 2008,,Leg-Föhre,Pinus mugo subsp. mugo,ERI+LOI+MUG+PIC+RHO
+vascular plants,Poaceae,poa alpi,Poa alpina,7,3,5,5,x,7,,,sensu Fischer et al. 2008,,Alpen-Rispe,Poa alpina,ARC+COC+SES
+vascular plants,Poaceae,poa mino,Poa minor,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Kleine Rispe,Poa minor,ASP+HER+THL
+vascular plants,Poaceae,poa spec ies,Poa sp.,n.a.,n.a.,n.a.,n.a.,n.a.,n.a.,,,L.,,,,
+vascular plants,Polygalaceae,poly alpe slat,Polygala alpestris s.lat.,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Rosaceae,pote clus,Potentilla clusiana,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Clusius-Fingerkraut,Potentilla clusiana,ASP
+vascular plants,Rosaceae,pote cran,Potentilla crantzii,9,2,3,5,8,2,Karrer,,sensu Fischer et al. 2008,,Crantz-Fingerkraut,Potentilla crantzii,FES+KOB+SES
+vascular plants,Rosaceae,pote niti,Potentilla nitida,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,Potentilla nitida,ASP
+vascular plants,Primulaceae,prim auri balb,Primula auricula ssp. balbisii,7,4,6,3,9,1,Karrer2024,,sensu Fischer et al. 2008,,Wimper-Aurikel,Primula auricula subsp. balbisii,ASP
+vascular plants,Orchidaceae,pseu albi slat,Pseudorchis albida s.lat.,8,4,2,5,2,2,,,sensu Fischer et al. 2008,,Stumpfsporn-Weißzüngel,,
+vascular plants,Ranunculaceae,puls alpi aust,Pulsatilla alpina ssp. austroalpina,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Ranunculaceae,ranu cari,Ranunculus carinthiacus,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Ranunculaceae,ranu hybr,Ranunculus hybridus,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Kamm-Hahnenfuß,Ranunculus hybridus,SES
+vascular plants,Ranunculaceae,ranu trau,Ranunculus traunfellneri,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Traunfellner-Hahnenfuß,Ranunculus traunfellneri,HER+THL
+vascular plants,Orobanchaceae,rhin aris aggr,Rhinanthus aristatus agg.,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Ericaceae,rhod cham,Rhodothamnus chamaecistus,6,3,4,5,8,2,Karrer,,sensu Fischer et al. 2008,,Europäische Zwergalpenrose,Rhodothamnus chamaecistus,ERI+RHO
+vascular plants,Ericaceae,rhod hirs,Rhododendron hirsutum,7,x,4,4,7,3,Karrer,,sensu Fischer et al. 2008,,Wimper-Alpenrose,Rhododendron hirsutum,RHO
+vascular plants,Polygonaceae,rume scut,Rumex scutatus,8,x,2,4,7,3,,,sensu Fischer et al. 2008,,Schild-Sauerampfer,Rumex scutatus,THL
+vascular plants,Salicaceae,sali alpi,Salix alpina,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Ostalpen-Weide,Salix alpina,VIR
+vascular plants,Salicaceae,sali appe,Salix appendiculata s.str.,7,3,4,6,8,6,Karrer,,sensu Fischer et al. 2008,,Großblättrige Weide,Salix appendiculata,MUG+MUL+VIR
+vascular plants,Salicaceae,sali retu,Salix retusa s.str.,7,2,4,6,8,4,Karrer,,sensu Fischer et al. 2008,,Stumpfblättrige Weide,Salix retusa,THL
+vascular plants,Salicaceae,sali serp,Salix serpyllifolia,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Quendel-Weide,Salix serpillifolia,KOB
+vascular plants,Salicaceae,sali wald,Salix waldsteiniana,7,3,4,6,8,5,Karrer,,sensu Fischer et al. 2008,,Braun-Weide,Salix waldsteiniana,VIR
+bryophytes,Amblystegiaceae,sani unci,Sanionia uncinata,-,-,-,-,-,-,,,(Hedw.) Loeske,Drepanocladus uncinatus (Hedw.) Warnst.,,Sanionia uncinata,MOL
+vascular plants,Compositae,saus pygm,Saussurea pygmaea,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Zwerg-Alpenscharte,Saussurea pygmaea,SES
+vascular plants,Saxifragaceae,saxi aizo,Saxifraga aizoides,8,3,3,9,8,3,Karrer,,sensu Fischer et al. 2008,,Bach-Steinbrech,Saxifraga aizoides,MON
+vascular plants,Saxifragaceae,saxi burs,Saxifraga burseriana,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Burser-Steinbrech,Saxifraga burseriana,ASP
+vascular plants,Saxifragaceae,saxi caes,Saxifraga caesia,8,2,4,3,9,2,Karrer,,sensu Fischer et al. 2008,,Blaugrüner Steinbrech,Saxifraga caesia,SES
+vascular plants,Saxifragaceae,saxi crus,Saxifraga crustata,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Krusten-Steinbrech,Saxifraga crustata,ASP
+vascular plants,Saxifragaceae,saxi pani,Saxifraga paniculata,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Rispen-Steinbrech,Saxifraga paniculata subsp. paniculata,FES+SES
+vascular plants,Saxifragaceae,saxi squa,Saxifraga squarrosa,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,Saxifraga squarrosa,ASP
+vascular plants,Saxifragaceae,saxi tene,Saxifraga tenella,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Selaginellaceae,sela sela,Selaginella selaginoides,8,3,3,7,7,3,Karrer,,sensu Fischer et al. 2008,,Alpen-Moosfarn,Selaginella selaginoides,SES
+vascular plants,Compositae,sene abro slat,Senecio abrotanifolius s.lat,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Poaceae,sesl caer,Sesleria caerulea s.str.,7,3,2,4,9,3,Karrer,,sensu Fischer et al. 2008,Sesleria ablicans,Kalk-Blaugras,Sesleria caerulea subsp. caerulea,FES+ONO+RHO+SES
+vascular plants,Poaceae,sesl spha,Sesleria sphaerocephala,-,-,-,-,-,-,,,Ard.,,,Sesleria sphaerocephala,SES
+vascular plants,Caryophyllaceae,sile acau long,Silene acaulis ssp. longiscapa,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Kalk-Polster-Leimkraut,Silene acaulis subsp. acaulis,KOB
+vascular plants,Caryophyllaceae,sile vulg glar,Silene vulgaris ssp. glareosa,9,2,?,5,8,2,,,sensu Fischer et al. 2008,,Schutt-Blasen-Leimkraut,Silene vulgaris subsp. glareosa,MOL+THL
+vascular plants,Primulaceae,sold alpi,Soldanella alpina,7,2,4,7,8,x,Karrer,,sensu Fischer et al. 2008,,Alpen-Soldanelle,Soldanella alpina subsp. alpina,SES+THL+TRI
+vascular plants,Primulaceae,sold mini,Soldanella minima,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,Soldanella minima subsp. minima,THL
+vascular plants,Santalaceae,thes alpi,Thesium alpinum,8,3,4,4,8,2,Karrer,,sensu Fischer et al. 2008,,Alpen-Leinblatt,Thesium alpinum,FES+SES
+vascular plants,Lamiaceae,thym prae poly,Thymus praecox ssp. polytrichus,8,3,5,4,8,1,,,sensu Fischer et al. 2008,,Gebirgs-Kriech-Quendel,Thymus praecox subsp. polytrichus,FES+SED
+vascular plants,Tofieldiaceae,tofi caly,Tofieldia calyculata,8,x,4,8,8,2,Karrer,,sensu Fischer et al. 2008,,Kelch-Simsenlilie,Tofieldia calyculata,SCH
+vascular plants,Leguminosae,trif nori,Trifolium noricum,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,,
+vascular plants,Leguminosae,trif pall,Trifolium pallescens,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,,Trifolium pallescens,THL
+vascular plants,Ericaceae,vacc viti,Vaccinium vitis-idaea,5,x,5,4,2,1,Karrer,,sensu Fischer et al. 2008,,Preiselbeere,Vaccinium vitis-idaea,LOI+PIC+ULI
+vascular plants,Caprifoliaceae,vale elon,Valeriana elongata,-,-,-,-,-,-,,,sensu Fischer et al. 2008,,Ostalpen-Baldrian,Valeriana elongata,ASP+THL
+vascular plants,Caprifoliaceae,vale saxa,Valeriana saxatilis,8,2,4,4,9,2,Karrer,,sensu Fischer et al. 2008,,Felsen-Baldrian,Valeriana saxatilis subsp. saxatilis,ASP
+vascular plants,Violaceae,viol bifl,Viola biflora,4,3,4,6,7,6,,,sensu Fischer et al. 2008,,Zweiblütiges Veilchen,Viola biflora,ASP+MON+MUL+VIR

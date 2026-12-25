@@ -42,12 +42,14 @@ X <- stackSpecies(x.df)
 file <- "~/Documents/vegsoup-data/surina2004/Surina2004Tab1Locations.csv"
 Y <- read.csv2(file, colClasses = "character", sep = ",")
 names(Y)[1] <- "plot"
+#	plot names as in the table (01, 02, ...)
+Y$plot <- sprintf("%02d", as.integer(Y$plot))
 # promote to class "Sites"
 Y <- stackSites(Y)
 
 # taxonomy reference list
-file <- "~/Documents/vegsoup-standards/austrian standard list 2008/austrian standard list 2008.csv"
-XZ <- SpeciesTaxonomy(X, file.y = file)
+file <- "~/Documents/vegsoup-data/surina2004/taxonomy.csv"
+XZ <- SpeciesTaxonomy(X, file.y = file, sep = ",")
 
 # promote to class "Vegsoup"
 surina2004 <- Vegsoup(XZ, Y, coverscale = "braun.blanquet2")
@@ -74,8 +76,6 @@ surina2004$association <- "Gentiano terglouensis-Caricetum firmae T. Wraber 1970
 rownames(surina2004) <- paste0("surina2004:",
 	gsub(" ", "0", format(rownames(surina2004), width = 2, justify = "right")))
 
-Sites(surina2004)
-surina2004$expo		
 save(surina2004, file = "~/Documents/vegsoup-data/surina2004/surina2004.rda")
 
 rm(list = ls()[-grep("surina2004", ls(), fixed = TRUE)])
