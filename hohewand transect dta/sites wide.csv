@@ -1,0 +1,61 @@
+plot,transect,position,expo,slope,date,latitude,longitude,accuracy,alliance.code,alliance,location,observer,erosion,dung,comment
+T01-1,T01,3,,,2017-07-03,47.830056,16.046868,4.6,UNC,unclassified,"nahe Ausstieg HTL-Steig, unterhalb Klettergarten",R. Kaiser & T. Eberl,no,no,
+T01-2,T01,4,,,2017-07-03,47.830056,16.046868,4.6,UNC,unclassified,"nahe Ausstieg HTL-Steig, unterhalb Klettergarten",R. Kaiser & T. Eberl,no,no,
+T01-3,T01,5,,,2017-07-03,47.830056,16.046868,4.6,UNC,unclassified,"nahe Ausstieg HTL-Steig, unterhalb Klettergarten",R. Kaiser & T. Eberl,no,no,
+T01-4,T01,6,,,2017-07-03,47.830056,16.046868,4.6,UNC,unclassified,"nahe Ausstieg HTL-Steig, unterhalb Klettergarten",R. Kaiser & T. Eberl,no,no,
+T01-5,T01,7,,,2017-07-03,47.830056,16.046868,4.6,UNC,unclassified,"nahe Ausstieg HTL-Steig, unterhalb Klettergarten",R. Kaiser & T. Eberl,no,no,
+T01-6,T01,8,,,2017-07-03,47.830056,16.046868,4.6,UNC,unclassified,"nahe Ausstieg HTL-Steig, unterhalb Klettergarten",R. Kaiser & T. Eberl,no,no,
+T02-1,T02,3,,,2017-07-04,47.834504,16.057139,11.5,UNC,unclassified,Steig direkt vor Galerie der Hohe-Wand-Strasse,R. Kaiser & T. Eberl,yes,no,
+T02-2,T02,4,,,2017-07-04,47.834504,16.057139,11.5,UNC,unclassified,Steig direkt vor Galerie der Hohe-Wand-Strasse,R. Kaiser & T. Eberl,yes,no,
+T02-3,T02,5,,,2017-07-04,47.834504,16.057139,11.5,UNC,unclassified,Steig direkt vor Galerie der Hohe-Wand-Strasse,R. Kaiser & T. Eberl,yes,no,
+T02-4,T02,6,,,2017-07-04,47.834504,16.057139,11.5,UNC,unclassified,Steig direkt vor Galerie der Hohe-Wand-Strasse,R. Kaiser & T. Eberl,no,no,
+T02-5,T02,8,,,2017-07-04,47.834504,16.057139,11.5,UNC,unclassified,Steig direkt vor Galerie der Hohe-Wand-Strasse,R. Kaiser & T. Eberl,yes,yes,"liegt ± 5cm ungenau, aber sehr logisch; sese aust Richtung Maßband am Rand (Paralaxenfehler?)"
+T02-6,T02,9,,,2017-07-04,47.834504,16.057139,11.5,UNC,unclassified,Steig direkt vor Galerie der Hohe-Wand-Strasse,R. Kaiser & T. Eberl,yes,no,Fuß links unten in Delle
+T03-1,T03,1,,,2017-07-04,47.835681,16.058332,11.2,UNC,unclassified,Saum oberhalb Steinschlagnetz bei Kehren der Hohe-Wand-Strasse,R. Kaiser & T. Eberl,no,no,
+T03-2,T03,3,,,2017-07-04,47.835681,16.058332,11.2,UNC,unclassified,Saum oberhalb Steinschlagnetz bei Kehren der Hohe-Wand-Strasse,R. Kaiser & T. Eberl,no,no,
+T03-3,T03,5,,,2017-07-04,47.835681,16.058332,11.2,UNC,unclassified,Saum oberhalb Steinschlagnetz bei Kehren der Hohe-Wand-Strasse,R. Kaiser & T. Eberl,no,no,
+T03-4,T03,7,,,2017-07-04,47.835681,16.058332,11.2,UNC,unclassified,Saum oberhalb Steinschlagnetz bei Kehren der Hohe-Wand-Strasse,R. Kaiser & T. Eberl,no,no,
+T03-5,T03,9,,,2017-07-04,47.835681,16.058332,11.2,UNC,unclassified,Saum oberhalb Steinschlagnetz bei Kehren der Hohe-Wand-Strasse,R. Kaiser & T. Eberl,no,no,
+T03-6,T03,11,,,2017-07-04,47.835681,16.058332,11.2,UNC,unclassified,Saum oberhalb Steinschlagnetz bei Kehren der Hohe-Wand-Strasse,R. Kaiser & T. Eberl,no,no,
+T04-1,T04,1,,,2017-07-04,47.835248,16.056613,4.6,UNC,unclassified,Bei Gasthof Almfrieden,R. Kaiser & T. Eberl,yes,yes,
+T04-2,T04,3,,,2017-07-04,47.835248,16.056613,4.6,UNC,unclassified,Bei Gasthof Almfrieden,R. Kaiser & T. Eberl,no,yes,
+T04-3,T04,7,,,2017-07-04,47.835248,16.056613,4.6,UNC,unclassified,Bei Gasthof Almfrieden,R. Kaiser & T. Eberl,no,no,Fuß links unten ±10cm über Boden
+T04-4,T04,8,,,2017-07-04,47.835248,16.056613,4.6,UNC,unclassified,Bei Gasthof Almfrieden,R. Kaiser & T. Eberl,no,no,fuma proc kanpp am Rahmen und 1 weiter unten innerhalb rahmen
+T04-5,T04,9,,,2017-07-04,47.835248,16.056613,4.6,UNC,unclassified,Bei Gasthof Almfrieden,R. Kaiser & T. Eberl,no,yes,
+T04-6,T04,10,,,2017-07-04,47.835248,16.056613,4.6,UNC,unclassified,Bei Gasthof Almfrieden,R. Kaiser & T. Eberl,no,yes,
+T05-1,T05,1,,,2017-07-05,47.829807,16.049910,5.1,UNC,unclassified,"direkt oberhalb Wandfusssteig, N Parkplatz unten",R. Kaiser & T. Eberl,yes,yes,
+T05-2,T05,3,,,2017-07-05,47.829807,16.049910,5.1,UNC,unclassified,"direkt oberhalb Wandfusssteig, N Parkplatz unten",R. Kaiser & T. Eberl,yes,yes,
+T05-3,T05,5,,,2017-07-05,47.829807,16.049910,5.1,UNC,unclassified,"direkt oberhalb Wandfusssteig, N Parkplatz unten",R. Kaiser & T. Eberl,yes,yes,
+T05-4,T05,7,,,2017-07-05,47.829807,16.049910,5.1,UNC,unclassified,"direkt oberhalb Wandfusssteig, N Parkplatz unten",R. Kaiser & T. Eberl,no,no,
+T05-5,T05,10,,,2017-07-05,47.829807,16.049910,5.1,UNC,unclassified,"direkt oberhalb Wandfusssteig, N Parkplatz unten",R. Kaiser & T. Eberl,no,no,
+T05-6,T05,12,,,2017-07-05,47.829807,16.049910,5.1,UNC,unclassified,"direkt oberhalb Wandfusssteig, N Parkplatz unten",R. Kaiser & T. Eberl,no,no,
+T06-1,T06,1,,,2017-07-05,47.829656,16.048795,20,UNC,unclassified,direkt unter Skywalk,R. Kaiser & T. Eberl,yes,yes,
+T06-2,T06,2,,,2017-07-05,47.829656,16.048795,20,UNC,unclassified,direkt unter Skywalk,R. Kaiser & T. Eberl,yes,yes,
+T06-3,T06,3,,,2017-07-05,47.829656,16.048795,20,UNC,unclassified,direkt unter Skywalk,R. Kaiser & T. Eberl,no,yes,Im oberen Drittel lockerer Stein
+T06-4,T06,4,,,2017-07-05,47.829656,16.048795,20,UNC,unclassified,direkt unter Skywalk,R. Kaiser & T. Eberl,yes,yes,Rahmen hängt links oben knapp über Maßband in der Luft
+T06-5,T06,5,,,2017-07-05,47.829656,16.048795,20,UNC,unclassified,direkt unter Skywalk,R. Kaiser & T. Eberl,yes,yes,Rahmen hängt links unten 11 cm in der Luft
+T06-6,T06,6,,,2017-07-05,47.829656,16.048795,20,UNC,unclassified,direkt unter Skywalk,R. Kaiser & T. Eberl,yes,yes,
+T07-1,T07,1,,,2017-07-05,47.823785,16.040769,7.2,UNC,unclassified,nahe Auszäunung Krumme Ries,R. Kaiser & T. Eberl,yes,yes,Ein Fuß leicht in der Höhe; nahe Auszäunung
+T07-2,T07,2,,,2017-07-05,47.823785,16.040769,7.2,UNC,unclassified,nahe Auszäunung Krumme Ries,R. Kaiser & T. Eberl,yes,yes,Fuß rechts unten 3 cm über Stein
+T07-3,T07,5,,,2017-07-05,47.823785,16.040769,7.2,UNC,unclassified,nahe Auszäunung Krumme Ries,R. Kaiser & T. Eberl,yes,yes,"Fuß rechts oben 11 cm in der Luft, auf Stein gestellt, dann sauber"
+T07-4,T07,6,,,2017-07-05,47.823785,16.040769,7.2,UNC,unclassified,nahe Auszäunung Krumme Ries,R. Kaiser & T. Eberl,yes,yes,
+T07-5,T07,7,,,2017-07-05,47.823785,16.040769,7.2,UNC,unclassified,nahe Auszäunung Krumme Ries,R. Kaiser & T. Eberl,yes,yes,Links oben genau auf Stein
+T07-6,T07,8,,,2017-07-05,47.823785,16.040769,7.2,UNC,unclassified,nahe Auszäunung Krumme Ries,R. Kaiser & T. Eberl,yes,yes,"Rahmen beginnt bei 8,02"
+T08-1,T08,2,,,2017-07-06,47.824445,16.039821,4.7,UNC,unclassified,"Hochkogelhaus, nahe kl. Gipfelkreuz",R. Kaiser & T. Eberl,no,no,
+T08-2,T08,4,,,2017-07-06,47.824445,16.039821,4.7,UNC,unclassified,"Hochkogelhaus, nahe kl. Gipfelkreuz",R. Kaiser & T. Eberl,no,no,
+T08-3,T08,6,,,2017-07-06,47.824445,16.039821,4.7,UNC,unclassified,"Hochkogelhaus, nahe kl. Gipfelkreuz",R. Kaiser & T. Eberl,no,no,
+T08-4,T08,8,,,2017-07-06,47.824445,16.039821,4.7,UNC,unclassified,"Hochkogelhaus, nahe kl. Gipfelkreuz",R. Kaiser & T. Eberl,yes,yes,
+T08-5,T08,10,,,2017-07-06,47.824445,16.039821,4.7,UNC,unclassified,"Hochkogelhaus, nahe kl. Gipfelkreuz",R. Kaiser & T. Eberl,no,yes,
+T08-6,T08,12,,,2017-07-06,47.824445,16.039821,4.7,UNC,unclassified,"Hochkogelhaus, nahe kl. Gipfelkreuz",R. Kaiser & T. Eberl,no,no,Fuß links unten 10 cm in der Luft
+T09-1,T09,3,,,2017-07-06,47.811114,16.014155,4.3,UNC,unclassified,"Große Kanzel, Anfang Wagnersteig",R. Kaiser & T. Eberl,yes,yes,
+T09-2,T09,4,,,2017-07-06,47.811114,16.014155,4.3,UNC,unclassified,"Große Kanzel, Anfang Wagnersteig",R. Kaiser & T. Eberl,yes,no,
+T09-3,T09,5,,,2017-07-06,47.811114,16.014155,4.3,UNC,unclassified,"Große Kanzel, Anfang Wagnersteig",R. Kaiser & T. Eberl,yes,yes,
+T09-4,T09,6,,,2017-07-06,47.811114,16.014155,4.3,UNC,unclassified,"Große Kanzel, Anfang Wagnersteig",R. Kaiser & T. Eberl,yes,yes,
+T09-5,T09,7,,,2017-07-06,47.811114,16.014155,4.3,UNC,unclassified,"Große Kanzel, Anfang Wagnersteig",R. Kaiser & T. Eberl,yes,yes,
+T09-6,T09,8,,,2017-07-06,47.811114,16.014155,4.3,UNC,unclassified,"Große Kanzel, Anfang Wagnersteig",R. Kaiser & T. Eberl,yes,yes,
+T10-1,T10,2,,,2017-07-06,47.812916,16.028703,4.6,UNC,unclassified,"St. Hubertushaus, ca. 10 Gehminuten NE, nahe Wildfütterung",R. Kaiser & T. Eberl,yes,yes,
+T10-2,T10,3,,,2017-07-06,47.812916,16.028703,4.6,UNC,unclassified,"St. Hubertushaus, ca. 10 Gehminuten NE, nahe Wildfütterung",R. Kaiser & T. Eberl,yes,yes,
+T10-3,T10,4,,,2017-07-06,47.812916,16.028703,4.6,UNC,unclassified,"St. Hubertushaus, ca. 10 Gehminuten NE, nahe Wildfütterung",R. Kaiser & T. Eberl,yes,yes,
+T10-4,T10,5,,,2017-07-06,47.812916,16.028703,4.6,UNC,unclassified,"St. Hubertushaus, ca. 10 Gehminuten NE, nahe Wildfütterung",R. Kaiser & T. Eberl,yes,yes,Fuß links unten 2 cm über Maßband
+T10-5,T10,6,,,2017-07-06,47.812916,16.028703,4.6,UNC,unclassified,"St. Hubertushaus, ca. 10 Gehminuten NE, nahe Wildfütterung",R. Kaiser & T. Eberl,yes,yes,Fuß rechts oben in der Luft
+T10-6,T10,7,,,2017-07-06,47.812916,16.028703,4.6,UNC,unclassified,"St. Hubertushaus, ca. 10 Gehminuten NE, nahe Wildfütterung",R. Kaiser & T. Eberl,yes,yes,"liegt aber links, nicht rechts"
