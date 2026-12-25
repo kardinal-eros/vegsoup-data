@@ -1,4 +1,4 @@
 plot,cov,t1cov,t2cov,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,stones,date,latitude,longitude,accuracy,elevation,comment,type,alliance.code,alliance,association,soil,location,observer
-salb01,99,0,0,0,99,3,0,0,0,0.6,0.25,4,4,W,1,,,,2026-05-29,47.437856,12.837857,,760,,,,,,,Lichtenberg,R. Kaiser
-salb02,95,0,0,0,95,1,0,0,0,0.6,0.3,4,4,NE,1,,,,2026-05-29,47.437759,12.838277,,765,,,,,,,Lichtenberg,R. Kaiser
-salb03,99,0,0,0,99,7,0,0,0,0.55,0.25,4,4,ENE,1,,,,2026-05-29,47.438109,12.838841,,760,,,,,,,Lichtenberg,R. Kaiser
+salb01,99,0,0,0,99,3,0,0,0,0.6,0.25,4,4,W,1,,,,2026-05-29,47.437856,12.837857,,760,,,UNC,unclassified,,,Lichtenberg,R. Kaiser
+salb02,95,0,0,0,95,1,0,0,0,0.6,0.3,4,4,NE,1,,,,2026-05-29,47.437759,12.838277,,765,,,UNC,unclassified,,,Lichtenberg,R. Kaiser
+salb03,99,0,0,0,99,7,0,0,0,0.55,0.25,4,4,ENE,1,,,,2026-05-29,47.438109,12.838841,,760,,,UNC,unclassified,,,Lichtenberg,R. Kaiser

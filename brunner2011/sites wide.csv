@@ -1,17 +1,17 @@
-plot,location,longitude,latitude,accuracy,elevation
-ST_A,"Niedere Tauern, Schladminger Tauern, Untertal, nordöstlicher Hangfuß des Krügerzinkens",13.702694,47.354833,3,1010
-ST_B,"Niedere Tauern, Schladminger Tauern, Untertal, nordöstlicher Hangfuß des Krügerzinkens",13.703139,47.354833,3,1010
-ST_C,"Niedere Tauern, Schladminger Tauern, Untertal, nordöstlicher Hangfuß des Krügerzinkens",13.704722,47.354778,3,1002
-ST_D-R,"Niedere Tauern, Schladminger Tauern, Untertal, nordöstlicher Abhang des Krügerzinkens",13.702222,47.354472,4,1065
-ST_E-R,"Niedere Tauern, Schladminger Tauern, Untertal, nordöstlicher Abhang des Krügerzinkens",13.701139,47.353889,,1085
-ST_F,"Niedere Tauern, Schladminger Tauern, Untertal, nordöstlicher Abhang des Krügerzinkens",13.706472,47.352806,4,1116
-ST_G,"Niedere Tauern, Schladminger Tauern, Untertal, nordöstlicher Abhang des Krügerzinkens",13.702500,47.354556,3,1046
-BR_K,"Niedere Tauern, Schladminger Tauern, WNW-exponierter Hangfuß des Mitterecks, 870 m SW von St. Nikolai im Sölktal, 20 m SEder Forststraße entlang des Bräualmbachs",14.039667,47.312833,,1153
-BR_R-R,"Niedere Tauern, Schladminger Tauern, NW-exponierte Flanke des Mitterecks, 870 m SW von St. Nikolai im Sölktal, 60 m SEder Forststraße entlang des Bräualmbachs",14.039833,47.312444,,1183
-KR_K,"Niedere Tauern, Schladminger Tauern, 3,2 km SW von St. Nikolai im Sölktal, Kreuzsteg",14.024833,47.295028,,1215
-KL_K2a,"Nördliche Kalkalpen, Hochschwabmassiv, 275 m SSW der Klammhöhe Nvon Oberort-Tragöß",15.071056,47.547806,,945
-KL_K1,"Nördliche Kalkalpen, Hochschwabmassiv, 275 m SSW der Klammhöhe Nvon Oberort-Tragöß",15.071389,47.547778,,955
-KL_R_R,"Nördliche Kalkalpen, Hochschwabmassiv, 275 m SSW der Klammhöhe Nvon Oberort-Tragöß",15.070722,47.547417,,965
-PF_Ka,"Nördliche Kalkalpen, Hochschwabmassiv, Laminggraben zwischen Trenchtling und Pribitz, Blockhalde an der NE-Flanke des Trenchtlings, SW der Pfarrerlacke auf Forststra- ßenniveau",15.033889,47.547778,,880
-PF-Kb,"Nördliche Kalkalpen, Hochschwabmassiv, Laminggraben zwischen Trenchtling und Pribitz, Blockhalde an der NNE-Flanke des Trenchtlings, 470 m NW der Pfarrerlacke, Forststraßenniveau",15.030250,47.550806,,900
-PF_Kc,"Nördliche Kalkalpen, Hochschwabmassiv, Laminggraben zwischen Trenchtling und Pribitz, Blockhalde an der NNE-Flanke des Trenchtlings, 350 m NW der Pfarrerlacke, Forststraßenniveau",15.031667,47.550278,,888
+plot,alliance.code,alliance,location,longitude,latitude,accuracy,elevation
+ST_A,UNC,unclassified,"Niedere Tauern, Schladminger Tauern, Untertal, nordöstlicher Hangfuß des Krügerzinkens",13.702694,47.354833,3,1010
+ST_B,UNC,unclassified,"Niedere Tauern, Schladminger Tauern, Untertal, nordöstlicher Hangfuß des Krügerzinkens",13.703139,47.354833,3,1010
+ST_C,UNC,unclassified,"Niedere Tauern, Schladminger Tauern, Untertal, nordöstlicher Hangfuß des Krügerzinkens",13.704722,47.354778,3,1002
+ST_D-R,UNC,unclassified,"Niedere Tauern, Schladminger Tauern, Untertal, nordöstlicher Abhang des Krügerzinkens",13.702222,47.354472,4,1065
+ST_E-R,UNC,unclassified,"Niedere Tauern, Schladminger Tauern, Untertal, nordöstlicher Abhang des Krügerzinkens",13.701139,47.353889,,1085
+ST_F,UNC,unclassified,"Niedere Tauern, Schladminger Tauern, Untertal, nordöstlicher Abhang des Krügerzinkens",13.706472,47.352806,4,1116
+ST_G,UNC,unclassified,"Niedere Tauern, Schladminger Tauern, Untertal, nordöstlicher Abhang des Krügerzinkens",13.702500,47.354556,3,1046
+BR_K,UNC,unclassified,"Niedere Tauern, Schladminger Tauern, WNW-exponierter Hangfuß des Mitterecks, 870 m SW von St. Nikolai im Sölktal, 20 m SEder Forststraße entlang des Bräualmbachs",14.039667,47.312833,,1153
+BR_R-R,UNC,unclassified,"Niedere Tauern, Schladminger Tauern, NW-exponierte Flanke des Mitterecks, 870 m SW von St. Nikolai im Sölktal, 60 m SEder Forststraße entlang des Bräualmbachs",14.039833,47.312444,,1183
+KR_K,UNC,unclassified,"Niedere Tauern, Schladminger Tauern, 3,2 km SW von St. Nikolai im Sölktal, Kreuzsteg",14.024833,47.295028,,1215
+KL_K2a,UNC,unclassified,"Nördliche Kalkalpen, Hochschwabmassiv, 275 m SSW der Klammhöhe Nvon Oberort-Tragöß",15.071056,47.547806,,945
+KL_K1,UNC,unclassified,"Nördliche Kalkalpen, Hochschwabmassiv, 275 m SSW der Klammhöhe Nvon Oberort-Tragöß",15.071389,47.547778,,955
+KL_R_R,UNC,unclassified,"Nördliche Kalkalpen, Hochschwabmassiv, 275 m SSW der Klammhöhe Nvon Oberort-Tragöß",15.070722,47.547417,,965
+PF_Ka,UNC,unclassified,"Nördliche Kalkalpen, Hochschwabmassiv, Laminggraben zwischen Trenchtling und Pribitz, Blockhalde an der NE-Flanke des Trenchtlings, SW der Pfarrerlacke auf Forststra- ßenniveau",15.033889,47.547778,,880
+PF-Kb,UNC,unclassified,"Nördliche Kalkalpen, Hochschwabmassiv, Laminggraben zwischen Trenchtling und Pribitz, Blockhalde an der NNE-Flanke des Trenchtlings, 470 m NW der Pfarrerlacke, Forststraßenniveau",15.030250,47.550806,,900
+PF_Kc,UNC,unclassified,"Nördliche Kalkalpen, Hochschwabmassiv, Laminggraben zwischen Trenchtling und Pribitz, Blockhalde an der NNE-Flanke des Trenchtlings, 350 m NW der Pfarrerlacke, Forststraßenniveau",15.031667,47.550278,,888
