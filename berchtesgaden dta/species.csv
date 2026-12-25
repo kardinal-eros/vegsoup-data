@@ -110,7 +110,7 @@ H1-04,cent jace jace,hl,4,,,
 H1-04,dact glom glom,hl,3,,, | Changed dact glom To dact glom glom 2012-11-27 18:46:56
 H1-04,dant decu decu,hl,3,,, | Changed dant decu To dant decu decu 2012-11-27 18:46:55
 H1-04,euph cypa,hl,3,,,
-H1-04,fest prat appe,hl,3,,, | Changed fest prat apen To fest prat appe 2012-11-27 18:46:58
+H1-04,fest apen,hl,3,,, | Changed fest prat apen To fest prat appe 2012-11-27 18:46:58
 H1-04,fest rubr rubr,hl,3,,,
 H1-04,gent clus clus,hl,2,,, | Changed gent clus To gent clus clus 2012-11-27 18:46:59
 H1-04,gymn cono cono,hl,2,,, | Changed gymn cono To gymn cono cono 2012-11-27 18:46:57
@@ -1736,7 +1736,7 @@ H5-09,clin alpi alpi,hl,5,,, | Changed cala alpi To clin alpi alpi 2012-11-27 18
 H5-09,croc albi,hl,3,,,
 H5-09,cyno cris,hl,2,,,
 H5-09,euph offi rost,hl,2,,, | Changed euph rost mont To euph offi rost 2012-11-27 18:47:02
-H5-09,fest prat appe,hl,2,,, | Changed fest prat apen To fest prat appe 2012-11-27 18:46:58
+H5-09,fest apen,hl,2,,, | Changed fest prat apen To fest prat appe 2012-11-27 18:46:58
 H5-09,gali albu,hl,2,,,
 H5-09,gali anis,hl,4,,,
 H5-09,gent vern vern,hl,2,,,
@@ -3178,7 +3178,7 @@ HO2-10,crep aure aure,hl,3,,, | Changed crep aure To crep aure aure 2012-11-27 1
 HO2-10,cyno cris,hl,3,,,
 HO2-10,dact glom glom,hl,3,,, | Changed dact glom To dact glom glom 2012-11-27 18:46:56
 HO2-10,dact macu slat,hl,1,,, | Changed dact macu fuch To dact macu slat 2012-11-27 18:47:00
-HO2-10,fest prat appe,hl,3,,, | Changed fest prat apen To fest prat appe 2012-11-27 18:46:58
+HO2-10,fest apen,hl,3,,, | Changed fest prat apen To fest prat appe 2012-11-27 18:46:58
 HO2-10,fest rubr rubr,hl,4,,,
 HO2-10,gali albu,hl,3,,,
 HO2-10,geum riva,hl,2,,,

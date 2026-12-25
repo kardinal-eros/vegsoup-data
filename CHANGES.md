@@ -159,6 +159,39 @@ renamed as well, not used in any data set
 > `viol ×bur` (*Viola × burnatii (=V. rupestris × riviniana)*) to `viol burn`  
 > `viol ×wit` (*Viola × wittrockiana*) to `viol witt`  
 
+rename `luzu camp agg.` (*Luzula campestris agg.*) to `luzu camp aggr`
+
+> ./chytry1995  
+
+rename `aren sep aggr` (*Arenaria serpyllifolia agg.*) to `aren serp aggr`
+
+> ./chytry1996  
+
+rename `arte eri` (*Artemisia eriantha*) to `arte eria`
+
+> ./petrik2005  
+
+rename `stip dasi` (*Stipa dasyphylla*) to `stip dasy`
+
+> ./chytry1995  
+> ./chytry1996  
+
+rename `urti dioc slat` (*Urtica dioica s.lat.*) to `urti dioi slat`
+
+> ./chytry1995  
+> ./chytry1996  
+> ./chytry1997  
+> ./hauser kaibling dta  
+> ./monte negro dta  
+
+rename `vivi crac inca` (*Vicia cracca ssp. incana*) to `vici crac inca`
+
+> ./frey1995  
+
+replace `fest prat appe` (*Festuca appenina*) with `fest apen` (*Festuca apennina*) and delete from reference list
+
+> ./berchtesgaden dta  
+
 
 Lichens
 -------
@@ -173,6 +206,23 @@ rename `clad rang` (*Cladonia rangiferina*) to `clad rang rina` because of addit
 > ./dachstein dta  
 > ./bockhart dta  
 > ./aineck dta  
+
+rename `phys musc musci` (*Physconia muscigena var. muscigena*) to `phys musc musc`
+
+> ./petrik2005  
+> ./windsfeld dta  
+
+rename `phys cia spec ies` (*Physcia sp.*) to `phys spec ies`
+
+> ./chytry1996  
+
+rename `cete cetr` (*Cetrelia cetrarioides*) to `cetr cetr`
+
+> ./tauglboden lichen dta  
+
+rename `sqam lama` (*Squamarina lamarckii*) to `squa lama`
+
+> ./klammstein dta  
 
 Bryopyhtes
 ----------
@@ -197,3 +247,32 @@ instances with `hypn cupr` should be replaced with `hypn cupr slat`
 
 
 > ./* many data sets 
+
+rename `blep trich` (*Blepharostoma trichophyllum*) to `blep tric`
+
+> ./eberl2009  
+
+rename `para pomi` (*Bartramia pomiformis*) to `bart pomi`
+
+> ./chytry1995  
+> ./chytry1996  
+
+rename `mniu stell` (*Mnium stellare*) to `mniu stel`
+
+> ./chytry1995  
+
+rename `anas mini` (*Anastrophyllum minutum*) to `anas minu`
+
+> ./eberl2009  
+
+rename `enca rhat` (*Encalypta rhaptocarpa*) to `enca rhap`
+
+> ./petrik2005  
+
+rename `hynu cupr subj` (*Hypnum cupressiforme var. subjulaceum*) to `hypn cupr subj`
+
+> ./windsfeld dta  
+
+rename `lopc hete` (*Lophocolea heterophylla*) to `loph hete`
+
+> ./chytry1995  

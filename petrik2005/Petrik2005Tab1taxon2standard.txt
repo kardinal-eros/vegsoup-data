@@ -91,7 +91,7 @@ aven vers                        .   .   .   .   .   +   .   .   .   .
 camp alpi                        .   .   .   .   .   +   .   .   .   .
 
 prim auri hung                   .   +   .   .   .   .   b   +   1   1
-arte eri                         .   .   +   +   +   .   .   .   1   .
+arte eria                        .   .   +   +   +   .   .   .   1   .
 camp coch                        .   .   .   .   +   .   .   .   +   +
 leon alpi                        .   .   .   .   .   .   1   .   1   +
 andr lact                        +   .   .   .   .   .   .   .   r   .
@@ -114,7 +114,7 @@ saxi bryo                        .   .   .   .   .   1   .   .   .   .
 sali spec ies                    .   .   .   .   .   .   .   .   .   r
 
 clad pyxi                        1   +   +   1   1   1   1   +   +   .
-phys musc musci                  +   +   .   +   1   1   +   +   +   .
+phys musc musc                   +   +   .   +   1   1   +   +   +   .
 myur jula                        .   .   +   .   +   +   +   +   .   .
 bili lobu                        +   .   .   .   .   .   +   +   +   +
 enca alpi                        +   .   .   .   .   .   +   +   1   +
@@ -177,7 +177,7 @@ toni opun                        .   .   .   .   .   .   1   .   .   .
 calo xant                        .   .   .   .   .   .   +   .   .   .
 derm mini slat                   .   .   .   .   .   .   +   .   .   .
 dipl gyps                        .   .   .   .   .   .   +   .   .   .
-enca rhat                        .   .   .   .   .   .   +   .   .   .
+enca rhap                        .   .   .   .   .   .   +   .   .   .
 mars spec ies                    .   .   .   .   .   .   +   .   .   .
 schi atro                        .   .   .   .   .   .   +   .   .   .
 umbi cyli slat                   .   .   .   .   .   .   +   .   .   .
