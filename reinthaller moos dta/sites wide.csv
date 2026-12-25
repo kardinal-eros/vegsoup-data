@@ -1,2 +1,2 @@
 plot,cov,tcov,scov,hcov,mcov,htl,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,debris,date,latitude,longitude,accuracy,alliance.code,alliance,syntaxon,comment,location,observer
-rm01,97,0,0,95,35,0,0,0.45,0.3,4,4,S,35,0,0,0,2012-08-16,47.915968N,13.526112E,5,,Caricion davallianae,Junco obtusiflori-Schoenetum nigricantis Allorge 1921,Ausbildung mit Torfmoosen,"Attersee, reintahller Moos",R. Kaiser
+rm01,97,0,0,95,35,0,0,0.45,0.3,4,4,S,35,0,0,0,2012-08-16,47.915968N,13.526112E,5,SCH-01A,Caricion davallianae Klika 1934,Junco obtusiflori-Schoenetum nigricantis Allorge 1921,Ausbildung mit Torfmoosen,"Attersee, reintahller Moos",R. Kaiser

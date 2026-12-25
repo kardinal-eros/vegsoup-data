@@ -39,4 +39,4 @@ ri29a,85,0,0,0,85,3,0,0,0.3,1.2,0,4,6,F,0,0,3,2009-05-15,48.025422N,12.839504E,1
 ri30a,95,0,0,0,95,2,0,0,0,2,1.5,6,4,F,0,0,0,2009-05-20,48.029160N,12.840451E,10,378,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
 ri30b,100,0,0,0,100,0,0,0,0,1.5,0.5,10,2,F,0,0,0,2009-05-20,48.028144N,12.842061E,10,398,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
 ri31a,100,95,0,10,40,1,30,0,5,0.7,0.2,20,20,W,50,0,0,2009-05-20,48.030162N,12.839813E,10,387,UNC,unclassified,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
-ri32,100,90,0,3,20,1,18,0,3,0.3,0.1,25,10,S,35,0,0,2011-05-05,47.991324N,12.890609E,10,,,Cephalanthero-Fagenion,Carici albae-Fagetum,,im17,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
+ri32,100,90,0,3,20,1,18,0,3,0.3,0.1,25,10,S,35,0,0,2011-05-05,47.991324N,12.890609E,10,,FAG-02B,Fagion sylvaticae Luquet 1926,Carici albae-Fagetum,,im17,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
