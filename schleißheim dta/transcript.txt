@@ -190,7 +190,7 @@ Geum urbanum                                    .........+..
 Hippophaë rhamnoides s.lat.                     .........+..
 Lotus corniculatus s.str.                       .........+++
 Medicago falcata                                .........+..
-Medicago falcata × varia                        .........1..
+Medicago × varia                                .........1..
 Sanguisorba minor ssp. minor                    .........+++
 Viola hirta                                     .........+..
 Arabis hirsuta s.str.                           ..........2.
