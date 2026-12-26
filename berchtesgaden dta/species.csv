@@ -1309,7 +1309,7 @@ H4-05,phle rhae,hl,2,,,
 H4-05,phyt orbi,hl,3,,,
 H4-05,plan medi,hl,4,,,
 H4-05,poa alpi,hl,2,,,
-H4-05,poly alpe alpe,hl,3,,, | Changed poly alpe To poly alpe alpe 2012-11-27 18:47:05
+H4-05,poly alpe alpe,hl,3,2009-0005,, | Changed poly alpe To poly alpe alpe 2012-11-27 18:47:05
 H4-05,poly cham,hl,3,,,
 H4-05,prim elat,hl,3,,, | Changed prim elat elat To prim elat 2012-11-27 18:47:00
 H4-05,trif repe repe,hl,2,,,
@@ -9015,7 +9015,7 @@ WMa5-10,fest pumi,hl,4,,, | Changed fest quad To fest pumi 2012-11-27 18:47:09
 WMa5-10,gent clus clus,hl,1,,, | Changed gent clus To gent clus clus 2012-11-27 18:46:59
 WMa5-10,gent vern vern,hl,2,,,
 WMa5-10,luzu glab,hl,2,,,
-WMa5-10,minu gera,hl,2,2009-01118,,
+WMa5-10,minu gera,hl,2,2009-0118,,
 WMa5-10,minu sedo,hl,3,,,
 WMa5-10,pedi rost tata,hl,3,,, | Changed pedi roca To pedi rost tata 2012-11-27 18:47:09
 WMa5-10,pers vivi,hl,3,,, | Changed poly vivi To pers vivi 2012-11-27 18:46:56
