@@ -17,7 +17,7 @@ File `sites wide.csv`: (,-separated, UTF-8) contains one row per plot.
 + `plot`: unique plot identifier, area code in lower case and number of the original table
 + `cov`: total cover in percent
 + `plsx`: width of the plot in cm
-+ `plsy`: number from the original field *Aufnahmefläche, bis über dem Boden*. For `pl.meta` = `length` it is the length of the plot in cm. For the other plots the meaning is not certain (see open questions).
++ `plsy`: vertical dimension of the plot in cm, along the trunk or towards the sky. It is not always the length of the plot (see open questions).
 + `expo`: aspect, `F` is flat or without aspect in the original table
 + `slope`: slope in degrees
 + `stone.type`: type of stone, see below
@@ -106,20 +106,25 @@ Abbreviations
 | mö | walls and other artificial substrates |
 | ter-cal | soil over limestone |
 | ter-sil | soil over silicate or raw humus over limestone |
-| ter-xyl | not in the lookup table |
+| ter-xyl | combination of `ter` (terricolous, on soil) and `xyl` (lignicolous, on wood) |
 | bry-cal | saxicolous mosses over limestone |
 | Aa | *Abies alba* |
 | Ag | *Alnus glutinosa* |
 | Ah | *Aesculus hippocastanum* |
+| Ai | *Alnus incana* (1) |
 | Al | *Acer platanoides* |
 | As | *Acer pseudoplatanus* |
 | Bp | *Betula pendula* |
 | Cb | *Carpinus betulus* |
 | Fg | *Fagus sylvatica* |
+| Fr | tree species, probably *Fraxinus excelsior* (2) |
+| Fs | *Fagus sylvatica* (1) |
 | Fx | *Fraxinus excelsior* |
 | Ld | *Larix decidua* |
+| Lg | tree species, name not known |
 | Ms | *Malus* spec. |
 | Pa | *Prunus avium* |
+| Pb | tree species, name not known |
 | Pd | *Prunus domestica* |
 | Pi | *Picea abies* |
 | Pp | *Populus* spec. |
@@ -131,7 +136,10 @@ Abbreviations
 | Sx | *Salix* spec. |
 | Ts | *Tilia* spec. |
 | Ug | *Ulmus glabra* |
-| Ai, Fr, Fs, Lg, Pb | not in the lookup table |
+
+(1) not in the lookup table, explained by Roland Kaiser
+
+(2) not in the lookup table, inferred from the code only
 
 `bark` (two letters are a combination, e.g. `mb`)
 
@@ -160,5 +168,5 @@ In December 2026 `sites wide.csv` was compared with the original table:
 Open questions
 ==============
 
-+ `plsy` may be the height of the lower edge of the plot above ground and not its length. In most plots it is smaller than `plot.elevation`, which would then be the upper edge.
-+ The substrates `ter-xyl`, `Ai`, `Fr`, `Fs`, `Lg` and `Pb` are not explained.
++ `plsy` seems to be used in two ways. The original field is *Aufnahmefläche, bis über dem Boden*, next to *Aufnahmefläche, Höhe* (`plot.elevation`). In many plots `plsy` can only be the height of the lower edge above ground, e.g. `0` in 27 plots, or `250` with `plot.elevation` = `300` in sg100 to sg103. The vertical length would then be `plot.elevation` minus `plsy`. In other plots it equals `plsx` (e.g. 30 x 30) and may be the length itself. The values are unchanged.
++ The tree species `Lg` (st282, st283) and `Pb` (br758) are not known, `Fr` (br718) is not confirmed.
