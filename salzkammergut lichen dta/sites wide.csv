@@ -1,4 +1,4 @@
-plot,cov,plsx,plsy,expo,slope,stones,date,elevation,alliance.code,alliance,relief,vegetation,substrate,tree.diameter,tree.twig,bark,plot.elevation,pl.meta,location
+plot,cov,plsx,plsy,expo,slope,stone.type,date,elevation,alliance.code,alliance,relief,vegetation,substrate,tree.diameter,tree.twig,bark,plot.elevation,pl.meta,location
 bl632,50,30,30,S,0,KS,2004-08-08,1260,UNC,unclassified,H,WI,Ld,100,tree,t,100,standard,BL
 bl633,50,30,30,E,0,KS,2004-08-08,1260,UNC,unclassified,H,WI,Ld,100,tree,t,100,standard,BL
 bl634,40,30,30,W,0,KS,2004-08-08,1260,UNC,unclassified,H,WI,Ld,100,tree,t,120,standard,BL
@@ -162,7 +162,7 @@ fü008,20,30,50,SW,5,FW,2001-06-13,570,UNC,unclassified,E,LW1,cal,0,other,k,90,s
 fü009,95,20,50,SW,5,FW,2001-06-13,570,UNC,unclassified,E,LW1,cal,0,other,k,90,standard,FÜ
 fü010,50,30,40,SW,10,FW,2001-06-13,570,UNC,unclassified,E,LW1,cal,0,other,k,60,standard,FÜ
 fü011,50,30,50,SW,15,FW,2001-06-13,570,UNC,unclassified,E,LW1,cal,0,other,k,100,standard,FÜ
-fü012,40,30,50,SW,10,KS,2001-06-13,570,UNC,unclassified,E,LW1,cal,0,other,k,70,standard,FÜ
+fü012,40,30,50,SW,10,FW,2001-06-13,570,UNC,unclassified,E,LW1,cal,0,other,k,70,standard,FÜ
 fü013,50,30,60,E,0,KS,2001-06-13,570,UNC,unclassified,E,UG,As,100,tree,m,100,standard,FÜ
 fü014,40,20,40,E,0,KS,2001-06-13,570,UNC,unclassified,E,UG,Ts,40,tree,g,140,standard,FÜ
 fü015,50,50,70,E,0,KS,2001-06-13,570,UNC,unclassified,E,UG,Ts,70,tree,m,100,standard,FÜ

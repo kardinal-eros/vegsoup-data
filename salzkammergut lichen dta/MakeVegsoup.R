@@ -1,4 +1,7 @@
 library(vegsoup)
+
+#	stone.type: LS = loser Stein, EF = einzelner Fels, FW = Felswand,
+#	KS = no entry in the original table (kein Stein)
 require(rgdal)
 
 file <- "~/Documents/vegsoup-data/salzkammergut lichen dta/species.csv"
