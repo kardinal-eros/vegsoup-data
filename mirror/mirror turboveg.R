@@ -2,12 +2,11 @@
 #	referencing to https://github.com/kardinal-eros/vegsoup-standards/tree/master/austrian%20standard%20list%202008
 
 library(vegsoup)
-library(RefManageR)
 library(knitr)
-library(rgdal)
 library(naturalsort)
 library(bibtex)
 library(stringr)
+library(terra)
 
 rm(list = ls())
 
@@ -30,7 +29,7 @@ ii <- c(
 	"reichraming dta",
 	"sankt margarethen dta",
 	"seekirchen dta",	
-	"südburgenland dta",
+	"südburgenland dta",
 	"traun and steyr and ennstal dta",
 	"vorarlberg dta",
 	"wien dta",
@@ -88,7 +87,7 @@ save(X, file = file.path(path, "mirror", "mirror turboveg.rda"))
 
 #	write ESRI Shapefile
 x <- data.frame(coordinates(X), sites(X))
-coordinates(x) <- ~longitude + latitude
+coordinates(x) <- ~ x + y
 proj4string(x) <- CRS("+init=epsg:4326")
-dsn <- file.path(path.expand(path), "mirror")
-writeOGR(x, dsn, "mirror turboveg", driver = "ESRI Shapefile", overwrite_layer = TRUE)
+file <- file.path(path.expand(path), "mirror", "mirror turboveg.shp")
+writeVector(vect(x), file, overwrite = TRUE)

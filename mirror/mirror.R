@@ -2,7 +2,6 @@
 #	referencing to https://github.com/kardinal-eros/vegsoup-standards/tree/master/austrian%20standard%20list%202008
 #	2025-12-30
 library(vegsoup)
-library(RefManageR)
 library(knitr)
 library(naturalsort)
 library(bibtex)

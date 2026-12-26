@@ -1,4 +1,5 @@
 require(vegsoup)
+require(sp) # char2dms()
 require(naturalsort)
 require(bibtex)
 require(stringr)
