@@ -39,7 +39,7 @@ Galium aparine s.str.                         x.ll..l.l..l.lll..l....l....l.l.l.
 Lolium multiflorum                            l....llllll.l.lll..dlxx..lx.xllx.xxll.l.lxx.dxll..llxx..lx..x..xlx
 Lolium perenne                                l........ll....l.....l................lll....ll..ll..l...l.....l.x
 Matricaria chamomilla                         xdlxxxxxx.xxlll.xx.ll.llll.lxx.x..ll..lxx....llxdl.....x.dxxxxx.ll
-Medicago falcata × varia                      l...................ll............................................
+Medicago × varia                              l...................ll............................................
 Myosotis arvensis ssp. arvensis               lxlxxlxx.xx.xx.l.xxxxxxx.x.xxxxdxx.x..xxxxxxxxxxxxlxxxxxxlxlxlxxxx
 Papaver rhoeas                                llxxll.llllllxl..x.lxx...l.ll..lllld..lxxx.llllxd.lxx.llllllllxlxx
 Persicaria lapathifolia s.lat.                l.lx...........ll..xx.l...........lll.....ll.l.l..x..............x

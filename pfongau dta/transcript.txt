@@ -112,7 +112,7 @@ Erigeron canadensis                           .........+...
 Glyceria fluitans                             .........r2.2
 Tripleurospermum inodorum                     .........+r..
 Tussilago farfara                             .........r...
-Medicago falcata × varia                      ..........r..
+Medicago × varia                              ..........r..
 Agrostis capillaris                           ...........+.
 Alchemilla monticola                          ...........+.
 Hypochaeris radicata                          ...........+.
