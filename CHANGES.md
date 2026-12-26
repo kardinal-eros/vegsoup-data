@@ -89,6 +89,10 @@ rename `rhod ×int` (*Rhododendron × intermedium (=R. ferrugineum × hirsutum)*
 > ./hagengebirge dta  
 > ./windsfeld dta  
 
+rename `romu luri` (*Romuljaria lurida*, misspelled) to `romj luri` (*Romjularia lurida*)
+
+> ./petrik2005  
+
 rename `sali ×vau` (*Salix × vaudensis (=S. cinerea × myrsinifolia)*) to `sali vaud`
 
 > ./rinnkogel dta  

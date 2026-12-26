@@ -157,7 +157,7 @@ steg lati slat                   .   .   .   .   .   .   1   1   .   .
 cten moll slat                   +   .   .   .   .   .   .   .   .   .
 didy giga                        +   .   .   .   .   .   .   .   .   .
 hypo spec ies                    +   .   .   .   .   .   .   .   .   .
-romu luri                        +   .   .   .   .   .   .   .   .   .
+romj luri                        +   .   .   .   .   .   .   .   .   .
 enca stre                        +   .   .   .   .   .   .   .   .   .
 raco cane slat                   +   .   .   .   .   .   .   .   .   .
 thel mela                        +   .   .   .   .   .   .   .   .   .
