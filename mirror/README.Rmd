@@ -1,8 +1,10 @@
 ---
 title: "Mirror"
 author: Roland kaiser
-date: 2025-01-07
-output: md_document
+date: 2026-12-26
+output:
+  md_document:
+    pandoc_args: "--strip-comments"
 ---
 
 <!--
@@ -10,7 +12,7 @@ output: md_document
 %\VignetteIndexEntry{RMarkdown Citations - Alphabetic Style}
 -->
 
-```{r setup, include = TRUE, echo = FALSE, cache = FALSE}
+```{r setup, include = TRUE, echo = FALSE, cache = FALSE, message = FALSE}
 library(vegsoup)
 library(RefManageR)
 
@@ -41,7 +43,6 @@ ii <- c(
 	"monte negro dta",
 	"nußbaumer2000",
 	"pflugbeil2012",
-	"prebersee dta",
 	"ruttner1994",
 	"sobotik1998",
 	"schwarz1989",

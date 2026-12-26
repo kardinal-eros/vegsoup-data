@@ -1,9 +1,10 @@
 # Bibliographic references to data sets
 
-<a name=cite-ai></a><a name=cite-Aichinger1933></a><a name=cite-an></a><a name=cite-aw></a><a name=cite-aa></a><a name=cite-Amann2004></a><a name=cite-Amann2019></a><a name=cite-hraw></a><a name=cite-abaa></a><a name=cite-bb></a><a name=cite-ba></a><a name=cite-bs></a><a name=cite-Beiser2014></a><a name=cite-bg></a><a name=cite-bi></a><a name=cite-bt></a><a name=cite-bh></a><a name=cite-bu></a><a name=cite-bm></a><a name=cite-Chytry1995></a><a name=cite-Chytry1996></a><a name=cite-Chytry1997></a><a name=cite-ds></a><a name=cite-Diewald2005></a><a name=cite-Dirnboeck1997></a><a name=cite-Dirnboeck1997Corrigendium></a><a name=cite-Dullnig1989></a><a name=cite-Eberl2009></a><a name=cite-Eckkrammer2003></a><a name=cite-el></a><a name=cite-ew></a><a name=cite-Eggensberger1994></a><a name=cite-enwi></a><a name=cite-Erschbamer1992></a><a name=cite-ep></a><a name=cite-Exner2004></a><a name=cite-Faber1936></a><a name=cite-fw></a><a name=cite-fake></a><a name=cite-fb></a><a name=cite-fv></a><a name=cite-Fischer1998></a><a name=cite-flsg></a><a name=cite-Franz2000></a><a name=cite-Frey1995></a><a name=cite-fk></a><a name=cite-fu></a><a name=cite-gb></a><a name=cite-ga></a><a name=cite-gk></a><a name=cite-gs></a><a name=cite-ge></a><a name=cite-gm></a><a name=cite-go></a><a name=cite-Greimler1992></a><a name=cite-Griehser1993></a><a name=cite-Gruber2006></a><a name=cite-gu></a><a name=cite-hg></a><a name=cite-ha></a><a name=cite-Hartl1974></a><a name=cite-hk></a><a name=cite-Blaschka2014></a><a name=cite-hd></a><a name=cite-hw></a><a name=cite-wg></a><a name=cite-hb></a><a name=cite-Hoelzel1996></a><a name=cite-Hoerandl1991></a><a name=cite-hs></a><a name=cite-im></a><a name=cite-Isda1986></a><a name=cite-ia></a><a name=cite-jd></a><a name=cite-JennyLips1930></a><a name=cite-ijm></a><a name=cite-Kaiser2005></a><a name=cite-kb></a><a name=cite-Karrer1985></a><a name=cite-ks></a><a name=cite-kn></a><a name=cite-Krisai1996></a><a name=cite-lb></a><a name=cite-lg></a><a name=cite-Lippert1966></a><a name=cite-lp></a><a name=cite-mhbu></a><a name=cite-mhhf></a><a name=cite-mm></a><a name=cite-ms></a><a name=cite-Medicus2010></a><a name=cite-Meroth2013></a><a name=cite-Meroth2014></a><a name=cite-mb></a><a name=cite-md></a><a name=cite-Morton1947></a><a name=cite-Morton1950></a><a name=cite-mh></a><a name=cite-nardus></a><a name=cite-Niklfeld1964></a><a name=cite-Niklfeld1979></a><a name=cite-nb></a><a name=cite-Wittmann2014></a><a name=cite-od></a><a name=cite-ps></a><a name=cite-pb></a><a name=cite-Petrik2005></a><a name=cite-pg></a><a name=cite-Pils1994></a><a name=cite-rb></a><a name=cite-rx></a><a name=cite-rm></a><a name=cite-rw></a><a name=cite-ri></a><a name=cite-rk></a><a name=cite-Roithinger1996></a><a name=cite-rma></a><a name=cite-ro></a><a name=cite-saet></a><a name=cite-sd></a><a name=cite-skso></a><a name=cite-sr></a><a name=cite-sg></a><a name=cite-sh></a><a name=cite-Schmiederer2002></a><a name=cite-uknl></a><a name=cite-sw></a><a name=cite-sb></a><a name=cite-si></a><a name=cite-Sonnberger2009></a><a name=cite-Springer1990></a><a name=cite-Springer1993></a><a name=cite-sp></a><a name=cite-Stadler2011></a><a name=cite-Starzengruber1979></a><a name=cite-sf></a><a name=cite-sm></a><a name=cite-se></a><a name=cite-Strauch1992></a><a name=cite-Strauch2010></a><a name=cite-stbm></a><a name=cite-stpl></a><a name=cite-Strobl1985></a><a name=cite-st></a><a name=cite-sz></a><a name=cite-szwf></a><a name=cite-szeg></a><a name=cite-ssaut></a><a name=cite-ta></a><a name=cite-tb></a><a name=cite-tbl></a><a name=cite-th></a><a name=cite-tg></a><a name=cite-ts></a><a name=cite-tc></a><a name=cite-ul></a><a name=cite-uf></a><a name=cite-ui></a><a name=cite-ub></a><a name=cite-Urban1991></a><a name=cite-Urban1992></a><a name=cite-Urban2008></a><a name=cite-uh></a><a name=cite-um></a><a name=cite-ve></a><a name=cite-wa></a><a name=cite-wl></a><a name=cite-Wallnoefer2008></a><a name=cite-wh></a><a name=cite-wb></a><a name=cite-wk></a><a name=cite-ww></a><a name=cite-sww></a><a name=cite-saww></a><a name=cite-wf></a><a name=cite-Wittmann1997></a><a name=cite-Wittmann2007></a><a name=cite-ws></a><a name=cite-yb></a><a name=cite-zw></a><a name=cite-zess></a><a name=cite-zesd></a><a name=cite-Zimmermann2019></a>([Eberl,
-2018](#bib-ai); [Aichinger, 1993](#bib-Aichinger1933); [Kaiser and
-Eberl, 2011](#bib-an); [Kaiser and Eberl, 2011-2014](#bib-aw); [Kaiser
-and Eberl, 2011](#bib-aa); [Amann, 2004](#bib-Amann2004); [Amann,
+<a name=cite-ai></a><a name=cite-wiai></a><a name=cite-Aichinger1933></a><a name=cite-an></a><a name=cite-aw></a><a name=cite-aa></a><a name=cite-Amann2004></a><a name=cite-Amann2019></a><a name=cite-hraw></a><a name=cite-abaa></a><a name=cite-bb></a><a name=cite-ba></a><a name=cite-bs></a><a name=cite-Beiser2014></a><a name=cite-bg></a><a name=cite-bi></a><a name=cite-bt></a><a name=cite-bh></a><a name=cite-bu></a><a name=cite-bm></a><a name=cite-Chytry1995></a><a name=cite-Chytry1996></a><a name=cite-Chytry1997></a><a name=cite-ds></a><a name=cite-Diewald2005></a><a name=cite-Dirnboeck1997></a><a name=cite-Dirnboeck1997Corrigendium></a><a name=cite-Dullnig1989></a><a name=cite-Eberl2009></a><a name=cite-Eckkrammer2003></a><a name=cite-el></a><a name=cite-ew></a><a name=cite-Eggensberger1994></a><a name=cite-enwi></a><a name=cite-nber></a><a name=cite-Erschbamer1992></a><a name=cite-ep></a><a name=cite-Exner2004></a><a name=cite-Faber1936></a><a name=cite-fw></a><a name=cite-fake></a><a name=cite-fb></a><a name=cite-fv></a><a name=cite-Fischer1998></a><a name=cite-flsg></a><a name=cite-Franz2000></a><a name=cite-Frey1995></a><a name=cite-fk></a><a name=cite-fu></a><a name=cite-gb></a><a name=cite-ga></a><a name=cite-gk></a><a name=cite-gs></a><a name=cite-ge></a><a name=cite-gm></a><a name=cite-go></a><a name=cite-Greimler1992></a><a name=cite-Griehser1993></a><a name=cite-Gruber2006></a><a name=cite-gu></a><a name=cite-hg></a><a name=cite-ha></a><a name=cite-Hartl1974></a><a name=cite-hk></a><a name=cite-Blaschka2014></a><a name=cite-Helm2026></a><a name=cite-hd></a><a name=cite-hw></a><a name=cite-wg></a><a name=cite-hb></a><a name=cite-Hoelzel1996></a><a name=cite-Hoerandl1991></a><a name=cite-hs></a><a name=cite-im></a><a name=cite-Isda1986></a><a name=cite-ia></a><a name=cite-jd></a><a name=cite-JennyLips1930></a><a name=cite-ijm></a><a name=cite-Kaiser2005></a><a name=cite-kb></a><a name=cite-Karrer1985></a><a name=cite-ks></a><a name=cite-kn></a><a name=cite-Krisai1996></a><a name=cite-lb></a><a name=cite-lg></a><a name=cite-salb></a><a name=cite-Lippert1966></a><a name=cite-lp></a><a name=cite-mhbu></a><a name=cite-mhhf></a><a name=cite-mm></a><a name=cite-ms></a><a name=cite-Medicus2010></a><a name=cite-Meroth2013></a><a name=cite-Meroth2014></a><a name=cite-imm></a><a name=cite-mb></a><a name=cite-md></a><a name=cite-Morton1947></a><a name=cite-Morton1950></a><a name=cite-mh></a><a name=cite-nardus></a><a name=cite-Niklfeld1964></a><a name=cite-Niklfeld1979></a><a name=cite-nb></a><a name=cite-Wittmann2014></a><a name=cite-od></a><a name=cite-ps></a><a name=cite-pb></a><a name=cite-Petrik2005></a><a name=cite-pg></a><a name=cite-Pils1994></a><a name=cite-pr></a><a name=cite-rb></a><a name=cite-rx></a><a name=cite-rm></a><a name=cite-rw></a><a name=cite-ri></a><a name=cite-rk></a><a name=cite-Roithinger1996></a><a name=cite-rma></a><a name=cite-ro></a><a name=cite-saet></a><a name=cite-sd></a><a name=cite-skso></a><a name=cite-sr></a><a name=cite-sg></a><a name=cite-sh></a><a name=cite-Schmiederer2002></a><a name=cite-uknl></a><a name=cite-sw></a><a name=cite-sb></a><a name=cite-seri></a><a name=cite-si></a><a name=cite-Sonnberger2009></a><a name=cite-Springer1990></a><a name=cite-Springer1993></a><a name=cite-sp></a><a name=cite-Stadler2011></a><a name=cite-Starzengruber1979></a><a name=cite-sf></a><a name=cite-sm></a><a name=cite-se></a><a name=cite-Strauch1992></a><a name=cite-Strauch2010></a><a name=cite-stbm></a><a name=cite-stpl></a><a name=cite-Strobl1985></a><a name=cite-st></a><a name=cite-sz></a><a name=cite-szwf></a><a name=cite-szeg></a><a name=cite-ssaut></a><a name=cite-ta></a><a name=cite-tb></a><a name=cite-tbl></a><a name=cite-th></a><a name=cite-tg></a><a name=cite-ts></a><a name=cite-tc></a><a name=cite-ul></a><a name=cite-uf></a><a name=cite-ui></a><a name=cite-ub></a><a name=cite-Urban1991></a><a name=cite-Urban1992></a><a name=cite-Urban2008></a><a name=cite-uh></a><a name=cite-um></a><a name=cite-ve></a><a name=cite-wa></a><a name=cite-wl></a><a name=cite-Wallnoefer2008></a><a name=cite-wh></a><a name=cite-wb></a><a name=cite-wk></a><a name=cite-ww></a><a name=cite-sww></a><a name=cite-saww></a><a name=cite-wf></a><a name=cite-Wittmann1997></a><a name=cite-Wittmann2007></a><a name=cite-ws></a><a name=cite-yb></a><a name=cite-zw></a><a name=cite-zeff></a><a name=cite-zess></a><a name=cite-zesd></a><a name=cite-Zimmermann2019></a>([Eberl,
+2018](#bib-ai); [Eberl, 2025](#bib-wiai); [Aichinger,
+1993](#bib-Aichinger1933); [Kaiser and Eberl, 2011](#bib-an); [Kaiser
+and Eberl, 2011-2014](#bib-aw); [Kaiser and Eberl, 2011](#bib-aa);
+[Amann, 2004](#bib-Amann2004); [Amann,
 2019](https://www.zobodat.at/pdf/InatForschOn_67_0001-0023.pdf); [Kaiser
 and Eberl, 2022](#bib-hraw); [Kaiser and Eberl, 2024](#bib-abaa);
 [Kaiser and Eberl, 2010](#bib-bb); [Kaiser, 2007](#bib-ba); [Kaiser and
@@ -27,7 +28,7 @@ Eberl, 2009](#bib-bg); [Kaiser and Eberl, 2007-2017](#bib-bi); [Kaiser,
 [Eckkrammer, 2003](#bib-Eckkrammer2003); [Kaiser and Eberl,
 2007](#bib-el); [Kaiser and Eberl, 2007](#bib-ew); [Eggensberger,
 1994](https://www.zobodat.at/pdf/Berichte-Bayerischen-Bot-Ges-Erforschung-Flora_BH_8_0001-0239.pdf);
-[Kaiser, 2024](#bib-enwi); [Erschbamer,
+[Kaiser, 2024](#bib-enwi); [Bofinger, 2024](#bib-nber); [Erschbamer,
 1992](http://dx.doi.org/10.1127/phyto/21/1992/91); [Heiselmayer and
 Meroth, 2012](#bib-ep); [Exner and Willner, 2004](#bib-Exner2004);
 [Faber, 1936](#bib-Faber1936); [Kaiser and Eberl, 2016](#bib-fw);
@@ -37,7 +38,7 @@ Eberl, 2011](#bib-fv); [Fischer,
 [Kaiser and Eberl, 2023](#bib-flsg); [Franz,
 2000](https://www.zobodat.at/pdf/Wulfenia_7_0057-0081.pdf); [Frey,
 1995](#bib-Frey1995); [Kaiser, 2011](#bib-fk); [Eberl, 2008](#bib-fu);
-[Kaiser, 2011-2012](#bib-gb); [Kaiser and Eberl, 2020](#bib-ga);
+[Kaiser, 2011-2025](#bib-gb); [Kaiser and Eberl, 2020](#bib-ga);
 [Kaiser, 2012](#bib-gk); [Kaiser and Eberl, 2013](#bib-gs); [Kaiser and
 Eberl, 2015](#bib-ge); [Kaiser and Eberl, 2008](#bib-gm); [Kaiser,
 2014](#bib-go); [Greimler and Mucina,
@@ -45,101 +46,104 @@ Eberl, 2015](#bib-ge); [Kaiser and Eberl, 2008](#bib-gm); [Kaiser,
 [Griehser and Wittmann,
 1993](http://www.zobodat.at/stable/pdf/WissMittHoheTauern_1_0064-0071.pdf);
 [Gruber, 2006](#bib-Gruber2006); [Kaiser, 2013-2014](#bib-gu); [Kaiser,
-2013](#bib-hg); [Eberl and Kaiser, 1974](#bib-ha); [Hartl,
-2011](http://www.zobodat.at/stable/pdf/CAR_164_84_0293-0298.pdf);
-[Kaiser and Blaschka, 2014](#bib-hk); [Blaschka,
-2013](https://www.researchgate.net/publication/273521896_Mit_Zahnen_und_Klauen_Erhalt_und_Wiederherstellung_von_Okosystemleistungen_einer_alpinen_Kulturlandschaft);
-[Kaiser and Eberl, 2008-2014](#bib-hd); [Kaiser and Eberl,
-2013](#bib-hw); [Kaiser and Eberl, 2013](#bib-wg); [Kaiser and Eberl,
-1996](#bib-hb); [Hölzel,
-1991](https://www.zobodat.at/pdf/Laufener-Forschungsberichte_3_0001-0192.pdf);
+2013](#bib-hg); [Eberl and Kaiser, 2020](#bib-ha); [Hartl,
+1974](http://www.zobodat.at/stable/pdf/CAR_164_84_0293-0298.pdf);
+[Kaiser and Blaschka, 2011](#bib-hk); [Blaschka,
+2014](https://www.researchgate.net/publication/273521896_Mit_Zahnen_und_Klauen_Erhalt_und_Wiederherstellung_von_Okosystemleistungen_einer_alpinen_Kulturlandschaft);
+[Helm and Kaiser, 2026](#bib-Helm2026); [Kaiser and Eberl,
+2013](#bib-hd); [Kaiser and Eberl, 2008-2014](#bib-hw); [Kaiser and
+Eberl, 2013](#bib-wg); [Kaiser and Eberl, 2013](#bib-hb); [Hölzel,
+1996](https://www.zobodat.at/pdf/Laufener-Forschungsberichte_3_0001-0192.pdf);
 [Hörandl,
-2009-2011](http://www.zobodat.at/stable/pdf/MittNatVerSt_121_0199-0205.pdf);
-[Kaiser and Eberl, 1986](#bib-hs); [Kaiser, 2019](#bib-im); [Isda,
-1930](http://www.zobodat.at/stable/pdf/Sauteria_1_0239-0255.pdf);
-[Kaiser and Eberl, 2021](#bib-ia); [Hermann, Windmaißer, and Stadler,
-2005](#bib-jd); [Jenny-Lips,
-2012-2014](https://doi.org/10.3929/ethz-a-000096579); [Kaiser and Eberl,
-1985](#bib-ijm); [Kaiser, 2011](#bib-Kaiser2005); [Kaiser,
-2012](#bib-kb); [Karrer,
-2008](http://www.zobodat.at/stable/pdf/STAPFIA_0014_0085-0103.pdf);
-[Kaiser and Eberl, 2020](#bib-ks); [Eberl, 1966](#bib-kn); [Krisai,
+1991](http://www.zobodat.at/stable/pdf/MittNatVerSt_121_0199-0205.pdf);
+[Kaiser and Eberl, 2009-2011](#bib-hs); [Kaiser, 1986](#bib-im); [Isda,
+2021](http://www.zobodat.at/stable/pdf/Sauteria_1_0239-0255.pdf);
+[Kaiser and Eberl, 2019](#bib-ia); [Hermann, Windmaißer, and Stadler,
+1930](#bib-jd); [Jenny-Lips,
+2021](https://doi.org/10.3929/ethz-a-000096579); [Kaiser and Eberl,
+2005](#bib-ijm); [Kaiser, 2012-2014](#bib-Kaiser2005); [Kaiser,
+1985](#bib-kb); [Karrer,
+2011](http://www.zobodat.at/stable/pdf/STAPFIA_0014_0085-0103.pdf);
+[Kaiser and Eberl, 2012](#bib-ks); [Eberl, 2008](#bib-kn); [Krisai,
 Voitleither, Enzinger, and Schreilechner,
-2014](http://www.zobodat.at/stable/pdf/GUTNAT_0119_0067-0108.pdf);
-[Kaiser and Eberl, 2023](#bib-lb); [Kaiser and Eberl, 2024](#bib-lg);
-[Lippert,
-2019-2020](https://www.zobodat.at/pdf/Berichte-Bayerischen-Bot-Ges-Erforschung-Flora_39_0067-0122.pdf);
-[Kaiser, 2014](#bib-lp); [Kaiser and Eberl, 2010](#bib-mhbu); [Kaiser,
-2013](#bib-mhhf); [Kaiser, 2014](#bib-mm); [Kaiser, 2014](#bib-ms);
-[Medicus, 2017](#bib-Medicus2010); [Meroth, 1947](#bib-Meroth2013);
-[Meroth,
-1950](https://www.zobodat.at/pdf/NaturLand-Salzburg_2014_1_0001.pdf);
-[Kaiser, 2014](#bib-mb); [Kaiser, 1964](#bib-md); [Morton,
-1979](#bib-Morton1947); [Morton, 2014](#bib-Morton1950); [Kaiser,
-2014](#bib-mh); [Kaiser, 2014](#bib-nardus); [Niklfeld,
-2009](https://www.zobodat.at/pdf/VZBG_103-104_0152-0181.pdf); [Niklfeld,
-2015](https://www.zobodat.at/pdf/STAPFIA_0004_0001-0229.pdf); [Wittmann,
-Kaiser, Eberl, and Krisai, 2005](#bib-nb); [Wittmann, Eberl, Kaiser,
-Krisai, and Rücker, 2015](#bib-Wittmann2014); [Kaiser, 1994](#bib-od);
-[Kaiser and Eberl, 2014](#bib-ps); [Kaiser, 2012](#bib-pb); [Petrík A &
+2020](http://www.zobodat.at/stable/pdf/GUTNAT_0119_0067-0108.pdf);
+[Kaiser and Eberl, 2026](#bib-lb); [Kaiser and Eberl, 1966](#bib-lg);
+[Kaiser, 2014](#bib-salb); [Lippert,
+2023](https://www.zobodat.at/pdf/Berichte-Bayerischen-Bot-Ges-Erforschung-Flora_39_0067-0122.pdf);
+[Kaiser, 2024](#bib-lp); [Kaiser and Eberl, 2019-2020](#bib-mhbu);
+[Kaiser, 2014](#bib-mhhf); [Kaiser, 2010](#bib-mm); [Kaiser,
+2013](#bib-ms); [Medicus, 2014](#bib-Medicus2010); [Meroth,
+2024-2025](#bib-Meroth2013); [Meroth,
+2014](https://www.zobodat.at/pdf/NaturLand-Salzburg_2014_1_0001.pdf);
+[Kaiser, 2017](#bib-imm); [Kaiser, 1947](#bib-mb); [Kaiser,
+1950](#bib-md); [Morton, 2014](#bib-Morton1947); [Morton,
+1964](#bib-Morton1950); [Kaiser, 1979](#bib-mh); [Kaiser,
+2014](#bib-nardus); [Niklfeld,
+2014](https://www.zobodat.at/pdf/VZBG_103-104_0152-0181.pdf); [Niklfeld,
+2014](https://www.zobodat.at/pdf/STAPFIA_0004_0001-0229.pdf); [Wittmann,
+Kaiser, Eberl, and Krisai, 2009](#bib-nb); [Wittmann, Eberl, Kaiser,
+Krisai, and Rücker, 2015](#bib-Wittmann2014); [Kaiser, 2005](#bib-od);
+[Kaiser and Eberl, 2015](#bib-ps); [Kaiser, 1994](#bib-pb); [Petrík A &
 Šibík and Valachovič,
-2012](http://ibot.sav.sk/usr/Jozef/docs/HQ4-1_VALACHOVIC.pdf); [Kaiser
-and Eberl, 2019](#bib-pg); [Pils,
-2012](http://www.zobodat.at/stable/pdf/BZS_SBWI_0001-0463.pdf); [Kaiser,
-2014](#bib-rb); [Kaiser, 1996](#bib-rx); [Kaiser, 2022](#bib-rm);
-[Hermann, Windmaißer, and Stadler, 2021](#bib-rw); [Kaiser and Eberl,
-2023](#bib-ri); [Kaiser and Eberl, 2015](#bib-rk); [Roithinger,
+2013](http://ibot.sav.sk/usr/Jozef/docs/HQ4-1_VALACHOVIC.pdf); [Kaiser
+and Eberl, 2014](#bib-pg); [Pils,
+2012](http://www.zobodat.at/stable/pdf/BZS_SBWI_0001-0463.pdf); [Kaiser
+and Stross, 2012](#bib-pr); [Kaiser, 2019](#bib-rb); [Kaiser,
+2012](#bib-rx); [Kaiser, 2014](#bib-rm); [Hermann, Windmaißer, and
+Stadler, 1996](#bib-rw); [Kaiser and Eberl, 2022](#bib-ri); [Kaiser and
+Eberl, 2021](#bib-rk); [Roithinger,
 2023](http://www.zobodat.at/stable/pdf/STAPFIA_0043_0081-0197.pdf);
-[Eberl and Kaiser, 2013-2014](#bib-rma); [Kaiser and Eberl,
-1997](#bib-ro); [Kaiser and Eberl, 2011](#bib-saet); [Kaiser and Eberl,
-2002](#bib-sd); [Kaiser and Eberl, 2023](#bib-skso); [Kaiser and Eberl,
-2011](#bib-sr); [Mayer, 2014](#bib-sg); [Kaiser and Eberl,
+[Eberl and Kaiser, 2015](#bib-rma); [Kaiser and Eberl, 2023](#bib-ro);
+[Kaiser and Eberl, 2013-2014](#bib-saet); [Kaiser and Eberl,
+1997](#bib-sd); [Kaiser and Eberl, 2011](#bib-skso); [Kaiser and Eberl,
+2002](#bib-sr); [Mayer, 2023](#bib-sg); [Kaiser and Eberl,
 2011](#bib-sh); [Schmiederer,
-2009](http://www.museum-joanneum.at/upload/file/JoBot_03_05_1_.pdf);
-[Kaiser and Eberl, 1990](#bib-uknl); [Eberl, 1993](#bib-sw); [Kaiser,
-2013-2020](#bib-sb); [Kaiser, 1979](#bib-si); [Sonnberger,
-2015](http://media.obvsg.at/AC08024564-1001); [Springer,
-2012](http://www.bbgev.de/berichte/061_1990/flora_alpenpark_berchtesgaden.pdf);
+2014](http://www.museum-joanneum.at/upload/file/JoBot_03_05_1_.pdf);
+[Kaiser and Eberl, 2025](#bib-uknl); [Eberl, 2011](#bib-sw); [Kaiser,
+2009](#bib-sb); [Eberl, 1990](#bib-seri); [Kaiser, 1993](#bib-si);
+[Sonnberger, 2013-2020](http://media.obvsg.at/AC08024564-1001);
 [Springer,
-2014-2016](https://www.zobodat.at/pdf/Tuexenia_NS_13_0293-0342.pdf);
-[Kaiser and Eberl, 1992](#bib-sp); [Stadler, 2010](#bib-Stadler2011);
-[Starzengruber, 2022](#bib-Starzengruber1979); [Kaiser, 2022](#bib-sf);
-[Kaiser, 1985](#bib-sm); [Kaiser and Eberl, 2012](#bib-se); [Strauch,
-2019](http://www.zobodat.at/stable/pdf/KATOOENF_054b_0331-0392.pdf);
+1979](http://www.bbgev.de/berichte/061_1990/flora_alpenpark_berchtesgaden.pdf);
+[Springer,
+2015](https://www.zobodat.at/pdf/Tuexenia_NS_13_0293-0342.pdf); [Kaiser
+and Eberl, 2012](#bib-sp); [Stadler, 2014-2016](#bib-Stadler2011);
+[Starzengruber, 1992](#bib-Starzengruber1979); [Kaiser, 2010](#bib-sf);
+[Kaiser, 2022](#bib-sm); [Kaiser and Eberl, 2022](#bib-se); [Strauch,
+1985](http://www.zobodat.at/stable/pdf/KATOOENF_054b_0331-0392.pdf);
 [Strauch,
-2023](http://www.landesmuseum.at/pdf_frei_remote/stapfia_supp/Stapfia93.zip);
-[Eberl, 2022](#bib-stbm); [Eberl and Kaiser, 2018-2020](#bib-stpl);
-[Strobl and Wittmann,
-2020](http://www.bbgev.de/berichte/056_1985/achnatherum_calamagrostis.pdf);
-[Kaiser, 2020](#bib-st); [Kaiser and Eberl, 2020](#bib-sz); [Kaiser and
-Eberl, 2015](#bib-szwf); [Eberl, 2007](#bib-szeg); [Kaiser and Eberl,
-2011-2015](#bib-ssaut); [Eberl and Kaiser, 2006-2007](#bib-ta); [Kaiser
-and Eberl, 2015](#bib-tb); [Mayer and Reiter, 2021](#bib-tbl); [Kaiser,
-2021](#bib-th); [Kaiser, 2015](#bib-tg); [Kaiser, Eberl, and Stadler,
-1994](#bib-ts); [Kaiser and Eberl, 1992](#bib-tc); [Kaiser, Schröck, and
-course participants, 2008](#bib-ul); [Kaiser, Eberl, and Schröck,
-2015](#bib-uf); [Pleyer, 2014](#bib-ui); [Kaiser, 2014](#bib-ub);
-[Urban, 2021](https://www.bbgev.de/berichte/062_1991/beiheft-4.pdf);
+2012](http://www.landesmuseum.at/pdf_frei_remote/stapfia_supp/Stapfia93.zip);
+[Eberl, 2019](#bib-stbm); [Eberl and Kaiser, 2023](#bib-stpl); [Strobl
+and Wittmann,
+2022](http://www.bbgev.de/berichte/056_1985/achnatherum_calamagrostis.pdf);
+[Kaiser, 2018-2020](#bib-st); [Kaiser and Eberl, 2020](#bib-sz); [Kaiser
+and Eberl, 2020](#bib-szwf); [Eberl, 2020](#bib-szeg); [Kaiser and
+Eberl, 2015](#bib-ssaut); [Eberl and Kaiser, 2007](#bib-ta); [Kaiser and
+Eberl, 2011-2015](#bib-tb); [Mayer and Reiter, 2006-2007](#bib-tbl);
+[Kaiser, 2015](#bib-th); [Kaiser, 2021](#bib-tg); [Kaiser, Eberl, and
+Stadler, 2025](#bib-ts); [Kaiser and Eberl, 2015](#bib-tc); [Kaiser,
+Schröck, and course participants, 1994](#bib-ul); [Kaiser, Eberl, and
+Schröck, 1992](#bib-uf); [Kaiser and Pleyer, 2008](#bib-ui); [Kaiser,
+2015](#bib-ub); [Urban,
+2014](https://www.bbgev.de/berichte/062_1991/beiheft-4.pdf); [Urban and
+Mayer,
+2014](http://www.bbgev.de/berichte/063_1992/flora_bayr_alpen.pdf);
 [Urban and Mayer,
-2015](http://www.bbgev.de/berichte/063_1992/flora_bayr_alpen.pdf);
-[Urban and Mayer,
-2008](http://www.bbgev.de/berichte/078_2008/bayerische_alpen.pdf);
-[Kaiser and Eberl, 2010](#bib-uh); [Kaiser and Schröck,
-2010-2016](#bib-um); [Kaiser and Eberl, 2011](#bib-ve); [Kaiser and
-Eberl, 2013-2014](#bib-wa); [Kaiser, 2018](#bib-wl); [Wallnöfer and
-Hotter,
-2022-2023](https://www.researchgate.net/publication/225812596_Syntaxonomy_and_site_ecology_of_mixed_oak_forest_communities_in_the_Inner_and_Intermedial_Alps_of_Tyrol_Austria);
-[Eberl, 2009-2011](#bib-wh); [Kaiser and Eberl, 1997](#bib-wb); [Kaiser
-and Eberl, 2007](#bib-wk); [Kaiser, 2009-2014](#bib-ww); [Eberl,
-2011](#bib-sww); [Eberl and Kaiser, 2019](#bib-saww); [Kaiser, Eberl,
-Schröck, and Türk, 2024](#bib-wf); [Wittmann and Pilsl,
-2021](http://www.zobodat.at/stable/pdf/LBB_0029_1_0385-0506.pdf);
+2021](http://www.bbgev.de/berichte/078_2008/bayerische_alpen.pdf);
+[Kaiser and Eberl, 2015](#bib-uh); [Kaiser and Schröck, 2008](#bib-um);
+[Kaiser and Eberl, 2010](#bib-ve); [Kaiser and Eberl,
+2010-2016](#bib-wa); [Kaiser, 2011](#bib-wl); [Wallnöfer and Hotter,
+2013-2014](https://www.researchgate.net/publication/225812596_Syntaxonomy_and_site_ecology_of_mixed_oak_forest_communities_in_the_Inner_and_Intermedial_Alps_of_Tyrol_Austria);
+[Eberl, 2018](#bib-wh); [Kaiser and Eberl, 2022-2023](#bib-wb); [Kaiser
+and Eberl, 2009-2011](#bib-wk); [Kaiser, 1997](#bib-ww); [Eberl,
+2007](#bib-sww); [Eberl and Kaiser, 2009-2014](#bib-saww); [Kaiser,
+Eberl, Schröck, and Türk, 2011](#bib-wf); [Wittmann and Pilsl,
+2019](http://www.zobodat.at/stable/pdf/LBB_0029_1_0385-0506.pdf);
 [Wittmann, Stöhr, Krisai, Gewolf, Frühwirth, Rücker, and Dämon,
-2019](#bib-Wittmann2007); [Kaiser and Eberl, 2018](#bib-ws);
-[Schneemann, 1993](#bib-yb); [Kaiser and Eberl, 2011](#bib-zw); [Eberl
-and Kaiser, 2011-2014](#bib-zess); [Eberl, 2011](#bib-zesd);
-[Zimmermann,
-2004](http://www.parcs.at/npg/pdf_public/2020/39791_20200429_122311_Zimmermann2019-NachweisdesVorkommensdesFFH-LRT6210.pdf))
+2023](#bib-Wittmann2007); [Kaiser and Eberl, 2024](#bib-ws);
+[Schneemann, 2021](#bib-yb); [Kaiser and Eberl, 2019](#bib-zw); [Eberl
+and Kaiser, 2018](#bib-zeff); [Eberl and Kaiser, 2025](#bib-zess);
+[Eberl, 1993](#bib-zesd); [Zimmermann,
+2011](http://www.parcs.at/npg/pdf_public/2020/39791_20200429_122311_Zimmermann2019-NachweisdesVorkommensdesFFH-LRT6210.pdf))
 
 <a name=bib-aa></a>[*aa*](#cite-aa) R. Kaiser and T. Eberl. “Amadeus
 airport”. Meadows around Wolfgang Amadeus Airport (Salzburg, Austria).
@@ -371,7 +375,7 @@ Pastures, meadows and mixed beech forest at the Gaissau ski ressort
 (Salzburg, Austria). 2020.
 
 <a name=bib-gb></a>[*gb*](#cite-gb) R. Kaiser. “Gaisberg”. Rock shurbery
-and forest on mount Gaisberg (Salzburg, Austria). 2011-2012.
+and forest on mount Gaisberg (Salzburg, Austria). 2011-2025.
 
 <a name=bib-ge></a>[*ge*](#cite-ge) R. Kaiser and T. Eberl. “Glanegg”.
 Dry calcareous grassland at military shooting range (Salzburg, Austria).
@@ -414,7 +418,7 @@ along the Traun river in the municiplaity of Gunskirchen (Upper Austria,
 Austria). 2013-2014.
 
 <a name=bib-ha></a>[*ha*](#cite-ha) T. Eberl and R. Kaiser. “Halfing”.
-Meadows and arabale land at Halfing (Bavaria, Germany).
+Meadows and arabale land at Halfing (Bavaria, Germany). 2020.
 
 <a name=bib-Hartl1974></a>[*Hartl1974*](#cite-Hartl1974) H. Hartl. “Zur
 Ökologie und Soziologie des Kobresietum simpliciusculae in der
@@ -429,6 +433,10 @@ and Bramberg am Wildkogel (Salzburg, Austria). 2013.
 <a name=bib-hd></a>[*hd*](#cite-hd) R. Kaiser and T. Eberl. “Hohe Dirn”.
 Beech forests between mount Hohe Dirn and Sonnkogel (Upper Austria,
 Austria) . 2013.
+
+<a name=bib-Helm2026></a>[*Helm2026*](#cite-Helm2026) N. Helm and R.
+Kaiser. “Juniperus sabina am Alpenostrand”. In: *Neilreichia* 16 (2026),
+p. in press.
 
 <a name=bib-hg></a>[*hg*](#cite-hg) R. Kaiser. “Hagengebirge”. Alpine
 grasslands and tundra at the Hagengebirge massif (Salzburg, Austria).
@@ -465,7 +473,7 @@ Austria, Austria). 2008-2014.
 
 <a name=bib-ia></a>[*ia*](#cite-ia) R. Kaiser and T. Eberl. “Itzlinger
 Au”. Floodplain forest at the protected landscpae Itzlinger Au
-(Salzburg, Österreich).
+(Salzburg, Österreich). 2021.
 
 <a name=bib-ijm></a>[*ijm*](#cite-ijm) R. Kaiser and T. Eberl.
 “Jettenbach-Mühldorf”. Alluvial Forest, willow scrub, and herbaceaus
@@ -475,6 +483,10 @@ Mühldorf (Germany, Bavaria). 2021.
 <a name=bib-im></a>[*im*](#cite-im) R. Kaiser. “Ibmer Moos”. Dry
 calcareous grassland and forest in the Ibmer Moos region (Upper Austria,
 Austria) .
+
+<a name=bib-imm></a>[*imm*](#cite-imm) R. Kaiser. “Mittergars-Mühldorf”.
+Restored meadows along the Inn river and the Inn-Kanal between
+Mittergars and Mühldorf (Germany, Bavaria). 2024-2025.
 
 <a name=bib-Isda1986></a>[*Isda1986*](#cite-Isda1986) M. Isda. “Zur
 Soziologie der Festuca norica-Hochgraswiesen der Ostalpen”. In:
@@ -596,6 +608,9 @@ bicoloris-atrofuscae in the Biospherenpark Nockberge (Carinthia,
 Austria) – Botanical survey on behalf of the provincial government of
 Carinthia. 2014.
 
+<a name=bib-nber></a>[*nber*](#cite-nber) L. Bofinger. “Erlau”.
+Mesophophilous meadows in the Erlau Valley (Bavaria, Germany). 2024.
+
 <a name=bib-Niklfeld1964></a>[*Niklfeld1964*](#cite-Niklfeld1964) H.
 Niklfeld. “Zur Xerotherm Vegetation im Osten Niederösterreichs”. In:
 *Verhandlungen der Zoologisch-Botanischen Gesellschaft Wien* 103/104
@@ -627,6 +642,10 @@ Meadows around Neumarkt am Wallersee (Salzburg , Austria). 2015.
 Wiesen Oberösterreichs*. Linz, A: Forschungsinstitut für
 Umweltinformatik, 1994, p. 355. URL:
 <http://www.zobodat.at/stable/pdf/BZS_SBWI_0001-0463.pdf>.
+
+<a name=bib-pr></a>[*pr*](#cite-pr) R. Kaiser and F. Stross.
+“Prebersee”. Spring mire in the vicinity of lake Prebersee (Salzburg,
+Austria). 2013.
 
 <a name=bib-ps></a>[*ps*](#cite-ps) R. Kaiser and T. Eberl. “Peilstein”.
 Rock vegetation at the Peilstein rocks (Lower Austria, Austria). 2009.
@@ -669,6 +688,9 @@ and tundra on the Rax massif (Lower Austria, Austria). 2012.
 “Ettenau”. Dry to wet meadows at the Natura 2000 site Ettenau (Upper
 Austria, Austria). 2023.
 
+<a name=bib-salb></a>[*salb*](#cite-salb) R. Kaiser. “Lichtenberg”.
+Meadows and fens near settlement Lichtenberg (Salzburg, Austria). 2026.
+
 <a name=bib-saww></a>[*saww*](#cite-saww) T. Eberl and R. Kaiser.
 “Weitwörther Au”. Restoration of species rich meadows and alluvial
 forest around Weitwörth (Salzburg, Austria). 2022-2023.
@@ -691,6 +713,10 @@ Diabas bedrock (Carinthia, Austria). 2015.
 <a name=bib-se></a>[*se*](#cite-se) R. Kaiser and T. Eberl. “Steyr- and
 Ennstal Prealps”. Survey of ravine forests and bordering communities on
 behalf of the provincial government of Upper Austria. 2014-2016.
+
+<a name=bib-seri></a>[*seri*](#cite-seri) T. Eberl. “Seekirchen Ried”.
+Forests along the Fischach river in Seekirchen am Wallersee (Salzburg,
+Austria). 2025.
 
 <a name=bib-sf></a>[*sf*](#cite-sf) R. Kaiser. “Staufen”. Thermophilous
 forest at mount Staufen (Bavaria, Germany). 2015.
@@ -840,9 +866,10 @@ valley at Unterfelben (Salzburg, Austria). 2021.
 “Urhamerberg”. Managed forest at mount Urhamerberg in the
 Hausruckviertel (Upper Austria, Austria). 2015.
 
-<a name=bib-ui></a>[*ui*](#cite-ui) J. Pleyer. “Unterirnprechting”.
-Spontaneous nutrient-poor grassland at an abandoned gravel mining site
-near village Unterirnprechting (Oberösterreich, Austria). 2021.
+<a name=bib-ui></a>[*ui*](#cite-ui) R. Kaiser and J. Pleyer.
+“Unterirnprechting”. Restoration of nutrient-poor grassland at an
+abandoned gravel mining site near village Unterirnprechting
+(Oberösterreich, Austria). 2025.
 
 <a name=bib-uknl></a>[*uknl*](#cite-uknl) R. Kaiser and T. Eberl. “Unken
 Niederland”. Alluvial forests along the Saalach river around Unken in
@@ -906,6 +933,9 @@ of Wagrain (Salzburg, Austria). 2013.
 <a name=bib-wh></a>[*wh*](#cite-wh) T. Eberl. “Weilhartsforst”. Forest
 in the Weilhartsforst region (Upper Austria, Austria). 2010.
 
+<a name=bib-wiai></a>[*wiai*](#cite-wiai) T. Eberl. “Winkl-Aich”.
+Mesophilous meadows in Stankt Gilgen - Aich (Salzburg, Austria). 2025.
+
 <a name=bib-Wittmann1997></a>[*Wittmann1997*](#cite-Wittmann1997) H.
 Wittmann and P. Pilsl. “Beiträge zur Flora des Bundeslandes Salzburg
 II”. In: *Linzer Biologische Beiträge* 29.1 (1997), pp. 385-506. URL:
@@ -942,6 +972,11 @@ and grassland around Weitwörth (Salzburg, Austria). 2013-2014.
 <a name=bib-yb></a>[*yb*](#cite-yb) Y. Schneemann. “Ybbs”. Landscape
 survey along the lower cource of the Ybbs river (Upper Austria,
 Austria). 2011.
+
+<a name=bib-zeff></a>[*zeff*](#cite-zeff) T. Eberl and R. Kaiser. “Zell
+am See (Flugplatz)”. Wet and mesophilous meadows at the abandoned areas
+of the Zell am See airfield along Prof. Ferry Porsche Straße (Salzburg,
+Austria). 2023.
 
 <a name=bib-zesd></a>[*zesd*](#cite-zesd) T. Eberl. “Zell am See
 (Schüttdorf)”. Wetlands around lake Zell am See in Schüttdorf (Salzburg,
