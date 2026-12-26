@@ -284,3 +284,196 @@ rename `hynu cupr subj` (*Hypnum cupressiforme var. subjulaceum*) to `hypn cupr 
 rename `lopc hete` (*Lophocolea heterophylla*) to `loph hete`
 
 > ./chytry1995  
+
+rename *Anomodon attenuatus* to *Pseudanomodon attenuatus* (`anom atte`)
+
+> ./chytry1995  
+> ./chytry1996  
+
+rename *Barbula crocea* to *Hydrogonium croceum* (`barb croc`)
+
+> ./eckkrammer2003  
+
+rename *Brachythecium populeum* to *Sciuro-hypnum populeum* (`brac popu`)
+
+> ./chytry1995  
+
+rename *Campylium calcareum* to *Campylophyllopsis calcarea* (`camp calc`)
+
+> ./hörandl1991  
+
+rename *Campylium halleri* to *Campylophyllum halleri* (`camp hall`)
+
+> ./eckkrammer2003  
+
+rename *Desmatodon cernuus* to *Tortula cernua* (`desm cern`)
+
+> ./eckkrammer2003  
+
+rename *Desmatodon latifolius var. latifolius* to *Tortula hoppeana* (`desm lati lati`)
+
+> ./gruber2006  
+
+rename *Dichodontium palustre* to *Diobelonella palustris* (`dich palu`)
+
+> ./dullnig1989  
+
+rename *Dicranoweisia crispula* to *Hymenoloma crispulum* (`dicr cris`)
+
+> ./dullnig1989  
+
+rename *Ditrichum flexicaule* to *Flexitrichum flexicaule* (`ditr flex`)
+
+> ./chytry1996  
+> ./dullnig1989  
+> ./eckkrammer2003  
+> ./greimler1992  
+> ./greimler1997  
+> ./hörandl1991  
+> ./petrik2005  
+
+rename *Hylocomium pyrenaicum* to *Hylocomiastrum pyrenaicum* (`hylo pyre`)
+
+> ./gruber2006  
+
+rename *Hypnum callichroum* to *Stereodon callichrous* (`hypn call`)
+
+> ./eckkrammer2003  
+
+rename *Hypnum lindbergii* to *Calliergonella lindbergii* (`hypn lind`)
+
+> ./dullnig1989  
+
+rename *Hypnum pallescens s.lat.* to *Jochenia pallescens s.lat.* (`hypn pall slat`)
+
+> ./chytry1995  
+
+rename *Hypnum procerrimum* to *Pseudostereodon procerrimus* (`hypn proc`)
+
+> ./greimler1997  
+> ./petrik2005  
+
+rename *Hypnum revolutum* to *Roaldia revoluta* (`hypn revo`)
+
+> ./hörandl1991  
+> ./petrik2005  
+
+rename *Hypnum vaucheri* to *Buckia vaucheri* (`hypn vauc`)
+
+> ./hörandl1991  
+
+rename *Jungermannia hyalina* to *Solenostoma hyalinum* (`jung hyal`)
+
+> ./dullnig1989  
+
+rename *Jungermannia leiantha* to *Liochlaena lanceolata* (`jung leia`)
+
+> ./eckkrammer2003  
+
+rename *Jungermannia obovata* to *Solenostoma obovatum* (`jung obov`)
+
+> ./dullnig1989  
+
+rename *Kiaeria starkei* to *Arctoa starkei* (`kiae star`)
+
+> ./dullnig1989  
+
+rename *Lophozia excisa* to *Lophoziopsis excisa* (`loph exci`)
+
+> ./dullnig1989  
+
+rename *Lophozia obtusa* to *Obtusifolium obtusum* (`loph obtu`)
+
+> ./dullnig1989  
+
+rename *Neckera crispa* to *Exsertotheca crispa* (`neck cris`)
+
+> ./eckkrammer2003  
+> ./faber1936  
+> ./greimler1992  
+
+rename *Oxymitria incrassata* to *Oxymitra incrassata* (`oxym incr`)
+
+> ./chytry1996  
+
+rename *Palustriella commutata var. falcata* to *Palustriella falcata* (`palu comm falc`)
+
+> ./dullnig1989  
+> ./wittmann2007  
+
+rename *Plagiobryum demissum* to *Bryum demissum* (`plag demi`)
+
+> ./petrik2005  
+
+rename *Plagiothecium laetum var. secundum* to *Plagiothecium curvifolium* (`plag laet secu`)
+
+> ./chytry1996  
+
+rename *Plagiothecium ruthei* to *Plagiothecium denticulatum var. undulatum* (`plag ruth`)
+
+> ./dullnig1989  
+
+rename *Platyhypnidium riparioides* to *Rhynchostegium riparioides* (`plat ripa`)
+
+> ./dullnig1989  
+
+rename *Pleurochaete squarrosa* to *Tortella squarrosa* (`pleu squa`)
+
+> ./chytry1996  
+
+rename *Polytrichum alpinum* to *Polytrichastrum alpinum* (`poly alpi`)
+
+> ./dullnig1989  
+> ./franz2000  
+> ./greimler1997  
+> ./petrik2005  
+> ./pils1994  
+
+rename *Polytrichum sexangulare* to *Polytrichastrum sexangulare* (`poly sexa`)
+
+> ./gruber2006  
+
+rename *Preissia quadrata* to *Marchantia quadrata* (`prei quad`)
+
+> ./chytry1996  
+> ./dullnig1989  
+> ./eckkrammer2003  
+
+rename *Pseudoleskea incurvata* to *Lescuraea incurvata* (`pseu incu`)
+
+> ./eggensberger1994  
+
+rename *Rhytidiadelphus triquetrus* to *Hylocomiadelphus triquetrus* (`rhyt triq`)
+
+> ./chytry1995  
+> ./chytry1996  
+> ./eckkrammer2003  
+> ./faber1936  
+> ./fischer1998  
+> ./medicus2010  
+> ./zimmermann2019  
+
+rename *Scleropodium purum* to *Pseudoscleropodium purum* (`scle puru`)
+
+> ./chytry1996  
+> ./eckkrammer2003  
+> ./faber1936  
+> ./medicus2010  
+> ./zimmermann2019  
+
+rename *Warnstorfia exannulata* to *Sarmentypnum exannulatum* (`warn exan`)
+
+> ./dullnig1989  
+
+rename *Warnstorfia sarmentosa* to *Sarmentypnum sarmentosum* (`warn sarm`)
+
+> ./dullnig1989  
+
+rename `barb rigi` (*Barbula rigidula*) to `didy rigi` (*Didymodon rigidulus*)
+
+> ./morton1947  
+> ./morton1950  
+
+rename `palu comm sulc` (*Palustriella commutata var. sulcata*) to `palu comm falc` (*Palustriella falcata*)
+
+> ./windsfeld dta  
