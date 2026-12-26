@@ -6,7 +6,7 @@ library(knitr)
 library(naturalsort)
 library(bibtex)
 library(stringr)
-library(terra)
+library(sf)
 
 rm(list = ls())
 
@@ -85,9 +85,7 @@ X <- do.call("bind", l)
 #	save to disk
 save(X, file = file.path(path, "mirror", "mirror turboveg.rda"))
 
-#	write ESRI Shapefile
-x <- data.frame(coordinates(X), sites(X))
-coordinates(x) <- ~ x + y
-proj4string(x) <- CRS("+init=epsg:4326")
-file <- file.path(path.expand(path), "mirror", "mirror turboveg.shp")
-writeVector(vect(x), file, overwrite = TRUE)
+#	write GeoPackage
+x <- st_set_crs(st_set_crs(as.sf(X), NA), 4326)
+file <- file.path(path.expand(path), "mirror", "mirror turboveg.gpkg")
+st_write(x, file, layer = "mirror turboveg", delete_dsn = TRUE)

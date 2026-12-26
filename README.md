@@ -68,7 +68,7 @@ bs
 
 Since version 0.3-0 of **vegsoup** the locations of plots are stored together with the sites data as an object of class `sf` (package [**sf**](https://r-spatial.github.io/sf/)). Use `sites(bs)` to get the sites data as a `data.frame`, `coordinates(bs)` to get the coordinates and `as.sf(bs)` to get both. Objects that were downloaded before December 2026 can be converted with `updateVegsoup()`.
 
-The condensed objects are contained in the folder [mirror](mirror). `mirror.rda` contains the finished data sets linked to the standard list and `mirror turboveg.rda` those using the taxonomy of Turboveg (see below). Both are also available as ESRI Shapefile. The [README](mirror/README.md) in this folder lists the references of the data sets in `mirror.rda`.
+The condensed objects are contained in the folder [mirror](mirror). `mirror.rda` contains the finished data sets linked to the standard list and `mirror turboveg.rda` those using the taxonomy of Turboveg (see below). The locations and attributes of the plots are also available as GeoPackage (`mirror.gpkg` and `mirror turboveg.gpkg`). The [README](mirror/README.md) in this folder lists the references of the data sets in `mirror.rda`.
 
 Licence
 -------

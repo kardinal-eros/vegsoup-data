@@ -62,7 +62,7 @@ make <- function (tab = 1) {
 obj <- sapply(1:4, make)
 obj <- do.call("bind", obj)
 
-p <- vect("~/Documents/vegsoup-data/dullnig1989/Dullnig1989.shp")
+p <- vect("~/Documents/vegsoup-data/dullnig1989/Dullnig1989.gpkg")
 p <- p[match(rownames(obj), p$PLOT), ]
 obj$longitude <- geom(p, df = TRUE)$x
 obj$latitude <- geom(p, df = TRUE)$y

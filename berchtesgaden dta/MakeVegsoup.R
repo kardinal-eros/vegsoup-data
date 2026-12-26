@@ -23,7 +23,7 @@ XZ <- SpeciesTaxonomy(X, file.y = file)
 obj <- Vegsoup(XZ, Y, coverscale = "domin")
 
 #	add coordinates from polygon
-pg <- vect("~/Documents/vegsoup-data/berchtesgaden dta/sites.shp")
+pg <- vect("~/Documents/vegsoup-data/berchtesgaden dta/sites.gpkg")
 pg0 <- project(pg, "epsg:3857")
 #	calculate accuracy
 #	initialize a vector to store maximum diameters

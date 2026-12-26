@@ -4,7 +4,7 @@
 library(vegsoup)
 library(RefManageR)
 library(knitr)
-library(rgdal)
+library(sf)
 
 path <- "~/Documents/vegsoup-data"
 x <- list.files(path)
@@ -133,16 +133,14 @@ X <- do.call("bind", l)
 #	save to disk
 save(X, file = file.path(path, "mirror", "mirror.rda"))
 
-#	write ESRI Shapefile
-x <- data.frame(coordinates(X), sites(X))
-coordinates(x) <- ~x + y
-proj4string(x) <- CRS("+init=epsg:4326")
-dsn <- file.path(path.expand(path), "mirror")
+#	sites with geometry
+x <- st_set_crs(st_set_crs(as.sf(X), NA), 4326)
 
 #	flag literature data
 x$published <- "no"
 x$published[grep(":", rownames(X), fixed = TRUE)] <- "yes"
 table(x$published)
 
-#	write ESRI Shaepfile
-writeOGR(x, dsn, "mirror", driver = "ESRI Shapefile", overwrite_layer = TRUE)
+#	write GeoPackage
+file <- file.path(path.expand(path), "mirror", "mirror.gpkg")
+st_write(x, file, layer = "mirror", delete_dsn = TRUE)

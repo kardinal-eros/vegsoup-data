@@ -6,7 +6,7 @@ library(knitr)
 library(naturalsort)
 library(bibtex)
 library(stringr)
-library(terra)
+library(sf)
 
 rm(list = ls())
 
@@ -190,12 +190,11 @@ table(X$published)
 #	save R image file
 save(X, file = file.path(path, "mirror", "mirror.rda"))
 
-#	save ESRI Shapefile
-x <- data.frame(coordinates(X), sites(X))
-coordinates(x) <- ~ x + y
-proj4string(x) <- CRS("+init=epsg:4326")
-file <- file.path(path.expand(path), "mirror", "mirror.shp")
-writeVector(vect(x), file, overwrite = TRUE)
+#	save GeoPackage
+x <- st_set_crs(st_set_crs(as.sf(X), NA), 4326)
+x$plot <- NULL # same as id
+file <- file.path(path.expand(path), "mirror", "mirror.gpkg")
+st_write(x, file, layer = "mirror", delete_dsn = TRUE)
 
 #	summary to be included in README.md
 src <- as.data.frame(table(X$author))
