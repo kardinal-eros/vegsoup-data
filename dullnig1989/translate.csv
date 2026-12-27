@@ -23,7 +23,7 @@ Bryum schleicheri,Bryum schleicheri s.lat.
 Bryum sp.,Bryum sp.
 Bryum turbinatum,Bryum turbinatum
 Bryum weigelii,Bryum weigelii
-Calliergon sarmentosum,Warnstorfia sarmentosa
+Calliergon sarmentosum,Sarmentypnum sarmentosum
 Caltha palustris,Caltha palustris
 Calycocorsus stipitatus,Willemetia stipitata ssp. stipitata
 Calypogeia trichomanis,Calypogeia azurea
@@ -49,8 +49,8 @@ Conocephalum conicum,Conocephalum conicum
 Crateneuron commutatum var. commutatum,Palustriella commutata var. commutata
 Crateneuron filicinum var. filicinum,Cratoneuron filicinum
 Cratoneurcn filicinum var. fallax,Cratoneuron filicinum
-Cratoneuron commutatum var. falcatum,Palustriella commutata var. falcata
-Cratoneuron commutatum var. fluctuans,Palustriella commutata var. falcata
+Cratoneuron commutatum var. falcatum,Palustriella falcata
+Cratoneuron commutatum var. fluctuans,Palustriella falcata
 Cratoneuron decipiens,Palustriella decipiens
 Cratoneuron filicinum var. curvicaule,Cratoneuron filicinum
 Crepis aurea,Crepis aurea ssp. aurea
@@ -58,18 +58,18 @@ Cystopteris fragilis,Cystopteris fragilis s.str.
 Dactylorhiza maculata,Dactylorhiza maculata s.lat.
 Deschampsia cespitosa,Deschampsia cespitosa
 Dichodontium pellucidum,Dichodontium pellucidum
-Dicranella palustris,Dichodontium palustre
-Dicranoweisia crispula,Dicranoweisia crispula
+Dicranella palustris,Diobelonella palustris
+Dicranoweisia crispula,Hymenoloma crispulum
 Dicranum fuscescens,Dicranum fuscescens
 Dicranum scoparium,Dicranum scoparium
 Diplophyllum taxifolium,Diplophyllum taxifolium
 Distichum capilaceum,Distichium capillaceum
-Ditrichum flexicaule,Ditrichum flexicaule
+Ditrichum flexicaule,Flexitrichum flexicaule
 Ditrichum lineare,Ditrichum lineare
 Ditrichum pusillum,Ditrichum pusillum
 Doronicum austriacum,Doronicum austriacum
-Drepanocladus exannulatus,Warnstorfia exannulata
-Drepanocladus exannulatus var. rotae,Warnstorfia exannulata
+Drepanocladus exannulatus,Sarmentypnum exannulatum
+Drepanocladus exannulatus var. rotae,Sarmentypnum exannulatum
 Drepanocladus fluitans,Warnstorfia fluitans
 Drepanocladus revolvens,Scorpidium revolvens
 Drosera rotundifolia,Drosera rotundifolia
@@ -97,24 +97,24 @@ Homogyne alpina,Homogyne alpina
 Hygrohypnum luridum,Hygrohypnum luridum
 Hylocomium splendens,Hylocomium splendens
 Hymenostylium recurvirostre,Hymenostylium recurvirostrum var. recurvirostrum
-Hypnum lindbergii,Hypnum lindbergii
+Hypnum lindbergii,Calliergonella lindbergii
 Juncus alpino-articulatus,Juncus alpinoarticulatus ssp. alpinoarticulatus
 Juncus alpinus,Juncus alpinoarticulatus ssp. alpinoarticulatus
 Juncus castaneus,Juncus castaneus
 Juncus filiformis,Juncus filiformis
 Juncus triglumis,Juncus triglumis ssp. triglumis
 Jungermannia atrovirens,Jungermannia atrovirens
-Jungermannia hyalina,Jungermannia hyalina
-Jungermannia obovata,Jungermannia obovata
+Jungermannia hyalina,Solenostoma hyalinum
+Jungermannia obovata,Solenostoma obovatum
 Jungermannia sp.,Jungermannia sp.
-Kiaeria starkei,Kiaeria starkei
-Kiaira starkei,Kiaeria starkei
+Kiaeria starkei,Arctoa starkei
+Kiaira starkei,Arctoa starkei
 Leicolea sp.,Leiocolea sp.
 Leontodon heiveticus,Scorzoneroides helvetica
 Leptogium lichenoides,Leptogium lichenoides var. lichenoides
 Linum catharticum,Linum catharticum
-Lophozia exisa,Lophozia excisa
-Lophozia obtusa,Lophozia obtusa
+Lophozia exisa,Lophoziopsis excisa
+Lophozia obtusa,Obtusifolium obtusum
 Lophozia sp.,Lophozia sp.
 Lophozia ventricosa,Lophozia ventricosa
 Luzula alpino-pilosa,Luzula alpinopilosa s.str.
@@ -138,20 +138,20 @@ Pinguicula alpina,Pinguicula alpina
 Pinguicula vulgaris,Pinguicula vulgaris
 Plagiochila asplenioides,Plagiochila asplenioides
 Plagiomnium undulatum,Plagiomnium undulatum
-Plagiothecium ruthei,Plagiothecium ruthei
+Plagiothecium ruthei,Plagiothecium denticulatum var. undulatum
 Poa alpina,Poa alpina
 Polygonum viviparum,Persicaria vivipara
-Polytrichum alpinum,Polytrichum alpinum
+Polytrichum alpinum,Polytrichastrum alpinum
 Polytrichum juniperinum,Polytrichum juniperinum
 Potentilla erecta,Potentilla erecta
 Potentilla repens,Potentilla reptans
-Preissia quadrata,Preissia quadrata
+Preissia quadrata,Marchantia quadrata
 Racomitrium aciculare,Racomitrium aciculare
 Racomitrium aquaticum,Racomitrium aquaticum
 Racomitrium heterostichum,Racomitrium »heterostichum« s.lat.
 Ranunculus montanus,Ranunculus montanus s.str.
 Rhizomnium magnifolium,Rhizomnium magnifolium
-Rhynchostegium riparioides,Platyhypnidium riparioides
+Rhynchostegium riparioides,Rhynchostegium riparioides
 Rhytidiadelphus squarrosus,Rhytidiadelphus squarrosus
 Salix hastata,Salix hastata ssp. hastata
 Salix waldsteiniana,Salix waldsteiniana

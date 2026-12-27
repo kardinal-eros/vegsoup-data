@@ -125,7 +125,7 @@ Rhododendron hirsutum                                .........r
 Stellaria alsine                                     .........r
 Campylium stellatum                               ml 1.........
 Fissidens adianthoides                               +......+..
-Palustriella commutata var. falcata                  22...512+3
+Palustriella falcata                                 22...512+3
 Philonotis calcarea                                  +4...1.+1r
 Scorpidium revolvens                                 3.........
 Bryum pseudotriquetrum s.lat.                        .+...+++..
@@ -138,7 +138,7 @@ Pleurozium schreberi                                 ..121..1..
 Polytrichum commune                                  ..+.+..+..
 Rhizomnium punctatum                                 ..+....+..
 Rhytidiadelphus loreus                               ..21.r.1..
-Rhytidiadelphus triquetrus                           ..132..2..
+Hylocomiadelphus triquetrus                          ..132..2..
 Sphagnum girgensohnii                                ..++3..2..
 undetermined bryophyte(s)                            ..1++..+..
 Cetraria islandica ssp. islandica                    ...r......

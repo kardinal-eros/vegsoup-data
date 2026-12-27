@@ -77,7 +77,7 @@ Laserpitium latifolium ssp. latifolium      ......+
 Lotus corniculatus var. alpicola s.lat.     ......+
 Melica nutans s.str.                        ......+
 Phleum hirsutum                             ......+
-Pseudoleskea incurvata                      ......+
+Lescuraea incurvata                         ......+
 Ranunculus breyninus                        ......+
 Ctenidium molluscum s.lat.               ml .....+.
 Syntrichia norvegica                        .....+.

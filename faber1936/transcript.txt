@@ -100,10 +100,10 @@ Plagiomnium undulatum                   .+.....+
 Hypnum cupressiforme                    ..+.....
 Brachythecium rutabulum                 ..+.2..+
 Hylocomium splendens                    ..+.2332
-Rhytidiadelphus triquetrus              ..+.3211
+Hylocomiadelphus triquetrus             ..+.3211
 Ctenidium molluscum s.lat.              ..+.2.+.
-Neckera crispa                          ..+.....
-Scleropodium purum                      ...+.2..
+Exsertotheca crispa                     ..+.....
+Pseudoscleropodium purum                ...+.2..
 Eurhynchium striatum                    ....+...
 Thuidium tamariscinum                   ....+..+
 Rhodobryum roseum                       ....+.++

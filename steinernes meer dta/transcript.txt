@@ -59,9 +59,9 @@ Cetraria islandica ssp. islandica         ml +.+..
 Cladonia pyxidata                            1....
 Dibaeis baeomyces                            1.+..
 Dicranum scoparium                           ++...
-Polytrichum alpinum                          1++..
+Polytrichastrum alpinum                      1++..
 Cladonia rangiferina                         ..+..
 Hylocomium splendens                         ..1..
 Thamnolia vermicularis var. vermicularis     ..+..
-Warnstorfia exannulata                       ...21
+Sarmentypnum exannulatum                     ...21
 END TABLE
