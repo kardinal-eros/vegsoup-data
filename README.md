@@ -172,6 +172,18 @@ Other fields, such as country, province (district), the nearest village, and alt
 
 We supply the stratum/layer notation as defined in Mucina et al. (2000) (E₀, E₁, E₂, E₃)
 
+*Layers of species*, column `layer` in the `species.csv` files, from top to bottom
+
+> `tl` tree layer (***E₃***), if divided `tl1` canopy, `tl2` sub-canopy and `tl3` lower tree layer  
+> `sl` shrub layer (***E₂***), if divided `sl1` upper and `sl2` lower shrub layer  
+> `cl` crop layer (arable fields)  
+> `hl` herb layer (***E₁***)  
+> `fl` field layer, weeds below the crop layer (arable fields)  
+> `ml` moss or cryptogam layer (***E₀***)  
+> `ll` lichen layer, if separated from `ml`  
+
+The data sets that contain only lichens of bark and rock have a single layer (`el` or `kl`). Package **vegsoup** orders layers accordingly since version 0.3-23.
+
 *Cover of vegetation*
 
 > `cov` total cover, total projection of standing vegetation  
