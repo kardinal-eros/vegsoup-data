@@ -174,13 +174,13 @@ We supply the stratum/layer notation as defined in Mucina et al. (2000) (E₀, E
 
 *Layers of species*, column `layer` in the `species.csv` files, from top to bottom
 
-> `tl` tree layer (***E₃***), if divided `tl1` canopy, `tl2` sub-canopy and `tl3` lower tree layer  
-> `sl` shrub layer (***E₂***), if divided `sl1` upper and `sl2` lower shrub layer  
+> `tl` tree layer (***E₃***), if divided `tl1` canopy (***E₃ γ***), `tl2` sub-canopy (***E₃ β***) and `tl3` lower tree layer (***E₃ α***)  
+> `sl` shrub layer (***E₂***), if divided `sl1` upper (***E₂ β***) and `sl2` lower shrub layer (***E₂ α***)  
 > `cl` crop layer (arable fields)  
 > `hl` herb layer (***E₁***)  
 > `fl` field layer, weeds below the crop layer (arable fields)  
-> `ml` moss or cryptogam layer (***E₀***)  
-> `ll` lichen layer, if separated from `ml`  
+> `ml` moss or cryptogam layer (***E₀***, or ***E₀m*** if lichens are separated)  
+> `ll` lichen layer (***E₀l***), if separated from `ml`  
 
 The data sets that contain only lichens of bark and rock have a single layer (`el` or `kl`). Package **vegsoup** orders layers accordingly since version 0.3-23.
 
