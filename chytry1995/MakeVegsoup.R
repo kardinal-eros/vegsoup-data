@@ -102,6 +102,15 @@ layers(obj) <- c("tl", "sl", "hl", "ml" )
 
 obj <- obj[naturalorder(rownames(obj)), ]
 
+#	assign syntaxa, codes are those of the Czech National Phytosociological Database
+file <- file.path(path, "syntaxa.csv")
+Z <- read.csv(file, stringsAsFactors = FALSE)
+ii <- match(str_trim(gsub("'", "", obj$Syntaxon.code)), Z$syntaxon.code)
+stopifnot(!any(is.na(ii)))
+obj$alliance.code <- Z$alliance.code[ii]
+obj$alliance <- Z$alliance[ii]
+obj$association <- Z$association[ii]
+
 #	assign result object
 assign(key, obj)
 

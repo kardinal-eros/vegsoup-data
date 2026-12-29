@@ -2,3 +2,4 @@ This is data downloaded from the **Czech National Phytosociological Database** u
 
 Table 1 can be reproduced by including releveés found in `../chytry vicherek 1995` and `../chytry vicherek 1996`, namely Chytrý & Vicherek 1995, tab. 8: 2-4 and Chytrý & Vicherek 1996, tab 16: 5-9 (see `MakeVegsoup.R`). Note, currently , releveé. 20 (tab. 1) in Klika 1942  is not included.
 
+The file `syntaxa.csv` translates the entries of `Syntaxon code` into associations and alliances of the EuroVegChecklist version 4. The database does not come with a key to these codes. The associations were derived from the table and relevé numbers and the text in Chytrý & Vicherek (1995, 1996), or, where the text was not available, from the order of syntaxa and the species composition.

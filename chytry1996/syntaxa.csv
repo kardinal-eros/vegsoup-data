@@ -1,0 +1,45 @@
+syntaxon.code,association,alliance.code,alliance
+01AC02,Asplenium cuneifolium community,ASP-10C,Asplenion serpentini Br.-Bl. et Tx. ex Eggler 1955
+01BA,Asplenium septentrionale-Saxifraga sponhemica community,ASP-10B,Asplenion septentrionalis Gams in Oberd. 1938
+01BB01,Asplenio trichomanis-Polypodietum vulgaris,POD-01A,Hypno-Polypodion vulgaris Mucina 1993
+06AB05,Impatienti-Dryopteridetum filicis-maris,MUL-01B,Dryopterido filicis-maris-Athyrion distentifolii (Holub ex Sýkora et Štursa 1973) Jeník et al. 1980
+13AA03,Phragmitetum communis,PHR-01A,Phragmition communis Koch 1926
+13DA01,Rorippo-Phalaridetum arundinaceae,PHR-05B,Phalaridion arundinaceae Kopecký 1961
+13DA03,Caricetum buekii,PHR-05B,Phalaridion arundinaceae Kopecký 1961
+13ED01,Caricetum gracilis,PHR-04B,Magnocaricion gracilis Géhu 1961
+13ED05,Caricetum acutiformis,PHR-04B,Magnocaricion gracilis Géhu 1961
+21AA01a,Pastinaco-Arrhenatheretum,MOL-01A,Arrhenatherion elatioris Koch 1926
+22BC02,Calamagrostio arundinaceae-Vaccinietum,MUL-02C,Calamagrostion arundinaceae (Luquet 1926) Oberd. 1957
+25AB02,Gageo bohemicae-Veronicetum dillenii,SED-02A,Sedo albi-Veronicion dillenii Korneck 1974
+25AC01,Polytricho piliferi-Scleranthetum perennis,SED-02E,Hyperico perforati-Scleranthion perennis Moravec 1967
+25BA06,Trifolio arvensis-Sedetum albi,SED-04A,Alysso alyssoidis-Sedion Oberd. et T. Müller in T. Müller 1961
+26AA01,Festuco pallentis-Alyssetum saxatilis,FES-05A,Alysso-Festucion pallentis Moravec in Holub et al. 1967
+26AA07,Medicagini prostratae-Festucetum pallentis,FES-05A,Alysso-Festucion pallentis Moravec in Holub et al. 1967
+26AA09,Euphorbio-Festucetum pallentis,FES-05A,Alysso-Festucion pallentis Moravec in Holub et al. 1967
+26AC,Lembotropis nigricans-Sesleria varia community,FES-05I,Diantho lumnitzeri-Seslerion (Soó 1971) Chytrý et Mucina in Mucina et Kolbek 1993
+26AC04,Diantho moravici-Seslerietum albicantis,FES-05I,Diantho lumnitzeri-Seslerion (Soó 1971) Chytrý et Mucina in Mucina et Kolbek 1993
+26AD02,Asplenio cuneifolii-Seslerietum calcariae,FES-05I,Diantho lumnitzeri-Seslerion (Soó 1971) Chytrý et Mucina in Mucina et Kolbek 1993
+26AD03,Armerio serpentini-Festucetum pseudovinae,FES-02A,Festucion valesiacae Klika 1931 nom. conserv. propos.
+26AE,Chondrilla juncea-Bothriochloa ischaemum community,FES-02A,Festucion valesiacae Klika 1931 nom. conserv. propos.
+26AE26,Dorycnio sericei-Caricetum humilis,FES-02A,Festucion valesiacae Klika 1931 nom. conserv. propos.
+26AE27,Inulo oculi-christi-Stipetum pulcherrimae,FES-02A,Festucion valesiacae Klika 1931 nom. conserv. propos.
+27AA02,Geranio-Dictamnetum,GER-02A,Geranion sanguinei Tx. in T. Müller 1962
+27AA04,Geranio-Trifolietum alpestris,GER-02A,Geranion sanguinei Tx. in T. Müller 1962
+29AA01,Ligustro-Prunetum,RHA-01A,Berberidion vulgaris Br.-Bl. ex Tx. 1952 nom. conserv. propos.
+29AA05,Viburno-Cornetum,RHA-01A,Berberidion vulgaris Br.-Bl. ex Tx. 1952 nom. conserv. propos.
+29AB01,Prunetum fruticosae,RHA-01J,Prunion fruticosae Tx. 1952
+29AB02,Junipero communis-Cotoneastretum integerrimi,RHA-01A,Berberidion vulgaris Br.-Bl. ex Tx. 1952 nom. conserv. propos.
+30AA01,Salicetum triandrae,PUR-01C,Salicion triandrae T. Müller et Görs 1958
+31AA03,Carici acutiformis-Alnetum glutinosae,ALN-01A,Alnion glutinosae Malcuit 1929
+31BA,Salicetum cinereae,FRA-01A,Salicion cinereae T. Müller et Görs ex Passarge 1961
+32AA01,Pruno-Fraxinetum,POP-02A,Alnion incanae Pawłowski et al. 1928
+32AA02,Stellario-Alnetum glutinosae,POP-02A,Alnion incanae Pawłowski et al. 1928
+32AB01,Melampyro nemorosi-Carpinetum,FAG-03A,Carpinion betuli Issler 1931
+32AC01,Aceri-Carpinetum,FAG-05A,Tilio-Acerion Klika 1955
+32AC06,Seslerio albicantis-Tilietum cordatae,FAG-05B,Melico-Tilion platyphylli Passarge et G. Hofmann 1968
+32AD02,Tilio cordatae-Fagetum,FAG-02B,Fagion sylvaticae Luquet 1926
+32AE01,Luzulo nemorosae-Fagetum,FAG-01A,Luzulo-Fagion sylvaticae Lohmeyer et Tx. in Tx. 1954
+33AA01,Luzulo albidae-Quercetum petraeae,QUE-01C,Agrostio-Quercion petraeae Scamoni et Passarge 1959
+33AA05,Calluno-Quercetum,QUE-01C,Agrostio-Quercion petraeae Scamoni et Passarge 1959
+34AA02,Thlaspio montani-Pinetum sylvestris,ERI-01A,Erico carneae-Pinion Br.-Bl. in Br.-Bl. et al. 1939 nom. invers. propos.
+35AA07,Cardaminopsio petraeae-Pinetum,PIC-03A,Dicrano-Pinion sylvestris (Libbert 1933) W. Matuszkiewicz 1962 nom. conserv. propos.
