@@ -8,6 +8,7 @@ richness                           12
                                      
 END HEAD
 BEGIN TABLE
+Rosa canina s.str.              sl .1
 Achillea clavennae              hl +.
 Asplenium ruta-muraria             +.
 Asplenium trichomanes s.lat.       ++
@@ -38,5 +39,4 @@ Saxifraga paniculata               .+
 Scabiosa lucida ssp. lucida        .+
 Sedum album                        .+
 Thalictrum minus s.lat.            .+
-Rosa canina s.str.              sl .1
 END TABLE
