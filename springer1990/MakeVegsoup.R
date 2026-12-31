@@ -46,6 +46,14 @@ layers(obj)	 <- c("hl", "ml")
 #	unique rownames
 rownames(obj) <- paste(key, "Tab5", sprintf("%01d", as.numeric(rownames(obj))), sep = ":")
 
+#	assign alliances, see README of vegsoup-data for column names
+file <- file.path(path, "alliances.csv")
+Z <- read.csv(file, colClasses = "character")
+ii <- match(rownames(obj), Z$plot)
+stopifnot(!any(is.na(ii)))
+obj$alliance.code <- Z$alliance.code[ii]
+obj$alliance <- Z$alliance[ii]
+
 #	assign result object
 assign(key, obj)
 

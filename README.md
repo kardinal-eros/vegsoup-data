@@ -152,7 +152,7 @@ Principal standards of the phytosociological relevé follow the notation of Muci
 > `plsy` edge length of plot in meters, orthogonal to the hillside  
 > `plrad` radius of a circular plot in meters  
 
-Alliance names and codes follow the EuroVegChecklist version 4 ([FloraVeg.EU](https://floraveg.eu/download/)). The alliances occurring in Austria are listed in [`evc1 alliances austria.csv`](https://github.com/kardinal-eros/vegsoup-standards/tree/master/vegetation%20of%20europe) of the vegsoup-standards repository. Both columns are taken from there (`evc.code` and `alliance.author`). Lower ranks are not used in `alliance`, suballiances are given in `suballiance`. Plots that are not classified have the code `UNC` and the name `unclassified`.
+Alliance names and codes follow the EuroVegChecklist version 4 ([FloraVeg.EU](https://floraveg.eu/download/)). The alliances occurring in Austria are listed in [`evc1 alliances austria.csv`](https://github.com/kardinal-eros/vegsoup-standards/tree/master/vegetation%20of%20europe) of the vegsoup-standards repository. Both columns are taken from there (`evc.code` and `alliance.author`). Lower ranks are not used in `alliance`, suballiances are given in `suballiance`. Plots that are not classified have the code `UNC` and the name `unclassified`. Data sets whose alliances were assigned later, by association, keep them in `alliances.csv`, which is joined by plot name in `MakeVegsoup.R`.
 
 **Geographic data**  
 

@@ -30,6 +30,14 @@ obj$accuracy <- as.numeric(gsub("[^0-9]", "", obj$accuracy)) # remove all except
 coordinates(obj) <- ~longitude+latitude
 proj4string(obj) <- CRS("+init=epsg:4326")
 
+#	assign alliances, see README of vegsoup-data for column names
+file <- file.path(path, "alliances.csv")
+Z <- read.csv(file, colClasses = "character")
+ii <- match(rownames(obj), Z$plot)
+stopifnot(!any(is.na(ii)))
+obj$alliance.code <- Z$alliance.code[ii]
+obj$alliance <- Z$alliance[ii]
+
 #	assign result object
 key1 <- unique(sapply(key, gsub, pattern = "[0-9-]", replacement = ""))
 key2 <- paste(sapply(key, gsub, pattern = "[[:alpha:]]", replacement = ""), collapse = "and")

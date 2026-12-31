@@ -12,6 +12,14 @@ obj <- vegsoup::bind(tab7, tab8)
 #	order layer
 layers(obj)	 <- c("tl", "sl", "hl", "ml")
 
+#	assign alliances, see README of vegsoup-data for column names
+file <- file.path(path, "alliances.csv")
+Z <- read.csv(file, colClasses = "character")
+ii <- match(rownames(obj), Z$plot)
+stopifnot(!any(is.na(ii)))
+obj$alliance.code <- Z$alliance.code[ii]
+obj$alliance <- Z$alliance[ii]
+
 #	assign result object
 assign(key, obj)
 

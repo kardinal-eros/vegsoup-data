@@ -46,6 +46,14 @@ obj$alliance <- "Oxytropido carpaticae-Elynetum"
 #	unique rownames
 rownames(obj) <- paste(key, "Tab1", sprintf("%02d", as.numeric(rownames(obj))), sep = ":")
 
+#	assign alliances, see README of vegsoup-data for column names
+file <- file.path(path, "alliances.csv")
+Z <- read.csv(file, colClasses = "character")
+ii <- match(rownames(obj), Z$plot)
+stopifnot(!any(is.na(ii)))
+obj$alliance.code <- Z$alliance.code[ii]
+obj$alliance <- Z$alliance[ii]
+
 #	assign result object
 assign(key, obj)
 

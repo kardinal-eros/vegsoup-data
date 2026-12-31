@@ -76,6 +76,13 @@ surina2004$association <- "Gentiano terglouensis-Caricetum firmae T. Wraber 1970
 rownames(surina2004) <- paste0("surina2004:",
 	gsub(" ", "0", format(rownames(surina2004), width = 2, justify = "right")))
 
+#	assign alliances, see README of vegsoup-data for column names
+Z <- read.csv("~/Documents/vegsoup-data/surina2004/alliances.csv", colClasses = "character")
+ii <- match(rownames(surina2004), Z$plot)
+stopifnot(!any(is.na(ii)))
+surina2004$alliance.code <- Z$alliance.code[ii]
+surina2004$alliance <- Z$alliance[ii]
+
 save(surina2004, file = "~/Documents/vegsoup-data/surina2004/surina2004.rda")
 
 rm(list = ls()[-grep("surina2004", ls(), fixed = TRUE)])
