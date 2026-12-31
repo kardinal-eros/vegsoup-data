@@ -38,8 +38,8 @@ obj2 <- turbovegLayers(obj2, "hl") # no layer is herb layer
 #	concatenate objects
 obj <- vegsoup::bind(obj1, obj2)
 
-#	collapse juveniles layers
-obj <- layers(obj, c("hl", "sl2", "tl2", "tl3", "hl", "tl1", "sl1", "ml"))
+#	collapse juveniles layers, by name, independent of the layer order
+obj <- layers(obj, collapse = ifelse(layers(obj) == "jl", "hl", layers(obj)))
 
 #	order layers
 layers(obj) <- c("ml", "hl", "sl1", "sl2", "tl3", "tl2", "tl1")

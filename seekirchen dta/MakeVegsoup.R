@@ -28,8 +28,8 @@ proj4string(obj) <- CRS("+init=epsg:4326")
 #	recode layer
 obj <- turbovegLayers(obj, "hl") # no layer is herb layer
 
-#	collapse juveniles layers
-obj <- layers(obj, c("hl", "sl2", "hl", "sl1", "tl2", "tl1", "tl3", "ml"))
+#	collapse juveniles layers, by name, independent of the layer order
+obj <- layers(obj, collapse = ifelse(layers(obj) == "jl", "hl", layers(obj)))
 
 #	order layers
 layers(obj) <- c("ml", "hl", "sl1", "sl2", "tl3", "tl2", "tl1")
