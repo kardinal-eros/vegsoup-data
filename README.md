@@ -166,7 +166,8 @@ Other fields, such as country, province (district), the nearest village, and alt
 
 > `latitude` coordinate of latitude in decimal degrees (decimal is ».«) based on the WGS 1984 ellipsoid (EPSG:4326), a minus sign or a trailing letter »S« means south and a trailing letter »N« north of the equator (e.g. 12.345678S or -12.345678)  
 > `longitude` coordinate of longitude, a minus sign or a trailing letter »W« means west and a trailing letter »E« east of the Greenwich meridian (e.g. 87.654321W or -87.654321)  
-> `accuracy` coordinate uncertainty (precision) in meters
+> `accuracy` coordinate uncertainty (precision) in meters  
+> `elevation` elevation in meters above sea level (`altitude` in some data sets); if not recorded in the field, taken from a digital elevation model of Austria with a resolution of 10 m
 
 **Data on vegetation**  
 

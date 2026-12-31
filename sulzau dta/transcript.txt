@@ -9,6 +9,10 @@ accuracy                                      1111
 cov                                           9999
                                               9979
                                                   
+elevation                                     5555
+                                              3333
+                                              3319
+                                                  
 hcov                                          6986
                                               0005
                                                   

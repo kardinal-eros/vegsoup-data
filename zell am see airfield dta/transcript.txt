@@ -10,6 +10,7 @@ richness                                      2221322331 111  11211 1111131333 1
                                                                                        
 END HEAD
 BEGIN TABLE
+Betula pendula                             sl ........................................1
 Agrostis capillaris                        hl +...1..+.....+...........................
 Ajuga reptans                                 1+1+2.121...+....+..+.....+2...+..+.+...+
 Alopecurus pratensis                          11.+.3.+1....1..1.+...r......2......+.+..
@@ -159,5 +160,4 @@ Juncus articulatus                            ..................................
 Lycopus europaeus ssp. europaeus              ........................................r
 Parnassia palustris                           ........................................+
 Ranunculus flammula s.str.                    ........................................2
-Betula pendula                             sl ........................................1
 END TABLE

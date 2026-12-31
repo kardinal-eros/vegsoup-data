@@ -15,6 +15,26 @@ richness                                           33544343433333444334324332323
                                                                                  
 END HEAD
 BEGIN TABLE
+Acer pseudoplatanus                            tl1 ...........................2..
+Fraxinus excelsior                                 ...........................313
+Quercus robur                                      ...........................342
+Populus × canadensis s.lat.                        ............................1.
+Acer pseudoplatanus                            tl2 ...........................23.
+Fraxinus excelsior                                 ...........................21r
+Carpinus betulus                                   .............................2
+Quercus robur                                      .............................1
+Corylus avellana                                sl ...........................323
+Crataegus monogyna                                 ...........................++.
+Prunus padus ssp. padus                            ...........................112
+Sambucus nigra                                     ...........................1..
+Acer pseudoplatanus                                ............................1.
+Cornus sanguinea ssp. sanguinea                    ............................r4
+Euonymus europaeus                                 ............................r.
+Fraxinus excelsior                                 ............................++
+Tilia cordata                                      ............................1.
+Ulmus glabra                                       ............................++
+Carpinus betulus                                   .............................r
+Viburnum opulus                                    .............................1
 Achillea millefolium agg.                       hl 11r+++++++++++++++..r+++rr....
 Alliaria petiolata                                 r.............................
 Arrhenatherum elatius                              +r+2++++1111111+++..+++r+2r...
@@ -185,24 +205,4 @@ Ficaria verna ssp. verna                           .............................
 Hedera helix                                       .............................r
 Primula elatior s.str.                             .............................1
 Viola reichenbachiana                              .............................r
-Corylus avellana                                sl ...........................323
-Crataegus monogyna                                 ...........................++.
-Prunus padus ssp. padus                            ...........................112
-Sambucus nigra                                     ...........................1..
-Acer pseudoplatanus                                ............................1.
-Cornus sanguinea ssp. sanguinea                    ............................r4
-Euonymus europaeus                                 ............................r.
-Fraxinus excelsior                                 ............................++
-Tilia cordata                                      ............................1.
-Ulmus glabra                                       ............................++
-Carpinus betulus                                   .............................r
-Viburnum opulus                                    .............................1
-Acer pseudoplatanus                            tl1 ...........................2..
-Fraxinus excelsior                                 ...........................313
-Quercus robur                                      ...........................342
-Populus × canadensis s.lat.                        ............................1.
-Acer pseudoplatanus                            tl2 ...........................23.
-Fraxinus excelsior                                 ...........................21r
-Carpinus betulus                                   .............................2
-Quercus robur                                      .............................1
 END TABLE
