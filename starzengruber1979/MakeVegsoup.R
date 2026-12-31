@@ -17,6 +17,7 @@ names(Y)[1] <- "plot"
 
 #	merge from attributes
 Y$elevation <- a$"Meereshöhe"
+Y$elevation[ Y$plot == "52" ] <- NA # 100 m in the source is implausible, see TODO.md
 Y$expo <- a$"Exposition"
 Y$slope <- a$"Hangneigung"
 Y$htl1 <- a$"Höhe max BS in m"
