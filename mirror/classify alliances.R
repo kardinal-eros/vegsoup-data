@@ -15,6 +15,11 @@ path <- "~/Documents/vegsoup-data"
 min.plots <- 20
 #	relevés need at least that many species
 min.species <- 3
+#	relevés are atypical if they are less similar to all relevés used for training,
+#	or if a smaller share of their species is known (39 % instead of 65 % correct
+#	suggestions for held-out data sets)
+min.similarity <- 0.5
+min.known <- 0.8
 
 #	data sets that are not comparable: lichens or taxonomy and flora of other regions
 ii <- c(
@@ -175,26 +180,97 @@ level <- function (x) cut(x, c(0, 0.6, 0.8, 1), labels = c("low", "medium", "hig
 b <- data.frame(level = level(apply(v$probabilities, 1, max)), correct = k[ , 1 ] == code)
 aggregate(correct ~ level, data = b[ use, ], FUN = function (x) c(n = length(x), rate = mean(x)))
 
+#	classes of vegetation are the first letters of the code, they are more reliable
+class.code <- substr(alliances, 1, 3)
+classes <- function (p) t(rowsum(t(p), class.code))
+stopifnot(identical(colnames(v$probabilities), alliances))
+C <- classes(v$probabilities)
+b <- data.frame(level = level(apply(C, 1, max)),
+	correct = colnames(C)[ max.col(C, ties.method = "first") ] == substr(code, 1, 3))
+mean(b$correct[ use ])
+aggregate(correct ~ level, data = b[ use, ], FUN = function (x) c(n = length(x), rate = mean(x)))
+
+#	compare relevés with those used for training: most similar relevé and share of
+#	species that are known, values of x are square roots of relative cover
+M <- as.matrix(reference(model))
+compare <- function (x) {
+	j <- intersect(colnames(x), colnames(M))
+	s <- tcrossprod(x[ , j, drop = FALSE ], M[ , j, drop = FALSE ])
+	i <- max.col(s, ties.method = "first")
+	data.frame(similar = rownames(M)[ i ], similarity = s[ cbind(seq_along(i), i) ],
+		known = rowSums(x[ , j, drop = FALSE ] > 0) / rowSums(x > 0))
+}
+#	the model knows no other alliances than those used for training and suggests one
+#	of them in any case, relevés with unusual species composition need attention
+atypical <- function (x) x$similarity < min.similarity | x$known < min.known
+
 #	suggestions
 P <- probability(model, newdata = unc)
 P <- P[ !is.na(P[ , 1 ]), ]
+stopifnot(identical(colnames(P), alliances))
+x <- as.matrix(unc)[ rownames(P), ]
 k <- first(P)
+kk <- function (i) P[ cbind(1:nrow(P), k[ , i ]) ]
+C <- classes(P)
+z <- compare(x)
+
+#	species that contribute most to the first suggestion
+b <- sapply(coef(forest.model(model), s = min(forest.model(model)$lambda)),
+	function (x) as.vector(x)[ -1 ])
+dimnames(b) <- list(colnames(M), alliances)
+b <- b - rowMeans(b)
+taxon <- setNames(X$taxon, make.names(X$taxon))
+taxon <- taxon[ !duplicated(names(taxon)) ]
+decisive <- sapply(1:nrow(P), function (i) {
+	j <- intersect(colnames(x)[ x[ i, ] > 0 ], colnames(M))
+	w <- x[ i, j ] * b[ j, k[ i, 1 ] ]
+	w <- tapply(w, taxon[ sub("@.*$", "", j) ], sum)
+	w <- sort(w[ w > 0 ], decreasing = TRUE)
+	paste(head(names(w), 5), collapse = ", ")
+})
+
 r <- Y[ match(rownames(P), Y$plot), ]
 r <- data.frame(r[ c("dataset", "plot", "location", "date", "observer", "species", "association") ],
 	alliance.code = alliances[ k[ , 1 ] ],
 	alliance = name[ alliances[ k[ , 1 ] ] ],
-	probability = round(P[ cbind(1:nrow(P), k[ , 1 ]) ], 2),
-	level = level(P[ cbind(1:nrow(P), k[ , 1 ]) ]),
+	probability = round(kk(1), 2),
+	level = level(kk(1)),
+	class.code = colnames(C)[ max.col(C, ties.method = "first") ],
+	class.probability = round(apply(C, 1, max), 2),
+	atypical = ifelse(atypical(z), "yes", ""),
 	alliance.code.2 = alliances[ k[ , 2 ] ],
-	probability.2 = round(P[ cbind(1:nrow(P), k[ , 2 ]) ], 2),
+	probability.2 = round(kk(2), 2),
 	alliance.code.3 = alliances[ k[ , 3 ] ],
-	probability.3 = round(P[ cbind(1:nrow(P), k[ , 3 ]) ], 2))
-stopifnot(identical(colnames(P), alliances))
+	probability.3 = round(kk(3), 2),
+	decisive.species = decisive,
+	similar.dataset = dataset[ z$similar ],
+	similar.plot = z$similar,
+	similar.alliance.code = as.character(known$alliance.code)[ match(z$similar, rownames(known)) ],
+	#	to be filled in: yes, no or unsure, and the correct code if it is another one
+	decision = "",
+	correct.code = "")
 r <- r[ order(-r$probability, r$dataset, r$plot), ]
-table(r$level)
+table(r$level, r$atypical)
+
+#	keep decisions of a previous run
+file <- file.path(path, "mirror", "classify alliances suggestions.csv")
+if (file.exists(file)) {
+	old <- read.csv(file, colClasses = "character", fileEncoding = "UTF-8")
+	if (all(c("decision", "correct.code") %in% names(old))) {
+		i <- match(r$plot, old$plot)
+		#	a decision is about a suggestion, it is void if the suggestion has changed
+		same <- !is.na(i) & old$alliance.code[ i ] == r$alliance.code
+		r$decision[ same ] <- old$decision[ i[ same ] ]
+		#	correct codes remain valid
+		r$correct.code[ !is.na(i) ] <- old$correct.code[ i[ !is.na(i) ] ]
+		lost <- old$decision != "" & !old$plot %in% r$plot[ same ]
+		if (any(lost))
+			warning("suggestions have changed, decisions dropped for: ",
+				paste(old$plot[ lost ], collapse = ", "))
+	}
+}
 
 #	save to disk
-write.csv(r, file.path(path, "mirror", "classify alliances suggestions.csv"),
-	row.names = FALSE, na = "", fileEncoding = "UTF-8")
+write.csv(r, file, row.names = FALSE, na = "", fileEncoding = "UTF-8")
 write.csv(v$by.class, file.path(path, "mirror", "classify alliances test.csv"),
 	row.names = FALSE, na = "")
