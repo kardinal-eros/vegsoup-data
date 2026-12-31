@@ -137,7 +137,7 @@ for (i in seq_along(f)) {
 	load(file.path(f[ i ], paste0(k[ i ], ".rda")))
 	ii <- get(k[ i ])
 	ii$key = k[ i ]
-	ii$dataset <- d[ i ]
+	ii$dataset <- stringi::stri_trans_nfc(d[ i ]) # independent of the file system
 	ii$author = a[ i ]
 	ii$title = n[ i ]
 	ii$bibtype <- p[ i ]
@@ -150,12 +150,17 @@ sapply(sapply(mget(k), coverscale), slot, "name")
 #	compress and bind all objects
 l <- sapply(mget(k), function (x) compress(x,
 	retain = c("date", "observer", "location",
-		"accuracy", "altitude", "remarks", "dataset", "author", "title", "bibtype")))
+		"accuracy", "altitude", "elevation", "remarks", "dataset", "author", "title", "bibtype",
+		"alliance.code", "alliance")))
 #	test variabales
 #	sapply(l, names, simplify = FALSE)
 #	which(sapply(sapply(l, names, simplify = FALSE), length) != 9)
 
 X <- do.call("bind", l)
+
+#	use altitude if elevation is missing, never the other way round
+ii <- is.na(X$elevation)
+X$elevation[ ii ] <- X$altitude[ ii ]
 
 #	key
 X$id <- row.names(X)
