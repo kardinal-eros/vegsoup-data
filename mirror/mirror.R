@@ -17,6 +17,7 @@ x <- list.files(path)
 ii <- c(
 #	other files
 	"CHANGES.md",
+	"TODO.md",
 	"README.md",
 	"README.png",
 	"mirror",
