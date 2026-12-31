@@ -1,0 +1,1312 @@
+turboveg.nr,taxon,matched.taxon,abbr
+1,Abies alba,Abies alba,abie alba
+3,Abietinella abietina,Abietinella abietina s.lat.,abie abie slat
+80,Acer campestre,Acer campestre,acer camp
+82,Acer negundo,Acer negundo,acer negu
+83,Acer platanoides,Acer platanoides,acer plat
+84,Acer pseudoplatanus,Acer pseudoplatanus,acer pseu
+96,Achillea clavennae,Achillea clavennae,achi clav
+98,Achillea collina,Achillea collina s.lat.,achi coll
+107,Achillea millefolium,Achillea millefolium agg.,achi mill aggr
+106,Achillea millefolium agg.,Achillea millefolium agg.,achi mill aggr
+115,Achillea pannonica,Achillea pannonica,achi pann
+117,Achillea ptarmica,Achillea ptarmica s.str.,achi ptar
+125,Acinos alpinus,Clinopodium alpinum ssp. alpinum,clin alpi alpi
+126,Acinos arvensis,Clinopodium acinos,clin acin
+136,Aconitum lycoctonum ssp. vulparia,Aconitum lycoctonum ssp. vulparia,acon lyco vulp
+137,Aconitum napellus agg.,Aconitum napellus s.lat.,acon nape slat
+138,Aconitum napellus s.str.,Aconitum napellus s.lat.,acon nape slat
+145,Aconitum variegatum s.str.,Aconitum variegatum s.lat.,acon vari slat
+167,Actaea spicata,Actaea spicata,acta spic
+180,Adenostyles glabra,Adenostyles alpina,aden alpi
+186,Adonis vernalis,Adonis vernalis,adon vern
+188,Adoxa moschatellina,Adoxa moschatellina,adox mosc
+193,Aegopodium podagraria,Aegopodium podagraria,aego poda
+195,Aesculus hippocastanum,Aesculus hippocastanum,aesc hipp
+197,Aethionema saxatile,Aëthionema saxatile,aeth saxa
+199,Aethusa cynapium,Aethusa cynapium s.lat.,aeth cyna slat
+201,Aethusa cynapium ssp. cynapioides,Aethusa cynapium ssp. elata,aeth cyna elat
+210,Agrimonia eupatoria,Agrimonia eupatoria,agri eupa eupa
+224,Agrostis alpina,Agrostis alpina s.str.,agro alpi
+226,Agrostis canina,Agrostis canina s.str.,agro cani
+227,Agrostis capillaris,Agrostis capillaris,agro capi
+229,Agrostis gigantea,Agrostis gigantea,agro giga
+234,Agrostis stolonifera,Agrostis stolonifera s.str.,agro stol
+50028,Agrostis tenuis,Agrostis capillaris,agro capi
+240,Ailanthus altissima,Ailanthus altissima,aila alti
+249,Ajuga reptans,Ajuga reptans,ajug rept
+287,Alchemilla flabellata,Alchemilla flabellata,alch flab
+291,Alchemilla glaucescens,Alchemilla glaucescens,alch glau
+310,Alchemilla monticola,Alchemilla monticola,alch mont
+349,Alchemilla vulgaris agg.,Alchemilla Sect. Alchemilla,alch sect alch
+350,Alchemilla vulgaris s.str.,Alchemilla Sect. Alchemilla,alch sect alch
+352,Alchemilla xanthochlora,Alchemilla xanthochlora,alch xant
+427,Alisma lanceolatum,Alisma lanceolatum,alis lanc
+435,Alliaria petiolata,Alliaria petiolata,alli peti
+437,Allium angulosum,Allium angulosum,alli angu
+440,Allium carinatum,Allium carinatum,alli cari cari
+446,Allium flavum,Allium flavum,alli flav
+449,Allium oleraceum,Allium oleraceum,alli oler
+455,Allium scorodoprasum,Allium scorodoprasum s.str.,alli scor
+457,Allium senescens ssp. montanum,Allium lusitanicum,alli lusi
+458,Allium sphaerocephalon,Allium sphaerocephalon s.str.,alli spha
+460,Allium suaveolens,Allium suaveolens,alli suav
+461,Allium ursinum,Allium ursinum ssp. ursinum,alli ursi ursi
+463,Allium vineale,Allium vineale,alli vine
+478,Alnus glutinosa,Alnus glutinosa,alnu glut
+479,Alnus incana,Alnus incana,alnu inca
+490,Alopecurus pratensis,Alopecurus pratensis,alop prat
+498,Alyssum alyssoides,Alyssum alyssoides,alys alys
+500,Alyssum montanum,Alyssum montanum s.lat.,alys mont slat
+529,Amaranthus retroflexus,Amaranthus retroflexus,amar retr
+553,Amelanchier ovalis,Amelanchier ovalis,amel oval
+567,Anacamptis pyramidalis,Anacamptis pyramidalis,anac pyra
+603,Anchusa officinalis,Anchusa officinalis,anch offi
+624,Andromeda polifolia,Andromeda polifolia,andr poli
+628,Androsace elongata,Androsace elongata,andr elon
+647,Anemone nemorosa,Anemone nemorosa,anem nemo
+648,Anemone ranunculoides,Anemone ranunculoides,anem ranu
+649,Anemone sylvestris,Anemone sylvestris,anem sylv
+660,Angelica sylvestris,Angelica sylvestris s.lat.,ange sylv slat
+687,Antennaria dioica,Antennaria dioica,ante dioi
+705,Anthericum ramosum,Anthericum ramosum,anth ramo
+714,Anthoxanthum odoratum,Anthoxanthum odoratum s.str.,anth odor
+713,Anthoxanthum odoratum agg.,Anthoxanthum odoratum agg.,anth odor aggr
+718,Anthriscus cerefolium,Anthriscus cerefolium var. cerefolium,anth cere cere
+721,Anthriscus nitidus,Anthriscus nitidus,anth niti
+722,Anthriscus sylvestris,Anthriscus sylvestris s.str.,anth sylv
+726,Anthyllis vulneraria,Anthyllis vulneraria s.lat.,anth vuln slat
+727,Anthyllis vulneraria ssp. alpicola,Anthyllis vulneraria ssp. alpicola,anth vuln alpi
+745,Apera spica-venti,Apera spica-venti,aper spic vent
+761,Aposeris foetida,Aposeris foetida,apos foet
+764,Aquilegia atrata,Aquilegia atrata,aqui atra
+768,Aquilegia vulgaris,Aquilegia vulgaris,aqui vulg
+770,Arabidopsis thaliana,Arabidopsis thaliana,arab thal
+774,Arabis auriculata,Arabis auriculata,arab auri
+779,Arabis ciliata,Arabis ciliata,arab cili
+780,Arabis glabra,Turritis glabra,turr glab
+781,Arabis hirsuta,Arabis hirsuta s.str.,arab hirs
+786,Arabis pauciflora,Fourraea alpina,four alpi
+788,Arabis sagittata,Arabis sagittata,arab sagi
+793,Arabis turrita,Pseudoturritis turrita,pseu turr
+798,Arctium lappa,Arctium lappa,arct lapp
+800,Arctium minus,Arctium minus s.str.,arct minu
+799,Arctium minus agg.,Arctium minus agg.,arct minu aggr
+814,Aremonia agrimonoides,Aremonia agrimonoides ssp. agrimonoides,arem agri agri
+826,Arenaria serpyllifolia s.str.,Arenaria serpyllifolia s.str.,aren serp
+833,Aristolochia clematitis,Aristolochia clematitis,aris clem
+836,Armeria elongata,Armeria elongata,arme elon
+842,Armoracia rusticana,Armoracia rusticana,armo rust
+847,Arnica montana,Arnica montana,arni mont
+851,Arrhenatherum elatius,Arrhenatherum elatius,arrh elat
+854,Artemisia absinthium,Artemisia absinthium,arte absi
+860,Artemisia campestris,Artemisia campestris,arte camp
+870,Artemisia santonicum,Artemisia santonicum,arte sant
+875,Artemisia vulgaris,Artemisia vulgaris,arte vulg
+50009,Arum alpinum,Arum cylindraceum,arum cyli
+955,Arum cylindraceum,Arum cylindraceum,arum cyli
+957,Arum maculatum,Arum maculatum,arum macu
+959,Aruncus dioicus,Aruncus dioicus,arun dioi
+961,Asarum europaeum,Asarum europaeum s.lat.,asar euro slat
+963,Asarum europaeum ssp. europaeum,Asarum europaeum ssp. europaeum,asar euro euro
+969,Asparagus officinalis,Asparagus officinalis,aspa offi offi
+977,Asperula cynanchica,Asperula cynanchica,aspe cyna
+978,Asperula neilreichii,Asperula neilreichii,aspe neil
+984,Asperula tinctoria,Asperula tinctoria,aspe tinc
+1038,Asplenium cuneifolium,Asplenium cuneifolium,aspl cune
+1039,Asplenium fissum,Asplenium fissum,aspl fiss
+1042,Asplenium ruta-muraria,Asplenium ruta-muraria,aspl ruta
+1045,Asplenium scolopendrium,Asplenium scolopendrium ssp. scolopendrium,aspl scol scol
+1048,Asplenium trichomanes,Asplenium trichomanes s.lat.,aspl tric slat
+1053,Asplenium viride,Asplenium viride,aspl viri
+1056,Aster alpinus,Aster alpinus,aste alpi
+1057,Aster amellus,Aster amellus,aste amel
+1058,Aster bellidiastrum,Bellidiastrum michelii,bell mich
+1061,Aster lanceolatus,Symphyotrichum lanceolatum,symp lanc
+1062,Aster linosyris,Galatella linosyris,gala lino
+1068,Aster tripolium,Tripolium pannonicum,trip pann
+1087,Astragalus australis,Astragalus australis,astr aust alis
+1088,Astragalus austriacus,Astragalus austriacus,astr aust acus
+1096,Astragalus glycyphyllos,Astragalus glycyphyllos,astr glyc
+1101,Astragalus onobrychis,Astragalus onobrychis,astr onob
+1103,Astragalus sulcatus,Astragalus sulcatus,astr sulc
+1110,Astrantia major,Astrantia major,astr majo
+1123,Athamanta cretensis,Athamanta cretensis,atha cret
+1127,Athyrium distentifolium,Athyrium distentifolium,athy dist
+1128,Athyrium filix-femina,Athyrium filix-femina,athy fili
+1151,Atropa bella-donna,Atropa bella-donna,atro bell
+1174,Avenella flexuosa,Avenella flexuosa,aven flex flex
+1183,Avenula pratensis,Avenula pratensis,aven prat
+1187,Avenula pubescens,Homalotrichon pubescens s.lat.,homa pube slat
+1256,Ballota nigra,Ballota nigra s.lat.,ball nigr slat
+1258,Ballota nigra ssp. nigra,Ballota nigra ssp. nigra,ball nigr nigr
+1261,Barbarea stricta,Barbarea stricta,barb stri
+1263,Barbarea vulgaris,Barbarea vulgaris s.lat.,barb vulg slat
+1299,Bartsia alpina,Bartsia alpina,bart alpi
+1332,Bellis perennis,Bellis perennis,bell pere
+1340,Berberis vulgaris,Berberis vulgaris,berb vulg
+1346,Berteroa incana,Berteroa incana,bert inca
+1355,Betonica alopecuros,Betonica alopecuros,beto alop
+1357,Betonica officinalis,Betonica officinalis,beto offi offi
+1361,Betula pendula,Betula pendula,betu pend
+1362,Betula pubescens,Betula pubescens s.lat.,betu pube slat
+1390,Bidens frondosus,Bidens frondosa,bide fron
+1402,Biscutella laevigata ssp. laevigata,Biscutella laevigata ssp. laevigata,bisc laev laev
+1413,Blechnum spicant,Blechnum spicant,blec spic
+1420,Blysmus compressus,Blysmus compressus,blys comp
+1422,Bolboschoenus maritimus,Bolboschoenus maritimus agg.,bolb mari aggr
+1428,Bothriochloa ischaemum,Bothriochloa ischaemum,both isch
+1447,Brachypodium pinnatum,Brachypodium pinnatum s.str.,brac pinn
+1449,Brachypodium rupestre,Brachypodium rupestre s.lat.,brac rupe slat
+1451,Brachypodium sylvaticum,Brachypodium sylvaticum,brac sylv
+1499,Briza media,Briza media,briz medi
+1506,Bromus benekenii,Bromus benekenii,brom bene
+1509,Bromus commutatus,Bromus commutatus s.lat.,brom comm slat
+1511,Bromus erectus,Bromus erectus,brom erec
+1513,Bromus hordeaceus,Bromus hordeaceus s.lat.,brom hord slat
+1515,Bromus inermis,Bromus inermis,brom iner
+1516,Bromus japonicus,Bromus japonicus,brom japo
+90067,Bromus mollis,Bromus hordeaceus s.lat.,brom hord slat
+1524,Bromus racemosus,Bromus racemosus ssp. racemosus,brom race race
+1526,Bromus ramosus,Bromus ramosus s.str.,brom ramo
+1531,Bromus sterilis,Bromus sterilis,brom ster
+1532,Bromus tectorum,Bromus tectorum,brom tect
+1559,Bryonia dioica,Bryonia dioica,bryo dioi
+1737,Buglossoides purpurocaerulea,Buglossoides purpurocaerulea,bugl purp
+1744,Buphthalmum salicifolium,Buphthalmum salicifolium,buph sali
+1748,Bupleurum falcatum,Bupleurum falcatum,bupl falc falc
+1756,Bupleurum praealtum,Bupleurum praealtum,bupl prae
+1760,Bupleurum tenuissimum,Bupleurum tenuissimum,bupl tenu
+1775,Calamagrostis arundinacea,Calamagrostis arundinacea,cala arun
+1776,Calamagrostis canescens,Calamagrostis canescens,cala cane
+1778,Calamagrostis epigejos,Calamagrostis epigejos,cala epig
+1782,Calamagrostis varia,Calamagrostis varia,cala vari
+1787,Calamintha menthifolia,Clinopodium menthifolium,clin ment
+1847,Calluna vulgaris,Calluna vulgaris,call vulg
+1952,Caltha palustris,Caltha palustris,calt palu
+90074,Calycocorsus stipitatus,Willemetia stipitata ssp. stipitata,will stip stip
+1968,Calystegia sepium,Calystegia sepium s.str.,caly sepi
+1999,Campanula cochleariifolia,Campanula cochleariifolia,camp coch
+2003,Campanula glomerata,Campanula glomerata,camp glom
+2009,Campanula moravica ssp. xylorrhiza,Campanula moravica,camp mora
+2010,Campanula patula,Campanula patula s.lat,camp patu slat
+2013,Campanula persicifolia,Campanula persicifolia,camp pers
+2018,Campanula rapunculoides,Campanula rapunculoides ssp. rapunculoides,camp rapu rapu
+2022,Campanula rotundifolia,Campanula rotundifolia s.str.,camp rotu
+2021,Campanula rotundifolia agg.,Campanula rotundifolia agg.,camp rotu aggr
+2023,Campanula scheuchzeri,Campanula scheuchzeri,camp sche
+2025,Campanula sibirica,Campanula sibirica,camp sibi
+2032,Campanula trachelium,Campanula trachelium,camp trac
+2090,Candelariella medians,Candelariella medians,cand medi
+2101,Capsella bursa-pastoris,Capsella bursa-pastoris s.str.,caps burs
+2118,Cardamine amara,Cardamine amara s.lat.,card amar slat
+2120,Cardamine dentata,Cardamine dentata,card dent
+2121,Cardamine flexuosa,Cardamine flexuosa,card flex
+2122,Cardamine hirsuta,Cardamine hirsuta,card hirs
+2123,Cardamine impatiens,Cardamine impatiens,card impa
+2126,Cardamine pratensis agg.,Cardamine pratensis agg.,card prat aggr
+2127,Cardamine pratensis s.str.,Cardamine pratensis s.str.,card prat
+2130,Cardamine trifolia,Cardamine trifolia,card trif
+2136,Cardaminopsis arenosa,Arabidopsis arenosa,arab aren
+2137,Cardaminopsis halleri,Arabidopsis halleri,arab hall
+2145,Cardaria draba,Lepidium draba,lepi drab
+2147,Carduus acanthoides,Carduus acanthoides,card acan
+2154,Carduus crispus,Carduus crispus ssp. crispus,card cris cris
+2156,Carduus defloratus s.lat.,Carduus defloratus s.lat.,card defl slat
+2157,Carduus defloratus sensu LGM,Carduus defloratus s.lat.,card defl slat
+2158,Carduus defloratus ssp. viridis,Carduus defloratus ssp. viridis,card defl viri
+2161,Carduus nutans,Carduus nutans s.lat.,card nuta slat
+2162,Carduus personata,Carduus personata ssp. personata,card pers pers
+2167,Carex acuta,Carex acuta,care acut a
+2168,Carex acutiformis,Carex acutiformis,care acut rmis
+2169,Carex alba,Carex alba,care alba
+2170,Carex appropinquata,Carex appropinquata,care appr
+2184,Carex brizoides,Carex brizoides,care briz
+2190,Carex buxbaumii,Carex buxbaumii s.str.,care buxb
+2192,Carex canescens,Carex canescens ssp. canescens,care cane cane
+2193,Carex capillaris,Carex capillaris,care capi
+2195,Carex caryophyllea,Carex caryophyllea,care cary
+2196,Carex cespitosa,Carex cespitosa,care cesp
+2199,Carex curvata,Carex curvata,care curv
+2203,Carex davalliana,Carex davalliana,care dava
+2204,Carex demissa,Carex tumidicarpa,care tumi
+2206,Carex digitata,Carex digitata,care digi
+2207,Carex dioica,Carex dioica,care dioi
+2208,Carex distans,Carex distans,care dist
+2211,Carex divulsa,Carex divulsa,care divu
+2212,Carex echinata,Carex echinata,care echi
+2213,Carex elata,Carex elata ssp. elata,care elat
+2218,Carex ferruginea,Carex ferruginea s.str.,care ferr
+2220,Carex flacca,Carex flacca ssp. flacca,care flac
+2223,Carex flava,Carex flava s.lat.,care flav slat
+2222,Carex flava agg.,Carex flava agg.,care flav aggr
+2225,Carex frigida,Carex frigida,care frig
+2226,Carex fritschii,Carex fritschii,care frit
+50029,Carex gracilis,Carex acuta,care acut a
+2230,Carex hartmanii,Carex hartmanii,care hart
+2232,Carex hirta,Carex hirta,care hirt
+2234,Carex hostiana,Carex hostiana,care host
+2235,Carex humilis,Carex humilis,care humi
+2237,Carex lasiocarpa,Carex lasiocarpa ssp. lasiocarpa,care lasi lasi
+2241,Carex leporina,Carex leporina,care lepo
+2242,Carex limosa,Carex limosa,care limo
+2243,Carex liparocarpos,Carex liparocarpos,care lipa
+2245,Carex melanostachya,Carex melanostachya,care mela
+2246,Carex michelii,Carex michelii,care mich
+2248,Carex montana,Carex montana,care mont
+2249,Carex mucronata,Carex mucronata,care mucr
+2251,Carex muricata,Carex muricata s.str.,care muri sstr
+2250,Carex muricata agg.,Carex muricata agg.,care muri aggr
+2254,Carex nigra,Carex nigra,care nigr
+2258,Carex ornithopoda,Carex ornithopoda s.lat.,care orni slat
+2260,Carex otrubae,Carex otrubae,care otru
+2262,Carex pallescens,Carex pallescens,care pall
+2263,Carex panicea,Carex panicea,care pani
+2264,Carex paniculata,Carex paniculata ssp. paniculata,care pani pani
+2266,Carex pauciflora,Carex pauciflora,care pauc
+2270,Carex pendula,Carex pendula,care pend
+2271,Carex pilosa,Carex pilosa,care pilo
+2272,Carex pilulifera,Carex pilulifera ssp. pilulifera,care pilu pilu
+2274,Carex praecox,Carex praecox,care prae
+2276,Carex pulicaris,Carex pulicaris,care puli
+2278,Carex randalpina,Carex randalpina,care rand
+2279,Carex remota,Carex remota ssp. remota,care remo remo
+2281,Carex riparia,Carex riparia,care ripa
+2282,Carex rostrata,Carex rostrata,care rost
+2285,Carex sempervirens,Carex sempervirens ssp. sempervirens,care semp semp
+2286,Carex spicata,Carex spicata,care spic
+2290,Carex sylvatica,Carex sylvatica ssp. sylvatica,care sylv
+2291,Carex tomentosa,Carex tomentosa,care tome
+2293,Carex umbrosa,Carex umbrosa ssp. umbrosa,care umbr
+2295,Carex vesicaria,Carex vesicaria,care vesi
+2298,Carex vulpina,Carex vulpina,care vulp ina
+2304,Carlina acaulis,Carlina acaulis s.lat.,carl acau slat
+2311,Carlina vulgaris,Carlina vulgaris ssp. vulgaris,carl vulg vulg
+2315,Carpinus betulus,Carpinus betulus,carp betu
+2321,Carum carvi,Carum carvi,caru carv
+2323,Castanea sativa,Castanea sativa,cast sati
+2391,Centaurea jacea,Centaurea jacea s.lat.,cent jace slat
+2394,Centaurea jacea ssp. jacea,Centaurea jacea ssp. jacea,cent jace jace
+2399,Centaurea montana,Cyanus montanus ssp. montanus,cyan mont
+2411,Centaurea pseudophrygia,Centaurea pseudophrygia,cent pseu
+2414,Centaurea scabiosa,Centaurea scabiosa s.lat.,cent scab slat
+2416,Centaurea scabiosa ssp. badensis,Centaurea scabiosa ssp. badensis,cent scab bade
+2423,Centaurea stenolepis,Centaurea stenolepis,cent sten
+2424,Centaurea stoebe s.lat.,Centaurea stoebe s.lat.,cent stoe slat
+2427,Centaurea stoebe ssp. stoebe,Centaurea stoebe ssp. stoebe,cent stoe stoe
+2428,Centaurea triumfettii,Cyanus triumfettii,cyan triu
+2455,Cephalanthera damasonium,Cephalanthera damasonium,ceph dama
+2456,Cephalanthera longifolia,Cephalanthera longifolia,ceph long
+2457,Cephalanthera rubra,Cephalanthera rubra,ceph rubr
+2512,Cerastium arvense,Cerastium arvense s.lat.,cera arve slat
+2518,Cerastium brachypetalum,Cerastium brachypetalum ssp. brachypetalum,cera brac brac
+2528,Cerastium glomeratum,Cerastium glomeratum,cera glom
+2529,Cerastium glutinosum,Cerastium glutinosum,cera glut
+2530,Cerastium holosteoides,Cerastium holosteoides,cera holo
+2539,Cerastium semidecandrum,Cerastium semidecandrum ssp. semidecandrum,cera semi semi
+2541,Cerastium tenoreanum,Cerastium tenoreanum,cera teno
+2634,Chaerophyllum aromaticum,Chaerophyllum aromaticum,chae arom
+2635,Chaerophyllum aureum,Chaerophyllum aureum,chae aure
+2636,Chaerophyllum bulbosum,Chaerophyllum bulbosum,chae bulb
+2638,Chaerophyllum hirsutum,Chaerophyllum hirsutum s.str.,chae hirs
+2639,Chaerophyllum temulum,Chaerophyllum temulum,chae temu
+2650,Chamaecytisus ratisbonensis,Chamaecytisus ratisbonensis,cham rati
+2651,Chamaecytisus supinus,Chamaecytisus supinus,cham supi
+2688,Chelidonium majus,Chelidonium majus,chel maju
+2692,Chenopodium album,Chenopodium album s.lat.,chen albu slat
+2708,Chenopodium glaucum,Chenopodium glaucum,chen glau
+2727,Chenopodium strictum s.str.,Chenopodium strictum s.str.,chen stri ctum
+2759,Chrysosplenium alternifolium,Chrysosplenium alternifolium,chry alte
+2772,Cichorium intybus,Cichorium intybus,cich inty
+2790,Circaea alpina,Circaea alpina,circ alpi
+2791,Circaea lutetiana,Circaea lutetiana ssp. lutetiana,circ lute lute
+2794,Circaea x intermedia,Circaea × intermedia,circ inte
+2801,Cirsium arvense,Cirsium arvense,cirs arve
+2802,Cirsium brachycephalum,Cirsium brachycephalum,cirs brac
+2803,Cirsium canum,Cirsium canum,cirs canu
+2805,Cirsium eriophorum,Cirsium eriophorum ssp. eriophorum,cirs erio erio
+2807,Cirsium erisithales,Cirsium erisithales,cirs eris
+2809,Cirsium oleraceum,Cirsium oleraceum,cirs oler
+2810,Cirsium palustre,Cirsium palustre,cirs palu
+2811,Cirsium pannonicum,Cirsium pannonicum,cirs pann
+2812,Cirsium rivulare,Cirsium rivulare,cirs rivu
+2815,Cirsium vulgare,Cirsium vulgare,cirs vulg
+2827,Cladium mariscus,Cladium mariscus,clad mari
+2938,Clematis alpina,Clematis alpina ssp. alpina,clem alpi
+2942,Clematis recta,Clematis recta,clem rect
+2944,Clematis vitalba,Clematis vitalba,clem vita
+2954,Clinopodium vulgare,Clinopodium vulgare ssp. vulgare,clin vulg vulg
+50069,Cnidium dubium,Selinum dubium,seli dubi
+2977,Coeloglossum viride,Coeloglossum viride,coel viri
+2983,Colchicum autumnale,Colchicum autumnale,colc autu
+3067,Convallaria majalis,Convallaria majalis ssp. majalis,conv maja maja
+3069,Convolvulus arvensis,Convolvulus arvensis,conv arve
+3074,Conyza canadensis,Erigeron canadensis,erig cana
+3092,Cornus mas,Cornus mas,corn mas
+3093,Cornus sanguinea,Cornus sanguinea s.lat.,corn sang slat
+3101,Coronilla coronata,Coronilla coronata,coro coro
+3104,Coronilla vaginalis,Coronilla vaginalis,coro vagi
+3118,Corydalis cava,Corydalis cava,cory cava
+3119,Corydalis intermedia,Corydalis intermedia,cory inte
+3120,Corydalis pumila,Corydalis pumila,cory pumi
+3121,Corydalis solida,Corydalis solida,cory soli
+3123,Corylus avellana,Corylus avellana,cory avel
+3137,Cotoneaster integerrimus,Cotoneaster integerrimus,coto inte
+3143,Cotoneaster tomentosus,Cotoneaster tomentosus,coto tome
+3154,Crataegus laevigata,Crataegus laevigata ssp. laevigata,crat laev laev
+3157,Crataegus monogyna,Crataegus monogyna,crat mono
+3156,Crataegus rhipidophylla ssp. lindmanii,Crataegus rhipidophylla ssp. lindmanii,crat rhip lind
+3159,Crataegus rhipidophylla ssp. rhipidophylla,Crataegus rhipidophylla ssp. rhipidophylla,crat rhip rhip
+3177,Crepis alpestris,Crepis alpestris,crep alpe
+3178,Crepis aurea,Crepis aurea ssp. aurea,crep aure aure
+3179,Crepis biennis,Crepis biennis,crep bien
+3180,Crepis capillaris,Crepis capillaris,crep capi
+3181,Crepis conyzifolia,Crepis conyzifolia,crep cony
+3189,Crepis mollis,Crepis mollis s.lat.,crep moll slat
+90032,Crepis mollis ssp. mollis,Crepis mollis ssp. mollis,crep moll moll
+3191,Crepis paludosa,Crepis paludosa,crep palu
+3194,Crepis praemorsa,Crepis praemorsa,crep prae
+3217,Crocus vittatus auct.,,
+3230,Cruciata glabra,Cruciata glabra,cruc glab
+3231,Cruciata laevipes,Cruciata laevipes,cruc laev
+3239,Crypsis aculeata,Crypsis aculeata,cryp acul
+3252,Cucubalus baccifer,Silene baccifera,sile bacc
+3267,Cuscuta epithymum,Cuscuta epithymum ssp. epithymum,cusc epit epit
+3282,Cyclamen purpurascens,Cyclamen purpurascens,cycl purp
+3298,Cynodon dactylon,Cynodon dactylon,cyno dact
+3308,Cynoglossum germanicum,Cynoglossum germanicum,cyno germ
+3310,Cynoglossum officinale,Cynoglossum officinale,cyno offi
+3314,Cynosurus cristatus,Cynosurus cristatus,cyno cris
+3319,Cyperus fuscus,Cyperus fuscus,cype fusc
+3346,Cystopteris fragilis,Cystopteris fragilis s.str.,cyst frag
+3351,Cytisus nigricans,Cytisus nigricans ssp. nigricans,cyti nigr nigr
+3364,Dactylis glomerata,Dactylis glomerata ssp. glomerata,dact glom glom
+3367,Dactylis polygama,Dactylis polygama,dact poly
+3378,Dactylorhiza incarnata,Dactylorhiza incarnata s.lat.,dact inca slat
+3379,Dactylorhiza incarnata ssp. incarnata,Dactylorhiza incarnata ssp. incarnata,dact inca inca
+3386,Dactylorhiza maculata s.lat. (inkl. fuchsii),Dactylorhiza maculata s.lat.,dact macu slat
+3383,Dactylorhiza maculata sensu LGM,Dactylorhiza maculata s.lat.,dact macu slat
+3387,Dactylorhiza majalis,Dactylorhiza majalis s.lat.,dact maja slat
+3420,Danthonia decumbens,Danthonia decumbens s.lat.,dant decu slat
+3427,Daphne laureola,Daphne laureola,daph laur
+3428,Daphne mezereum,Daphne mezereum,daph meze
+3438,Daucus carota,Daucus carota ssp. carota,dauc caro caro
+3453,Dentaria bulbifera,Cardamine bulbifera,card bulb
+3454,Dentaria enneaphyllos,Cardamine enneaphyllos,card enne
+3473,Deschampsia cespitosa,Deschampsia cespitosa,desc cesp
+90080,Deschampsia cespitosa ssp. gaudinii,Deschampsia cespitosa,desc cesp
+3493,Dianthus armeria,Dianthus armeria ssp. armeria,dian arme arme
+3497,Dianthus carthusianorum,Dianthus carthusianorum s.lat.,dian cart slat
+3498,Dianthus carthusianorum ssp. capillifrons,Dianthus carthusianorum ssp. capillifrons,dian cart capi
+3504,Dianthus deltoides,Dianthus deltoides,dian delt
+3519,Dianthus pontederae,Dianthus pontederae,dian pont
+3521,Dianthus superbus,Dianthus superbus ssp. superbus,dian supe supe
+3594,Dictamnus albus,Dictamnus albus,dict albu
+3628,Digitalis grandiflora,Digitalis grandiflora,digi gran
+3634,Digitaria sanguinalis,Digitaria sanguinalis s.lat.,digi sang slat
+3664,Dipsacus fullonum,Dipsacus fullonum,dips full
+3698,Doronicum austriacum,Doronicum austriacum,doro aust
+3711,Dorycnium germanicum,Dorycnium germanicum,dory germ
+3712,Dorycnium herbaceum,Dorycnium herbaceum,dory herb
+3716,Douinia sp.,,
+3727,Draba muralis,Draba muralis,drab mura
+3777,Drosera rotundifolia,Drosera rotundifolia,dros rotu
+3778,Drosera x obovata,Drosera × obovata (=D. anglica × rotundifolia),dros obov
+3783,Dryopteris affinis ssp. affinis,Dryopteris affinis,dryo affi
+3784,Dryopteris affinis ssp. borreri,Dryopteris borreri,dryo borr
+3787,Dryopteris carthusiana s.str.,Dryopteris carthusiana s.str.,dryo cart
+3792,Dryopteris dilatata,Dryopteris dilatata,dryo dila
+3793,Dryopteris expansa,Dryopteris expansa,dryo expa
+3794,Dryopteris filix-mas,Dryopteris filix-mas s.str.,dryo fili
+3809,Echinochloa crus-galli,Echinochloa crus-galli s.lat.,echi crus slat
+3827,Echium vulgare,Echium vulgare ssp. vulgare,echi vulg
+3834,Elaeagnus angustifolia,Eleagnos angustifolia,elea angu
+3841,Elatine sp.,,
+3848,Eleocharis palustris,Eleocharis palustris ssp. palustris,eleo palu palu
+3852,Eleocharis quinqueflora,Eleocharis quinqueflora,eleo quin
+3853,Eleocharis uniglumis,Eleocharis uniglumis,eleo unig
+3866,Elymus athericus,Elytrigia atherica,elyt athe
+3867,Elymus caninus,Elymus caninus,elym cani
+3869,Elymus hispidus,Elymus hispidus s.lat.,elym hisp slat
+3872,Elymus repens,Elytrigia repens,elyt repe
+50027,Epilobium adenocaulon,Epilobium ciliatum ssp. ciliatum,epil cili cili
+3952,Epilobium alpestre,Epilobium alpestre,epil alpe
+3953,Epilobium alsinifolium,Epilobium alsinifolium,epil alsi
+3955,Epilobium angustifolium,Epilobium angustifolium,epil angu
+3960,Epilobium hirsutum,Epilobium hirsutum,epil hirs
+3962,Epilobium montanum,Epilobium montanum,epil mont
+3966,Epilobium parviflorum,Epilobium parviflorum,epil parv
+3972,Epilobium sp.,Epilobium sp.,epil spec ies
+3968,Epilobium tetragonum,Epilobium tetragonum s.lat.,epil tetr slat
+3970,Epilobium tetragonum ssp. tetragonum,Epilobium tetragonum ssp. tetragonum,epil tetr tetr
+3976,Epipactis atrorubens,Epipactis atrorubens,epip atro
+3977,Epipactis helleborine,Epipactis helleborine s.lat.,epip hell slat
+3978,Epipactis helleborine agg.,Epipactis helleborine s.lat.,epip hell slat
+3984,Epipactis palustris,Epipactis palustris,epip palu
+3986,Epipactis purpurata,Epipactis purpurata,epip purp
+3993,Equisetum arvense,Equisetum arvense,equi arve
+3994,Equisetum fluviatile,Equisetum fluviatile,equi fluv
+3995,Equisetum hyemale,Equisetum hyemale,equi hyem
+3996,Equisetum palustre,Equisetum palustre,equi palu
+3999,Equisetum sylvaticum,Equisetum sylvaticum,equi sylv
+4000,Equisetum telmateia,Equisetum telmateia,equi telm
+4001,Equisetum variegatum,Equisetum variegatum,equi vari
+4008,Eragrostis minor,Eragrostis minor,erag mino
+4020,Erica carnea,Erica carnea,eric carn
+4023,Erigeron acris,Erigeron acris s.lat.,erig acri slat
+4024,Erigeron acris ssp. acris,Erigeron acris ssp. acris,erig acri acri
+4030,Erigeron annuus,Erigeron annuus s.lat.,erig annu slat
+4047,Eriophorum angustifolium,Eriophorum angustifolium,erio angu
+4049,Eriophorum latifolium,Eriophorum latifolium,erio lati
+4051,Eriophorum vaginatum,Eriophorum vaginatum,erio vagi
+4056,Erodium cicutarium,Erodium cicutarium s.str.,erod cicu
+4063,Erophila spathulata,Draba boerhaavii,drab boer
+4070,Erucastrum nasturtiifolium,Erucastrum nasturtiifolium s.str.,eruc nast
+4073,Eryngium campestre,Eryngium campestre,eryn camp
+4082,Erysimum cheiranthoides,Erysimum cheiranthoides,erys chei ides
+4086,Erysimum diffusum s.str.,Erysimum diffusum s.str.,erys diff
+4088,Erysimum marschallianum,Erysimum marschallianum,erys mars
+4089,Erysimum odoratum,Erysimum odoratum,erys odor
+4093,Erysimum sylvestre,Erysimum sylvestre s.str.,erys sylv
+4109,Euonymus europaeus,Euonymus europaeus,euon euro
+4110,Euonymus latifolius,Euonymus latifolius,euon lati
+4111,Euonymus verrucosus,Euonymus verrucosus,euon verr
+4115,Eupatorium cannabinum,Eupatorium cannabinum,eupa cann
+4118,Euphorbia amygdaloides,Euphorbia amygdaloides ssp. amygdaloides,euph amyg amyg
+4119,Euphorbia angulata,Euphorbia angulata,euph angu
+4120,Euphorbia austriaca,Euphorbia austriaca,euph aust
+4122,Euphorbia cyparissias,Euphorbia cyparissias,euph cypa
+4123,Euphorbia dulcis,Euphorbia dulcis,euph dulc
+4127,Euphorbia esula,Euphorbia esula s.str.,euph esul
+4134,Euphorbia lucida,Euphorbia lucida,euph luci
+4142,Euphorbia polychroma,Euphorbia polychroma,euph poly
+4143,Euphorbia salicifolia,Euphorbia salicifolia,euph sali olia
+4145,Euphorbia seguieriana,Euphorbia seguieriana,euph segu
+4146,Euphorbia stricta,Euphorbia stricta,euph stri cta
+4148,Euphorbia verrucosa,Euphorbia verrucosa,euph verr
+4165,Euphrasia officinalis,Euphrasia officinalis s.lat.,euph offi slat
+4167,Euphrasia officinalis ssp. rostkoviana,Euphrasia officinalis ssp. rostkoviana,euph offi rost
+50129,Euphrasia picta,Euphrasia officinalis ssp. picta,euph offi pict
+50016,Euphrasia rostkoviana,Euphrasia officinalis ssp. rostkoviana,euph offi rost
+4176,Euphrasia stricta,Euphrasia stricta s.str.,euph stri orob
+4220,Fagus sylvatica,Fagus sylvatica,fagu sylv
+4223,Falcaria vulgaris,Falcaria vulgaris,falc vulg
+4227,Fallopia convolvulus,Fallopia convolvulus,fall conv
+4228,Fallopia dumetorum,Fallopia dumetorum,fall dume
+4253,Festuca altissima,Festuca altissima,fest alti
+4254,Festuca amethystina,Festuca amethystina ssp. amethystina,fest amet amet
+4258,Festuca arundinacea,Festuca arundinacea s.lat.,fest arun slat
+4259,Festuca arundinacea ssp. arundinacea,Festuca arundinacea ssp. arundinacea,fest arun arun
+4261,Festuca brevipila,Festuca stricta ssp. trachyphylla,fest stri trac
+4266,Festuca diffusa,Festuca heteromalla,fest hete alla
+4267,Festuca drymeia,Festuca drymeia,fest drym
+4271,Festuca gigantea,Festuca gigantea,fest giga
+4278,Festuca guestfalica auct.,Festuca guestfalica,fest gues
+4275,Festuca heterophylla,Festuca heterophylla,fest hete ylla
+4280,Festuca nigrescens,Festuca nigrescens,fest nigr cens
+4289,Festuca pallens s.lat.,Festuca pallens,fest pall
+4294,Festuca pratensis s.str.,Festuca pratensis s.str.,fest prat prat
+4299,Festuca pseudovina,Festuca pseudovina,fest pseu vina
+4306,Festuca rubra,Festuca rubra,fest rubr
+4305,Festuca rubra agg.,Festuca rubra agg.,fest rubr aggr
+4309,Festuca rupicaprina,Festuca rupicaprina,fest rupi rina
+4310,Festuca rupicola,Festuca rupicola,fest rupi cola
+4312,Festuca stricta,Festuca stricta ssp. stricta,fest stri stri
+4317,Festuca valesiaca,Festuca valesiaca,fest vale
+4322,Festuca versicolor ssp. pallidula,Festuca versicolor ssp. pallidula,fest vers pall
+8935,Ficaria verna,Ficaria verna ssp. verna,fica vern vern
+8934,Ficaria verna agg.,Ficaria verna ssp. verna,fica vern vern
+4341,Filipendula ulmaria,Filipendula ulmaria,fili ulma
+4345,Filipendula vulgaris,Filipendula vulgaris,fili vulg
+4419,Fragaria moschata,Fragaria moschata,frag mosc
+4420,Fragaria vesca,Fragaria vesca,frag vesc
+4421,Fragaria viridis,Fragaria viridis ssp. viridis,frag viri viri
+4426,Frangula alnus,Frangula alnus,fran alnu
+4429,Fraxinus angustifolia ssp. danubialis,Fraxinus angustifolia ssp. danubialis,frax angu danu
+4430,Fraxinus excelsior,Fraxinus excelsior,frax exce
+4431,Fraxinus ornus,Fraxinus ornus,frax ornu
+4433,Fraxinus pennsylvanica,Fraxinus pennsylvanica,frax penn
+4472,Fumana procumbens,Fumana procumbens,fuma proc
+4509,Gagea lutea,Gagea lutea,gage lute
+4513,Gagea pratensis,Gagea pratensis,gage prat
+4523,Galanthus nivalis,Galanthus nivalis,gala niva
+4529,Galeobdolon flavidum,Galeobdolon flavidum,gale flav
+4532,Galeobdolon montanum,Galeobdolon montanum,gale mont
+4538,Galeopsis pubescens,Galeopsis pubescens ssp. pubescens,gale pube pube
+4540,Galeopsis speciosa,Galeopsis speciosa,gale spec iosa
+4542,Galeopsis tetrahit,Galeopsis tetrahit s.str.,gale tetr
+4545,Galinsoga parviflora,Galinsoga parviflora,gali parv
+4548,Galium album s.lat.,Galium album s.lat.,gali albu slat
+4549,Galium album s.str.,Galium album s.str.,gali albu
+4550,Galium anisophyllon,Galium anisophyllon,gali anis
+4552,Galium aparine,Galium aparine s.str.,gali apar
+4554,Galium austriacum,Galium austriacum,gali aust
+4556,Galium boreale,Galium boreale s.str.,gali bore
+4558,Galium elongatum,Galium elongatum,gali elon
+4560,Galium glaucum,Galium glaucum s.str.,gali glau
+4562,Galium lucidum,Galium lucidum,gali luci
+4566,Galium mollugo,Galium mollugo s.str.,gali moll
+4568,Galium odoratum,Galium odoratum,gali odor
+4570,Galium palustre,Galium palustre s.lat.,gali palu slat
+4573,Galium pumilum,Galium pumilum,gali pumi
+4575,Galium pycnotrichum,Galium pycnotrichum,gali pycn
+4577,Galium rotundifolium,Galium rotundifolium,gali rotu
+4584,Galium sylvaticum,Galium sylvaticum s.str.,gali sylv
+4587,Galium truniacum,Galium truniacum,gali trun
+4588,Galium uliginosum,Galium uliginosum,gali ulig
+4592,Galium verum,Galium verum s.str.,gali veru
+4610,Genista germanica,Genista germanica,geni germ
+4611,Genista pilosa,Genista pilosa,geni pilo
+4614,Genista tinctoria,Genista tinctoria,geni tinc
+4617,Gentiana acaulis,Gentiana acaulis,gent acau
+4618,Gentiana asclepiadea,Gentiana asclepiadea,gent ascl
+4631,Gentiana pneumonanthe,Gentiana pneumonanthe,gent pneu
+4637,Gentiana utriculosa,Gentiana utriculosa,gent utri
+4638,Gentiana verna,Gentiana verna ssp. verna,gent vern vern
+4643,Gentianella aspera,Gentianella aspera,gent aspe
+4646,Gentianella campestris,Gentianella campestris,gent camp
+4656,Gentianopsis ciliata,Gentianopsis ciliata,gent cili
+4661,Geranium columbinum,Geranium columbinum,gera colu
+4664,Geranium lucidum,Geranium lucidum,gera luci
+4667,Geranium palustre,Geranium palustre,gera palu
+4668,Geranium phaeum,Geranium phaeum s.lat.,gera phae slat
+4674,Geranium pusillum,Geranium pusillum,gera pusi
+4675,Geranium pyrenaicum,Geranium pyrenaicum,gera pyre
+4677,Geranium robertianum,Geranium robertianum s.str.,gera robe
+4679,Geranium sanguineum,Geranium sanguineum,gera sang
+4681,Geranium sylvaticum,Geranium sylvaticum,gera sylv
+4687,Geum rivale,Geum rivale,geum riva
+4688,Geum urbanum,Geum urbanum,geum urba
+4709,Glechoma hederacea,Glechoma hederacea,glec hede
+4710,Glechoma hirsuta,Glechoma hirsuta,glec hirs
+4714,Globularia cordifolia,Globularia cordifolia s.str.,glob cord
+4715,Globularia nudicaulis,Globularia nudicaulis,glob nudi
+4716,Globularia punctata,Globularia bisnagarica,glob bisn
+4721,Glyceria maxima,Glyceria maxima,glyc maxi
+4723,Glyceria notata,Glyceria notata,glyc nota
+4740,Gnaphalium uliginosum,Gnaphalium uliginosum,gnap ulig
+4762,Gratiola officinalis,Gratiola officinalis,grat offi
+4838,Gymnadenia conopsea,Gymnadenia conopsea ssp. conopsea,gymn cono cono
+4839,Gymnadenia odoratissima,Gymnadenia odoratissima,gymn odor
+4844,Gymnocarpium dryopteris,Gymnocarpium dryopteris,gymn dryo
+4845,Gymnocarpium robertianum,Gymnocarpium robertianum,gymn robe
+4871,Gypsophila repens,Gypsophila repens,gyps repe
+4922,Hedera helix,Hedera helix,hede heli
+4936,Helianthemum canum,Helianthemum canum,heli canu
+4937,Helianthemum glabrum,Helianthemum nummularium ssp. glabrum,heli numm glab
+4939,Helianthemum grandiflorum s.str.,Helianthemum nummularium ssp. grandiflorum,heli numm gran
+4940,Helianthemum nummularium,Helianthemum nummularium s.lat.,heli numm slat
+50191,Helianthemum nummularium ssp. nummularium,Helianthemum nummularium ssp. nummularium,heli numm numm
+50083,Helianthemum nummularium ssp. obscurum,Helianthemum nummularium ssp. obscurum,heli numm obsc
+4942,Helianthemum ovatum,Helianthemum nummularium ssp. obscurum,heli numm obsc
+4963,Helictotrichon parlatorei,Helictotrichon parlatorei,heli parl
+4971,Helleborus dumetorum,Helleborus dumetorum,hell dume
+4974,Helleborus niger,Helleborus niger,hell nige
+4986,Hemerocallis lilioasphodelus,Hemerocallis lilioasphodelus,heme lili
+4991,Hepatica nobilis,Hepatica nobilis,hepa nobi
+4995,Heracleum austriacum,Heracleum austriacum ssp. austriacum,hera aust aust
+5000,Heracleum sphondylium,Heracleum sphondylium ssp. sphondylium,hera spho spho
+5016,Herminium monorchis,Herminium monorchis,herm mono
+5034,Hesperis matronalis ssp. matronalis,Hesperis matronalis ssp. matronalis,hesp matr matr
+5037,Hesperis tristis,Hesperis tristis,hesp tris
+5069,Hieracium bauhinii,Hieracium bauhini,hier bauh
+5071,Hieracium bifidum,Hieracium bifidum,hier bifi
+5079,Hieracium caespitosum,Hieracium caespitosum,hier caes osum
+5092,Hieracium cymosum,Hieracium cymosum,hier cymo
+5096,Hieracium diaphanoides,Hieracium diaphanoides,hier diap
+5111,Hieracium glaucinum,Hieracium glaucinum,hier glau inum
+5117,Hieracium hoppeanum,Hieracium hoppeanum,hier hopp
+5127,Hieracium lachenalii,Hieracium lachenalii,hier lach
+5128,Hieracium lactucella,Hieracium lactucella,hier lact
+5130,Hieracium laevigatum,Hieracium laevigatum,hier laev
+5137,Hieracium murorum,Hieracium murorum,hier muro
+5148,Hieracium pilosella,Hieracium pilosella,hier pilo ella
+5149,Hieracium piloselloides,Hieracium piloselloides s.str.,hier pilo ides
+5160,Hieracium racemosum,Hieracium racemosum,hier race
+5162,Hieracium ramosum,Hieracium ramosum,hier ramo
+5165,Hieracium sabaudum,Hieracium sabaudum,hier saba
+5195,Hieracium sp.,Hieracium sp.,hier spec ies
+5184,Hieracium umbellatum,Hieracium umbellatum,hier umbe
+5206,Himantoglossum adriaticum,Himantoglossum adriaticum,hima adri
+5208,Hippocrepis comosa,Hippocrepis comosa,hipp como
+5209,Hippocrepis emerus,Hippocrepis emerus ssp. emerus,hipp emer emer
+5223,Holcus lanatus,Holcus lanatus,holc lana
+5224,Holcus mollis,Holcus mollis,holc moll
+5239,Homogyne alpina,Homogyne alpina,homo alpi
+5249,Hordelymus europaeus,Hordelymus europaeus,hord euro
+5270,Humulus lupulus,Humulus lupulus,humu lupu
+5312,Hylocomium splendens,Hylocomium splendens,hylo sple
+5345,Hypericum dubium,Hypericum dubium,hype dubi
+5348,Hypericum hirsutum,Hypericum hirsutum,hype hirs
+5350,Hypericum maculatum s.str.,Hypericum maculatum s.str.,hype macu
+5352,Hypericum montanum,Hypericum montanum,hype mont
+5353,Hypericum perforatum,Hypericum perforatum,hype perf
+5355,Hypericum tetrapterum,Hypericum tetrapterum,hype tetr
+5363,Hypnum cupressiforme,Hypnum cupressiforme,hypn cupr
+5397,Hypochaeris maculata,Hypochaeris maculata,hypo macu
+5398,Hypochaeris radicata,Hypochaeris radicata,hypo radi
+5430,Impatiens glandulifera,Impatiens glandulifera,impa glan
+5431,Impatiens noli-tangere,Impatiens noli-tangere,impa noli
+5432,Impatiens parviflora,Impatiens parviflora,impa parv
+5436,Inula britannica,Inula britannica,inul brit
+5437,Inula conyza,Inula conyzae,inul cony
+5438,Inula ensifolia,Inula ensifolia,inul ensi
+5441,Inula hirta,Inula hirta,inul hirt
+5442,Inula oculus-christi,Inula oculus-christi,inul ocul chri
+5443,Inula salicina,Inula salicina ssp. salicina,inul sali sali
+5470,Iris pseudacorus,Iris pseudacorus,iris pseu
+5471,Iris pumila,Iris pumila,iris pumi
+5473,Iris sibirica,Iris sibirica,iris sibi
+5475,Iris variegata,Iris variegata,iris vari
+5488,Isopyrum thalictroides,Isopyrum thalictroides,isop thal
+5510,Jovibarba globifera ssp. hirta,Jovibarba globifera ssp. hirta,jovi glob hirt
+50121,Jovibarba hirta ssp. hirta,Jovibarba globifera ssp. hirta,jovi glob hirt
+5515,Juglans nigra,Juglans nigra,jugl nigr
+5516,Juglans regia,Juglans regia,jugl regi
+5521,Juncus acutiflorus,Juncus acutiflorus,junc acut
+5522,Juncus alpinoarticulatus,Juncus alpinoarticulatus ssp. alpinoarticulatus,junc alpi alpi
+5525,Juncus articulatus,Juncus articulatus,junc arti
+5529,Juncus bufonius,Juncus bufonius s.str.,junc bufo
+5534,Juncus compressus,Juncus compressus s.str.,junc comp
+5535,Juncus conglomeratus,Juncus conglomeratus,junc cong
+5537,Juncus effusus,Juncus effusus ssp. effusus,junc effu
+5538,Juncus filiformis,Juncus filiformis,junc fili
+5539,Juncus gerardii,Juncus gerardii,junc gera
+5540,Juncus inflexus,Juncus inflexus,junc infl
+5549,Juncus tenuis,Juncus tenuis,junc tenu
+5575,Juniperus communis,Juniperus communis ssp. communis,juni comm comm
+5577,Juniperus communis ssp. communis,Juniperus communis ssp. communis,juni comm comm
+5587,Kernera saxatilis,Kernera saxatilis,kern saxa
+5606,Knautia arvensis,Knautia arvensis s.lat.,knau arve slat
+5611,Knautia drymeia,Knautia drymeia,knau drym
+5618,Knautia maxima,Knautia maxima ssp. maxima,knau maxi
+5623,Kobresia simpliciuscula,Kobresia simpliciuscula,kobr simp
+5629,Koeleria macrantha,Koeleria macrantha,koel macr
+5631,Koeleria pyramidata,Koeleria pyramidata var. pyramidata,koel pyra pyra
+5646,Laburnum anagyroides,Laburnum anagyroides,labu anag
+5649,Lactuca quercina,Lactuca quercina,lact quer
+5652,Lactuca serriola,Lactuca serriola,lact serr
+50003,Lamiastrum montanum,Galeobdolon montanum,gale mont
+5664,Lamium maculatum,Lamium maculatum,lami macu
+5666,Lamium purpureum,Lamium purpureum,lami purp
+5680,Lapsana communis,Lapsana communis s.lat.,laps comm slat
+5684,Larix decidua,Larix decidua,lari deci deci
+5688,Laser trilobum,Laser trilobum,lase tril
+5694,Laserpitium latifolium,Laserpitium latifolium ssp. latifolium,lase lati lati
+5698,Laserpitium prutenicum,Laserpitium prutenicum,lase prut
+5699,Laserpitium siler,Laserpitium siler ssp. siler,lase sile sile
+5703,Lathraea squamaria,Lathraea squamaria s.lat.,lath squa slat
+5715,Lathyrus latifolius,Lathyrus latifolius,lath lati
+5717,Lathyrus niger,Lathyrus niger,lath nige
+5723,Lathyrus pannonicus ssp. pannonicus,Lathyrus pannonicus,lath pann
+5725,Lathyrus pratensis,Lathyrus pratensis ssp. pratensis,lath prat prat
+5727,Lathyrus sylvestris,Lathyrus sylvestris,lath sylv
+5728,Lathyrus tuberosus,Lathyrus tuberosus,lath tube
+5730,Lathyrus vernus,Lathyrus vernus,lath vern
+5743,Lavatera thuringiaca,Lavatera thuringiaca,lava thur
+6081,Leontodon autumnalis,Scorzoneroides autumnalis,scor autu
+6085,Leontodon helveticus,Scorzoneroides helvetica,scor helv
+6086,Leontodon hispidus,Leontodon hispidus s.lat.,leon hisp slat
+6091,Leontodon incanus,Leontodon incanus,leon inca
+6097,Leontodon saxatilis,Leontodon saxatilis,leon saxa
+6106,Leonurus marrubiastrum,Leonurus marrubiastrum,leon marr
+6109,Lepidium campestre,Lepidium campestre,lepi camp
+6117,Lepidium ruderale,Lepidium ruderale,lepi rude
+6215,Leucanthemum ircutianum,Leucanthemum ircutianum,leuc ircu
+6217,Leucanthemum margaritae,Leucanthemum adustum ssp. margaritae,leuc adus marg
+6220,Leucanthemum vulgare,Leucanthemum vulgare s.str.,leuc vulg
+6219,Leucanthemum vulgare agg.,Leucanthemum vulgare agg.,leuc vulg aggr
+6234,Leucojum aestivum,Leucojum aestivum,leuc aest
+6235,Leucojum vernum,Leucojum vernum,leuc vern
+6279,Ligustrum vulgare,Ligustrum vulgare,ligu vulg
+6281,Lilium bulbiferum,Lilium bulbiferum ssp. bulbiferum,lili bulb bulb
+6285,Lilium martagon,Lilium martagon,lili mart
+6293,Limosella aquatica,Limosella aquatica,limo aqua
+6295,Linaria alpina,Linaria alpina ssp. alpina,lina alpi alpi
+6303,Linaria genistifolia,Linaria genistifolia,lina geni
+6310,Linaria vulgaris,Linaria vulgaris s.str.,lina vulg
+6318,Linum austriacum,Linum austriacum ssp. austriacum,linu aust aust
+6320,Linum catharticum,Linum catharticum,linu cath
+6330,Linum tenuifolium,Linum tenuifolium,linu tenu
+6333,Linum viscosum,Linum viscosum,linu visc
+6338,Listera ovata,Listera ovata,list ovat
+6368,Lolium multiflorum,Lolium multiflorum,loli mult
+6369,Lolium perenne,Lolium perenne,loli pere
+6377,Lonicera alpigena,Lonicera alpigena,loni alpi
+6381,Lonicera caprifolium,Lonicera caprifolium,loni capr
+6383,Lonicera nigra,Lonicera nigra,loni nigr
+6386,Lonicera xylosteum,Lonicera xylosteum,loni xylo
+6440,Lotus borbasii,Lotus borbasii,lotu borb
+6442,Lotus corniculatus,Lotus corniculatus s.str.,lotu corn
+50186,Lotus glaber,Lotus tenuis,lotu tenu
+6443,Lotus maritimus,Lotus maritimus var. siliquosus,lotu mari sili
+6445,Lotus pedunculatus,Lotus pedunculatus,lotu pedu
+6454,Lunaria rediviva,Lunaria rediviva,luna redi
+6466,Luzula alpina,Luzula alpina,luzu alpi na
+6470,Luzula campestris,Luzula campestris s.str.,luzu camp
+6471,Luzula campestris agg.,Luzula campestris agg.,luzu camp aggr
+6477,Luzula luzuloides,Luzula luzuloides,luzu luzu ides
+6480,Luzula multiflora s.lat.,Luzula campestris agg.,luzu camp aggr
+6481,Luzula multiflora s.str.,Luzula multiflora s.str.,luzu mult
+6483,Luzula pallidula,Luzula pallidula,luzu pall
+6484,Luzula pilosa,Luzula pilosa,luzu pilo
+6489,Luzula sylvatica,Luzula sylvatica ssp. sylvatica,luzu sylv sylv
+6490,Luzula sylvatica ssp. sieberi,Luzula sylvatica ssp. sieberi,luzu sylv sieb
+6491,Luzula sylvatica ssp. sylvatica,Luzula sylvatica ssp. sylvatica,luzu sylv sylv
+6497,Lychnis flos-cuculi,Lychnis flos-cuculi,lych flos cucu
+6499,Lychnis viscaria,Viscaria vulgaris,visc vulg
+6506,Lycopodiella inundata,Lycopodiella inundata,lyco inun
+6509,Lycopodium annotinum,Lycopodium annotinum,lyco anno
+6520,Lycopus europaeus,Lycopus europaeus s.lat.,lyco euro slat
+6525,Lysimachia nemorum,Lysimachia nemorum,lysi nemo
+6526,Lysimachia nummularia,Lysimachia nummularia,lysi numm
+6527,Lysimachia punctata,Lysimachia punctata,lysi punc
+6529,Lysimachia vulgaris,Lysimachia vulgaris,lysi vulg
+6533,Lythrum salicaria,Lythrum salicaria,lyth sali
+6535,Lythrum virgatum,Lythrum virgatum,lyth virg
+6543,Mahonia aquifolium,Mahonia aquifolium,maho aqui
+6545,Maianthemum bifolium,Maianthemum bifolium,maia bifo
+6562,Malva moschata,Malva moschata,malv mosc
+6640,Medicago falcata,Medicago falcata,medi falc
+6641,Medicago lupulina,Medicago lupulina,medi lupu
+6642,Medicago minima,Medicago minima,medi mini
+6647,Medicago sativa agg.,Medicago sativa s.lat.,medi sati
+50188,Medicago varia (falcata x sativa),Medicago × varia,medi vari
+6650,Medicago x varia,Medicago × varia,medi vari
+6667,Melampyrum arvense,Melampyrum arvense,mela arve
+6668,Melampyrum barbatum,Melampyrum barbatum,mela barb
+6670,Melampyrum cristatum,Melampyrum cristatum,mela cris
+6673,Melampyrum nemorosum,Melampyrum nemorosum s.str.,mela nemo
+6674,Melampyrum pratense,Melampyrum pratense,mela prat
+6677,Melampyrum sylvaticum,Melampyrum sylvaticum s.str.,mela sylv
+6689,Melica ciliata,Melica ciliata s.str.,meli cili
+6693,Melica nutans,Melica nutans s.str.,meli nuta
+6696,Melica uniflora,Melica uniflora,meli unif
+6700,Melilotus dentatus,Melilotus dentatus,meli dent
+6703,Melilotus officinalis,Melilotus officinalis,meli offi
+6708,Melissa officinalis,Melissa officinalis ssp. officinalis,meli offi offi
+6710,Melittis melissophyllum,Melittis melissophyllum,meli meli
+6716,Mentha aquatica,Mentha aquatica,ment aqua
+6717,Mentha arvensis,Mentha arvensis,ment arve
+6718,Mentha longifolia,Mentha longifolia,ment long
+6720,Mentha pulegium,Mentha pulegium,ment pule
+6724,Mentha verticillata agg.,Mentha verticillata agg.,ment vert aggr
+6738,Menyanthes trifoliata,Menyanthes trifoliata,meny trif
+6741,Mercurialis ovata,Mercurialis ovata,merc ovat
+6743,Mercurialis perennis,Mercurialis perennis s.str.,merc pere
+6818,Milium effusum,Milium effusum ssp. effusum,mili effu effu
+6841,Minuartia rubra,Minuartia rubra,minu rubr
+6844,Minuartia setacea,Minuartia setacea,minu seta
+6886,Moehringia muscosa,Moehringia muscosa,moeh musc
+6887,Moehringia trinervia,Moehringia trinervia,moeh trin
+6892,Moenchia mantica,Moenchia mantica,moen mant
+6897,Molinia arundinacea,Molinia arundinacea,moli arun
+6898,Molinia caerulea,Molinia caerulea s.str.,moli caer
+6899,Molinia caerulea agg.,Molinia caerulea agg.,moli caer aggr
+6935,Muscari comosum,Muscari comosum,musc como
+6936,Muscari neglectum,Muscari neglectum,musc negl
+6941,Mycelis muralis,Lactuca muralis,lact mura
+6980,Myosotis arvensis,Myosotis arvensis ssp. arvensis,myos arve arve
+6990,Myosotis nemorosa,Myosotis nemorosa,myos nemo
+6991,Myosotis palustris agg.,Myosotis palustris agg.,myos palu aggr
+6992,Myosotis ramosissima,Myosotis ramosissima ssp. ramosissima,myos ramo ramo
+6994,Myosotis scorpioides,Myosotis scorpioides ssp. scorpioides,myos scor scor
+6997,Myosotis stricta,Myosotis stricta,myos stri
+6999,Myosotis sylvatica,Myosotis sylvatica s.str.,myos sylv
+7001,Myosoton aquaticum,Stellaria aquatica,stel aqua
+7036,Narcissus radiiflorus,Narcissus radiiflorus,narc radi
+7047,Nardus stricta,Nardus stricta,nard stri
+7073,Neottia nidus-avis,Neottia nidus-avis,neot nidu
+7089,Neslia paniculata,Neslia paniculata s.str.,nesl pani
+7173,Odontites luteus,Odontites luteus,odon lute
+7176,Odontites vulgaris,Odontites vulgaris,odon vulg
+7196,Oenothera biennis,Oenothera biennis s.str.,oeno bien
+7232,Omphalodes scorpioides,Omphalodes scorpioides,omph scor
+7238,Onobrychis arenaria,Onobrychis arenaria ssp. arenaria,onob aren aren
+7243,Onobrychis viciifolia,Onobrychis viciifolia s.str.,onob vici
+7246,Ononis pusilla,Ononis pusilla,onon pusi
+7248,Ononis repens ssp. procurrens,Ononis repens ssp. procurrens,onon repe proc
+7251,Ononis spinosa,Ononis spinosa s.lat.,onon spin slat
+7252,Ononis spinosa ssp. austriaca,Ononis spinosa ssp. austriaca,onon spin aust
+7253,Ononis spinosa ssp. spinosa,Ononis spinosa ssp. spinosa,onon spin spin
+7290,Ophioglossum vulgatum,Ophioglossum vulgatum s.str.,ophi vulg
+7298,Ophrys insectifera,Ophrys insectifera,ophr inse
+7307,Orchis mascula,Orchis mascula s.lat.,orch masc slat
+7309,Orchis mascula ssp. speciosa,Orchis mascula ssp. speciosa,orch masc spec
+7310,Orchis militaris,Orchis militaris,orch mili
+7311,Orchis morio,Anacamptis morio,anac mori mori
+7317,Orchis tridentata,Orchis tridentata,orch trid
+7319,Orchis ustulata,Orchis ustulata ssp. ustulata,orch ustu ustu
+7332,Origanum vulgare,Origanum vulgare ssp. vulgare,orig vulg
+7336,Orlaya grandiflora,Orlaya grandiflora,orla gran
+7340,Ornithogalum kochii,Ornithogalum kochii,orni koch
+7343,Ornithogalum pannonicum,Ornithogalum pannonicum,orni pann
+7346,Ornithogalum pyrenaicum ssp. sphaerocarpum,Loncomelos pyrenaicus ssp. sphaerocarpus,lonc pyre spha
+7347,Ornithogalum umbellatum agg.,Ornithogalum umbellatum agg.,orni umbe aggr
+7348,Ornithogalum umbellatum s.str.,Ornithogalum umbellatum s.str.,orni umbe
+42300,Ornithogalum vulgare,Ornithogalum vulgare,orni vulg
+7355,Orobanche alba,Orobanche alba,orob alba
+7362,Orobanche caryophyllacea,Orobanche caryophyllacea,orob cary
+7367,Orobanche gracilis,Orobanche gracilis,orob grac
+7372,Orobanche lutea,Orobanche lutea,orob lute
+7376,Orobanche purpurea,Phelipanche purpurea,phel purp
+7381,Orobanche teucrii,Orobanche teucrii,orob teuc
+7389,Orthilia secunda,Orthilia secunda,orth secu
+7447,Oxalis acetosella,Oxalis acetosella,oxal acet
+7453,Oxalis stricta,Oxalis stricta,oxal stri
+7527,Papaver dubium ssp. austromoravicum,Papaver dubium ssp. austromoravicum,papa dubi aust
+7531,Papaver rhoeas,Papaver rhoeas,papa rhoe
+7550,Parietaria officinalis,Parietaria officinalis,pari offi
+7552,Paris quadrifolia,Paris quadrifolia,pari quad
+7622,Parnassia palustris,Parnassia palustris,parn palu
+7628,Parthenocissus quinquefolia,Parthenocissus quinquefolia s.str.,part quin
+7634,Pastinaca sativa,Pastinaca sativa ssp. sativa,past sati sati
+7639,Paulownia tomentosa,Paulownia tomentosa,paul tome
+7654,Pedicularis palustris,Pedicularis palustris ssp. palustris,pedi palu palu
+7715,Persicaria bistorta,Persicaria bistorta,pers bist
+7716,Persicaria dubia,Persicaria mitis,pers miti
+7717,Persicaria hydropiper,Persicaria hydropiper,pers hydr
+7718,Persicaria lapathifolia,Persicaria lapathifolia s.lat.,pers lapa slat
+7720,Persicaria lapathifolia ssp. lapathifolia,Persicaria lapathifolia ssp. lapathifolia,pers lapa lapa
+50005,Persicaria mitis,Persicaria mitis,pers miti
+7726,Persicaria vivipara,Persicaria vivipara,pers vivi
+7783,Petasites albus,Petasites albus,peta albu
+7784,Petasites hybridus,Petasites hybridus,peta hybr
+7786,Petasites paradoxus,Petasites paradoxus,peta para
+7795,Petrorhagia saxifraga,Petrorhagia saxifraga,petr saxi
+7801,Peucedanum alsaticum,Peucedanum alsaticum,peuc alsa
+7805,Peucedanum carvifolia,Peucedanum carvifolia,peuc carv
+7806,Peucedanum cervaria,Cervaria rivini,cerv rivi
+7808,Peucedanum oreoselinum,Peucedanum oreoselinum,peuc oreo
+7810,Peucedanum palustre,Peucedanum palustre,peuc palu
+7865,Phalaris arundinacea,Phalaris arundinacea,phal arun
+7894,Phegopteris connectilis,Phegopteris connectilis,pheg conn
+7912,Phleum bertolonii,Phleum nodosum,phle nodo
+7916,Phleum phleoides,Phleum phleoides,phle phle
+7918,Phleum pratense,Phleum pratense s.str.,phle prat
+7941,Phragmites australis,Phragmites australis ssp. australis,phra aust
+7947,Physalis alkekengi,Physalis alkekengi s.lat.,phys alke slat
+8012,Phyteuma orbiculare,Phyteuma orbiculare s.str.,phyt orbi
+8019,Phyteuma spicatum,Phyteuma spicatum ssp. spicatum,phyt spic spic
+8026,Picea abies,Picea abies,pice abie
+8030,Picris hieracioides,Picris hieracioides s.lat.,picr hier slat
+8039,Pimpinella major,Pimpinella major var. major,pimp majo majo
+8040,Pimpinella nigra,Pimpinella saxifraga ssp. nigra,pimp saxi nigr
+8042,Pimpinella saxifraga s.str.,Pimpinella saxifraga ssp. saxifraga,pimp saxi saxi
+8049,Pinguicula alpina,Pinguicula alpina,ping alpi
+8051,Pinguicula vulgaris,Pinguicula vulgaris,ping vulg
+8057,Pinus nigra,Pinus nigra ssp. nigra,pinu nigr nigr
+8058,Pinus sylvestris,Pinus sylvestris,pinu sylv
+8064,Piptatherum virescens,Piptatherum virescens,pipt vire
+8150,Plantago lanceolata,Plantago lanceolata,plan lanc
+8151,Plantago major,Plantago major ssp. major,plan majo majo
+8153,Plantago major ssp. major,Plantago major ssp. major,plan majo majo
+8156,Plantago maritima,Plantago maritima,plan mari
+8158,Plantago media,Plantago media,plan medi
+8164,Platanthera bifolia,Platanthera bifolia,plat bifo
+8167,Platanthera chlorantha,Platanthera chlorantha,plat chlo
+8194,Pleurospermum austriacum,Pleurospermum austriacum,pleu aust
+8200,Poa alpina,Poa alpina,poa alpi
+8201,Poa angustifolia,Poa angustifolia,poa angu
+8203,Poa annua,Poa annua ssp. annua,poa annu
+8205,Poa badensis,Poa badensis,poa bade
+8206,Poa bulbosa,Poa bulbosa s.str.,poa bulb
+8209,Poa compressa,Poa compressa,poa comp
+8218,Poa nemoralis,Poa nemoralis,poa nemo
+8217,Poa nemoralis agg.,Poa nemoralis agg.,poa nemo aggr
+8219,Poa palustris,Poa palustris,poa palu
+8222,Poa pratensis,Poa pratensis,poa prat
+8221,Poa pratensis agg.,Poa pratensis agg.,poa prat aggr
+8225,Poa stiriaca,Poa stiriaca,poa stir
+8226,Poa supina,Poa supina,poa supi
+8227,Poa trivialis,Poa trivialis,poa triv
+8364,Polygala amarella,Polygala amarella,poly amar ella
+8365,Polygala chamaebuxus,Polygala chamaebuxus,poly cham
+8366,Polygala comosa,Polygala comosa,poly como
+8367,Polygala major,Polygala major,poly majo
+8368,Polygala serpyllifolia,Polygala serpyllifolia,poly serp
+8369,Polygala vulgaris,Polygala vulgaris s.lat.,poly vulg slat
+8371,Polygala vulgaris ssp. vulgaris,Polygala vulgaris ssp. vulgaris,poly vulg vulg
+8373,Polygonatum latifolium,Polygonatum latifolium,poly lati
+8374,Polygonatum multiflorum,Polygonatum multiflorum,poly mult
+8375,Polygonatum odoratum,Polygonatum odoratum,poly odor
+8376,Polygonatum verticillatum,Polygonatum verticillatum,poly vert
+8381,Polygonum aviculare,Polygonum aviculare s.lat.,poly avic slat
+8382,Polygonum bellardii,Polygonum bellardii,poly bell
+8388,Polypodium vulgare,Polypodium vulgare,poly vule
+8400,Polystichum aculeatum,Polystichum aculeatum s.str.,poly acul
+8404,Polystichum lonchitis,Polystichum lonchitis,poly lonc
+8414,Polytrichum commune,Polytrichum commune,poly comm
+8419,Polytrichum formosum,Polytrichum formosum,poly form
+8427,Populus alba,Populus alba,popu alba
+50167,Populus canadensis,Populus × canadensis s.lat.,popu cana
+50168,Populus canescens,Populus × canescens,popu cane
+8428,Populus nigra,Populus nigra,popu nigr
+8429,Populus tremula,Populus tremula,popu trem
+8430,Populus x canadensis,Populus × canadensis s.lat.,popu cana
+8515,Potentilla alba,Potentilla alba,pote alba
+8518,Potentilla anserina,Potentilla anserina,pote anse anse
+50001,Potentilla arenaria,Potentilla incana,pote inca
+8520,Potentilla argentea,Potentilla argentea s.lat.,pote arge slat
+8522,Potentilla aurea,Potentilla aurea,pote aure
+8530,Potentilla erecta,Potentilla erecta,pote erec
+8536,Potentilla incana,Potentilla incana,pote inca
+8542,Potentilla neglecta,Potentilla neglecta,pote negl
+8544,Potentilla norvegica,Potentilla norvegica,pote norv
+8549,Potentilla pusilla,Potentilla pusilla,pote pusi
+8550,Potentilla recta,Potentilla recta s.str.,pote rect
+8551,Potentilla reptans,Potentilla reptans,pote rept
+8554,Potentilla sterilis,Potentilla sterilis,pote ster
+8583,Prenanthes purpurea,Prenanthes purpurea,pren purp
+8590,Primula elatior,Primula elatior s.str.,prim elat
+8592,Primula farinosa,Primula farinosa,prim fari
+8599,Primula veris,Primula veris ssp. veris,prim veri veri
+8605,Primula vulgaris,Primula vulgaris ssp. vulgaris,prim vulg vulg
+8648,Prunella grandiflora,Prunella grandiflora,prun gran
+8650,Prunella vulgaris,Prunella vulgaris,prun vulg
+8653,Prunus avium,Prunus avium s.lat.,prun aviu slat
+8659,Prunus domestica ssp. insititia,Prunus domestica ssp. insititia,prun dome insi
+8661,Prunus fruticosa,Prunus fruticosa,prun frut
+8662,Prunus mahaleb,Prunus mahaleb,prun maha
+8663,Prunus padus,Prunus padus ssp. padus,prun padu padu
+8664,Prunus padus ssp. padus,Prunus padus ssp. padus,prun padu padu
+8669,Prunus spinosa,Prunus spinosa,prun spin
+8668,Prunus spinosa agg.,Prunus spinosa agg.,prun spin aggr
+8702,Pseudolysimachion longifolium,Veronica maritima,vero mari
+8704,Pseudolysimachion spicatum,Veronica spicata s.str.,vero spic
+8709,Pseudorchis albida,Pseudorchis albida s.lat.,pseu albi slat
+8738,Pteridium aquilinum,Pteridium aquilinum,pter aqui
+8765,Puccinellia distans,Puccinellia distans s.str.,pucc dist
+8767,Puccinellia limosa,Puccinellia limosa,pucc limo
+8768,Puccinellia peisonis,Puccinellia peisonis,pucc peis
+8771,Pulicaria dysenterica,Pulicaria dysenterica ssp. dysenterica,puli dyse dyse
+8779,Pulmonaria mollis,Pulmonaria mollis s.lat.,pulm moll slat
+8782,Pulmonaria obscura,Pulmonaria obscura,pulm obsc
+8784,Pulmonaria officinalis,Pulmonaria officinalis s.str.,pulm offi
+8785,Pulmonaria stiriaca,Pulmonaria stiriaca,pulm stir
+8792,Pulsatilla grandis,Pulsatilla grandis,puls gran
+8796,Pulsatilla pratensis ssp. nigricans,Pulsatilla pratensis ssp. nigricans,puls prat nigr
+8844,Pyrus pyraster,Pyrus pyraster,pyru pyra
+8848,Quercus cerris,Quercus cerris,quer cerr
+8850,Quercus petraea ssp. petraea,Quercus petraea s.lat.,quer petr
+8854,Quercus pubescens s.str.,Quercus pubescens ssp. pubescens,quer pube pube
+8855,Quercus robur,Quercus robur,quer robu
+8915,Ranunculus aconitifolius,Ranunculus aconitifolius,ranu acon
+8916,Ranunculus acris,Ranunculus acris ssp. acris,ranu acri acri
+8924,Ranunculus auricomus,Ranunculus auricomus agg.,ranu auri aggr
+8925,Ranunculus auricomus s.lat.,Ranunculus auricomus agg.,ranu auri aggr
+8928,Ranunculus bulbosus,Ranunculus bulbosus s.str.,ranu bulb
+50107,Ranunculus ficaria,Ficaria verna ssp. verna,fica vern vern
+8938,Ranunculus flammula,Ranunculus flammula s.str.,ranu flam
+8945,Ranunculus lanuginosus,Ranunculus lanuginosus,ranu lanu
+8949,Ranunculus montanus,Ranunculus montanus s.str.,ranu mont
+8976,Ranunculus nemorosus,Ranunculus nemorosus,ranu nemo
+8955,Ranunculus platanifolius,Ranunculus platanifolius,ranu plat
+8957,Ranunculus polyanthemophyllus,Ranunculus polyanthemophyllus,ranu poly llus
+8959,Ranunculus polyanthemos,Ranunculus polyanthemos s.str.,ranu poly emos
+8963,Ranunculus repens,Ranunculus repens,ranu repe
+9034,Reseda lutea,Reseda lutea ssp. lutea,rese lute lute
+9049,Rhamnus cathartica,Rhamnus cathartica,rham cath
+9060,Rhinanthus alectorolophus,Rhinanthus alectorolophus ssp. alectorolophus,rhin alec alec
+9062,Rhinanthus borbasii,Rhinanthus borbasii,rhin borb
+9066,Rhinanthus glacialis,Rhinanthus glacialis,rhin glac
+9067,Rhinanthus minor,Rhinanthus minor,rhin mino
+9069,Rhinanthus serotinus,Rhinanthus serotinus s.str.,rhin sero
+9159,Rhododendron hirsutum,Rhododendron hirsutum,rhod hirs
+9168,Rhynchospora alba,Rhynchospora alba,rhyn alba
+9194,Ribes alpinum,Ribes alpinum,ribe alpi
+9195,Ribes aureum,Ribes aureum,ribe aure
+9203,Ribes sanguineum,Ribes sanguineum,ribe sang
+9201,Ribes uva-crispa,Ribes uva-crispa s.lat.,ribe uvac slat
+9204,Ribes uva-crispa ssp. grossularia,Ribes uva-crispa ssp. grossularia,ribe uvac gros
+9205,Ribes uva-crispa ssp. uva-crispa,Ribes uva-crispa ssp. uva-crispa,ribe uvac uvac
+9336,Robinia pseudacacia,Robinia pseudacacia,robi pseu
+9345,Rorippa amphibia,Rorippa amphibia,rori amph
+9352,Rorippa sylvestris,Rorippa sylvestris s.str.,rori sylv
+9362,Rosa agrestis,Rosa agrestis,rosa agre
+9364,Rosa andegavensis,Rosa canina var. andegavensis,rosa cani ande
+9365,Rosa arvensis,Rosa arvensis,rosa arve
+9371,Rosa canina s.lat. (= agg.),Rosa canina agg.,rosa cani aggr
+9370,Rosa canina s.latiss.,Rosa canina agg.,rosa cani aggr
+9379,Rosa gallica,Rosa gallica,rosa gall
+9384,Rosa micrantha,Rosa micrantha,rosa micr
+9389,Rosa pendulina,Rosa pendulina,rosa pend
+9390,Rosa pimpinellifolia,Rosa spinosissima,rosa spin
+9437,Rubus caesius,Rubus caesius,rubu caes
+9451,Rubus dollnensis,Rubus dollnensis,rubu doll
+9459,Rubus fruticosus agg.,Rubus fruticosus agg.,rubu frut aggr
+9473,Rubus hirtus s.lat.,Rubus hirtus s.lat.,rubu hirt slat
+9476,Rubus idaeus,Rubus idaeus,rubu idae
+9510,Rubus saxatilis,Rubus saxatilis,rubu saxa
+9512,Rubus schleicheri,Rubus schleicheri,rubu schl
+9539,Rumex acetosa,Rumex acetosa,rume acet osa
+9540,Rumex acetosella s.lat.,Rumex acetosella s.lat.,rume acet slat
+9545,Rumex alpestris,Rumex alpestris,rume alpe
+9552,Rumex crispus,Rumex crispus,rume cris
+9557,Rumex maritimus,Rumex maritimus,rume mari
+9559,Rumex obtusifolius,Rumex obtusifolius s.lat.,rume obtu slat
+9564,Rumex palustris,Rumex palustris,rume palu
+9573,Rumex sanguineus,Rumex sanguineus,rume sang
+9574,Rumex scutatus,Rumex scutatus,rume scut
+9576,Rumex thyrsiflorus,Rumex thyrsiflorus,rume thyr
+9617,Salix alba,Salix alba,sali alba
+9620,Salix appendiculata,Salix appendiculata s.str.,sali appe
+9623,Salix aurita,Salix aurita,sali auri
+9628,Salix caprea,Salix caprea,sali capr
+9630,Salix cinerea,Salix cinerea s.str.,sali cine
+9633,Salix eleagnos,Salix eleagnos ssp. eleagnos,sali elea elea
+9636,Salix fragilis,Salix fragilis (s.str.),sali frag
+9648,Salix myrsinifolia,Salix myrsinifolia ssp. myrsinifolia,sali myrs
+9653,Salix purpurea,Salix purpurea,sali purp
+9654,Salix repens,Salix repens s.lat.,sali repe slat
+50169,Salix rubens,Salix × rubens,sali rube
+9678,Salvia glutinosa,Salvia glutinosa,salv glut
+9679,Salvia nemorosa,Salvia nemorosa,salv nemo
+9681,Salvia pratensis,Salvia pratensis ssp. pratensis,salv prat prat
+9684,Salvia verticillata,Salvia verticillata,salv vert
+9692,Sambucus ebulus,Sambucus ebulus,samb ebul
+9693,Sambucus nigra,Sambucus nigra,samb nigr
+9694,Sambucus racemosa,Sambucus racemosa,samb race
+9699,Sanguisorba minor,Sanguisorba minor s.lat.,sang mino slat
+9703,Sanguisorba officinalis,Sanguisorba officinalis,sang offi
+9705,Sanicula europaea,Sanicula europaea,sani euro
+9715,Saponaria officinalis,Saponaria officinalis,sapo offi
+9756,Saxifraga bulbifera,Saxifraga bulbifera,saxi bulb
+9776,Saxifraga mutata,Saxifraga mutata,saxi muta
+9784,Saxifraga rotundifolia,Saxifraga rotundifolia ssp. rotundifolia,saxi rotu
+9795,Saxifraga tridactylites,Saxifraga tridactylites,saxi trid
+9807,Scabiosa canescens,Scabiosa canescens,scab cane
+9809,Scabiosa columbaria,Scabiosa columbaria s.str.,scab colu
+9810,Scabiosa lucida,Scabiosa lucida ssp. lucida,scab luci luci
+9811,Scabiosa ochroleuca,Scabiosa ochroleuca,scab ochr
+9909,Schoenus ferrugineus,Schoenus ferrugineus,scho ferr
+9910,Schoenus nigricans,Schoenus nigricans,scho nigr
+9912,Scilla bifolia agg.,Scilla bifolia agg.,scil bifo aggr
+9913,Scilla bifolia s.str.,Scilla bifolia s.str.,scil bifo
+9916,Scilla vindobonensis,Scilla vindobonensis,scil vind
+9922,Scirpus sylvaticus,Scirpus sylvaticus,scir sylv
+9973,Scorzonera austriaca,Scorzonera austriaca,scor aust
+9974,Scorzonera cana,Scorzonera cana,scor cana
+9975,Scorzonera hispanica,Scorzonera hispanica,scor hisp
+9976,Scorzonera humilis,Scorzonera humilis,scor humi
+9979,Scorzonera purpurea,Scorzonera purpurea,scor purp
+9985,Scrophularia nodosa,Scrophularia nodosa,scro nodo
+9987,Scrophularia umbrosa,Scrophularia umbrosa s.lat.,scro umbr slat
+9992,Scutellaria altissima,Scutellaria altissima,scut alti
+9993,Scutellaria galericulata,Scutellaria galericulata,scut gale
+10005,Securigera varia,Securigera varia,secu vari
+10008,Sedum acre,Sedum acre,sedu acre
+10010,Sedum album,Sedum album,sedu albu
+10014,Sedum atratum ssp. atratum,Sedum atratum ssp. atratum,sedu atra atra
+10021,Sedum maximum,Hylotelephium maximum,hylo maxi
+10026,Sedum sexangulare,Sedum sexangulare,sedu sexa
+10042,Selaginella helvetica,Selaginella helvetica,sela helv
+10043,Selaginella selaginoides,Selaginella selaginoides,sela sela
+10062,Selinum carvifolia,Selinum carvifolia,seli carv
+10083,Senecio abrotanifolius,Senecio abrotanifolius var. abrotanifolius,sene abro abro
+10085,Senecio aquaticus,Senecio aquaticus s.str.,sene aqua
+10091,Senecio erraticus,Senecio erraticus,sene erra
+10096,Senecio germanicus,Senecio nemorensis s.lat.,sene nemo slat
+10105,Senecio jacobaea,Senecio jacobaea,sene jaco
+10107,Senecio ovatus,Senecio ovatus ssp. ovatus,sene ovat ovat
+10109,Senecio paludosus,Senecio paludosus,sene palu
+10111,Senecio sarracenicus,Senecio sarracenicus,sene sarr
+10112,Senecio subalpinus,Senecio subalpinus,sene suba
+10114,Senecio vernalis,Senecio vernalis,sene vern
+10115,Senecio viscosus,Senecio viscosus,sene visc
+10126,Serratula tinctoria,Serratula tinctoria s.str.,serr tinc
+10128,Seseli annuum,Seseli annuum s.str.,sese annu
+10129,Seseli austriacum,Seseli austriacum,sese aust
+10132,Seseli hippomarathrum,Seseli hippomarathrum,sese hipp
+10133,Seseli libanotis,Seseli libanotis ssp. libanotis,sese liba liba
+10134,Seseli osseum,Seseli osseum,sese osse
+10141,Sesleria albicans,Sesleria caerulea s.str.,sesl caer
+10148,Sesleria uliginosa,Sesleria uliginosa,sesl ulig
+10155,Setaria pumila,Setaria pumila,seta pumi
+10177,Silaum silaus,Silaum silaus,sila sila
+10190,Silene dioica,Silene dioica,sile dioi
+10197,Silene latifolia,Silene latifolia ssp. alba,sile lati alba
+10198,Silene latifolia ssp. alba,Silene latifolia ssp. alba,sile lati alba
+10201,Silene multiflora,Silene multiflora,sile mult
+10205,Silene nutans s.lat.,Silene nutans s.lat.,sile nuta slat
+10207,Silene nutans ssp. nutans,Silene nutans ssp. nutans,sile nuta nuta
+10208,Silene otites,Silene otites s.lat.,sile otit slat
+10225,Silene vulgaris,Silene vulgaris s.lat.,sile vulg slat
+10227,Silene vulgaris ssp. glareosa,Silene vulgaris ssp. glareosa,sile vulg glar
+10242,Sisymbrium altissimum,Sisymbrium altissimum,sisy alti
+10245,Sisymbrium loeselii,Sisymbrium loeselii,sisy loes
+10246,Sisymbrium officinale,Sisymbrium officinale,sisy offi
+10247,Sisymbrium orientale,Sisymbrium orientale,sisy orie
+10249,Sisymbrium strictissimum,Sisymbrium strictissimum,sisy stri
+10267,Solanum dulcamara,Solanum dulcamara,sola dulc
+10272,Solanum nigrum,Solanum nigrum s.lat.,sola nigr slat
+10288,Soldanella alpina,Soldanella alpina,sold alpi
+10296,Soldanella montana,Soldanella montana s.str.,sold mont
+10305,Solidago gigantea,Solidago gigantea ssp. serotina,soli giga
+10307,Solidago virgaurea,Solidago virgaurea ssp. virgaurea,soli virg virg
+10323,Sonchus arvensis ssp. arvensis,Sonchus arvensis ssp. arvensis,sonc arve arve
+10324,Sonchus arvensis ssp. uliginosus,Sonchus arvensis ssp. uliginosus,sonc arve ulig
+10325,Sonchus asper,Sonchus asper ssp. asper,sonc aspe aspe
+10327,Sonchus oleraceus,Sonchus oleraceus,sonc oler
+10335,Sorbus aria,Sorbus aria s.str.,sorb aria
+10337,Sorbus aucuparia,Sorbus aucuparia ssp. aucuparia,sorb aucu aucu
+10344,Sorbus domestica,Sorbus domestica,sorb dome
+10350,Sorbus torminalis,Sorbus torminalis,sorb torm
+10458,Sphagnum sp.,Sphagnum sp.,spha spec ies
+10520,Stachys alpina,Stachys alpina,stac alpi
+10526,Stachys palustris,Stachys palustris,stac palu
+10528,Stachys recta,Stachys recta s.lat.,stac rect slat
+10530,Stachys sylvatica,Stachys sylvatica,stac sylv
+10533,Staphylea pinnata,Staphylea pinnata,stap pinn
+10561,Stellaria alsine,Stellaria alsine,stel alsi
+10562,Stellaria graminea,Stellaria graminea,stel gram
+10563,Stellaria holostea,Stellaria holostea,stel holo
+10565,Stellaria media,Stellaria media s.str.,stel medi
+10568,Stellaria neglecta,Stellaria neglecta ssp. neglecta,stel negl negl
+10570,Stellaria nemorum s.str.,Stellaria nemorum s.str.,stel nemo
+10632,Stipa capillata,Stipa capillata,stip capi
+10635,Stipa eriocaulis,Stipa eriocaulis,stip erio
+10636,Stipa eriocaulis ssp. austriaca,Stipa eriocaulis,stip erio
+10638,Stipa joannis,Stipa pennata s.str.,stip penn
+50040,Stipa pennata sensu orig.,Stipa pennata s.str.,stip penn
+10662,Suaeda pannonica sensu orig.,Suaeda pannonica,suae pann
+10666,Succisa pratensis,Succisa pratensis,succ prat
+10668,Succisella inflexa,Succisella inflexa,succ infl
+10670,Swertia perennis,Swertia perennis,swer pere
+10679,Symphytum officinale,Symphytum officinale,symp offi
+10685,Symphytum tuberosum,Symphytum tuberosum s.lat.,symp tube slat
+10707,Tanacetum corymbosum,Tanacetum corymbosum s.lat.,tana cory slat
+10710,Tanacetum parthenium,Tanacetum parthenium,tana part
+10711,Tanacetum vulgare,Tanacetum vulgare,tana vulg
+50042,Taraxacum laevigatum agg.,Taraxacum sect. Erythrosperma,tara sect eryt
+50004,Taraxacum officinale agg.,Taraxacum sect. Ruderalia,tara sect rude
+10966,Taraxacum sect. Erythrosperma,Taraxacum sect. Erythrosperma,tara sect eryt
+10973,Taraxacum sect. Ruderalia,Taraxacum sect. Ruderalia,tara sect rude
+11035,Taxus baccata,Taxus baccata,taxu bacc
+11065,Tephroseris crispa,Tephroseris crispa,teph cris
+11069,Tephroseris integrifolia ssp. integrifolia,Tephroseris integrifolia ssp. integrifolia,teph inte inte
+11102,Teucrium chamaedrys,Teucrium chamaedrys ssp. chamaedrys,teuc cham
+11103,Teucrium montanum,Teucrium montanum,teuc mont
+11114,Thalictrum aquilegiifolium,Thalictrum aquilegiifolium,thal aqui
+11115,Thalictrum flavum,Thalictrum flavum,thal flav
+11117,Thalictrum lucidum,Thalictrum lucidum,thal luci
+11119,Thalictrum minus agg.,Thalictrum minus s.lat.,thal minu slat
+11118,Thalictrum minus s.lat.,Thalictrum minus s.lat.,thal minu slat
+11210,Thelypteris limbosperma,Thelypteris limbosperma,thel limb
+11215,Thesium alpinum,Thesium alpinum,thes alpi
+11219,Thesium linophyllon,Thesium linophyllon,thes lino
+11221,Thesium pyrenaicum ssp. alpestre,Thesium pyrenaicum ssp. alpestre,thes pyre alpe
+11223,Thesium ramosum,Thesium ramosum,thes ramo
+11233,Thlaspi goesingense,Noccaea goesingensis,nocc goes
+11237,Thlaspi perfoliatum,Microthlaspi perfoliatum,micr perf
+11263,Thymus kosteleckyanus,Thymus kosteleckyanus,thym kost
+11264,Thymus odoratissimus,Thymus odoratissimus,thym odor
+11268,Thymus praecox,Thymus praecox s.lat.,thym prae slat
+11267,Thymus praecox agg.,Thymus praecox s.lat.,thym prae slat
+11269,Thymus praecox ssp. polytrichus,Thymus praecox ssp. polytrichus,thym prae poly
+11270,Thymus praecox ssp. praecox,Thymus praecox ssp. praecox,thym prae prae
+11273,Thymus pulegioides,Thymus pulegioides s.lat.,thym pule slat
+11275,Thymus pulegioides ssp. chamaedrys,Thymus pulegioides ssp. pulegioides,thym pule pule
+11287,Tilia cordata,Tilia cordata,tili cord
+11288,Tilia platyphyllos,Tilia platyphyllos,tili plat
+11305,Tofieldia calyculata,Tofieldia calyculata,tofi caly
+11350,Torilis japonica,Torilis japonica s.str.,tori japo
+11416,Tragopogon dubius,Tragopogon dubius,trag dubi
+11418,Tragopogon orientalis,Tragopogon orientalis,trag orie
+11448,Traunsteinera globosa,Traunsteinera globosa,trau glob
+11461,Trichophorum alpinum,Trichophorum alpinum,tric alpi
+11462,Trichophorum cespitosum,Trichophorum cespitosum ssp. cespitosum,tric cesp cesp
+11477,Trifolium alpestre,Trifolium alpestre,trif alpe
+11480,Trifolium arvense,Trifolium arvense,trif arve
+11484,Trifolium campestre,Trifolium campestre,trif camp
+11486,Trifolium dubium,Trifolium dubium s.str.,trif dubi
+11489,Trifolium hybridum,Trifolium hybridum s.lat.,trif hybr slat
+11496,Trifolium medium,Trifolium medium ssp. medium,trif medi medi
+11500,Trifolium montanum,Trifolium montanum ssp. montanum,trif mont mont
+11504,Trifolium ochroleucon,Trifolium ochroleucon,trif ochr
+11507,Trifolium patens,Trifolium patens,trif pate
+11508,Trifolium pratense,Trifolium pratense ssp. pratense,trif prat prat
+11513,Trifolium repens,Trifolium repens ssp. repens,trif repe repe
+11518,Trifolium rubens,Trifolium rubens,trif rube
+11551,Trinia glauca,Trinia glauca,trin glau
+11555,Tripleurospermum inodorum,Tripleurospermum inodorum,trip inod
+11564,Trisetum flavescens,Trisetum flavescens ssp. flavescens,tris flav flav
+11583,Trollius europaeus,Trollius europaeus,trol euro
+11592,Tussilago farfara,Tussilago farfara,tuss farf
+11594,Typha angustifolia,Typha angustifolia,typh angu
+11602,Ulmus glabra,Ulmus glabra,ulmu glab
+11603,Ulmus laevis,Ulmus laevis,ulmu laev
+11604,Ulmus minor,Ulmus minor ssp. minor,ulmu mino mino
+11644,Urtica dioica,Urtica dioica ssp. dioica,urti dioi dioi
+11732,Vaccinium gaultherioides,Vaccinium gaultherioides,vacc gaul
+11735,Vaccinium myrtillus,Vaccinium myrtillus,vacc myrt
+11737,Vaccinium oxycoccos,Vaccinium oxycoccos s.str.,vacc oxyc
+11740,Vaccinium vitis-idaea,Vaccinium vitis-idaea,vacc viti
+11745,Valeriana dioica,Valeriana dioica,vale dioi dioi
+11749,Valeriana officinalis,Valeriana officinalis s.lat.,vale offi slat
+11748,Valeriana officinalis agg.,Valeriana officinalis agg.,vale offi aggr
+11754,Valeriana saxatilis,Valeriana saxatilis,vale saxa
+11757,Valeriana tripteris,Valeriana tripteris,vale trip
+11759,Valeriana wallrothii,Valeriana officinalis ssp. tenuifolia,vale offi tenu
+11765,Valerianella locusta,Valerianella locusta,vale locu
+11775,Veratrum album,Veratrum album ssp. album,vera albu albu
+11777,Veratrum album ssp. lobelianum,Veratrum album ssp. lobelianum,vera albu lobe
+11778,Veratrum nigrum,Veratrum nigrum,vera nigr
+50023,Verbascum austriacum,Verbascum chaixii ssp. austriacum,verb chai aust
+11781,Verbascum blattaria,Verbascum blattaria,verb blat
+11783,Verbascum chaixii ssp. austriacum,Verbascum chaixii ssp. austriacum,verb chai aust
+11786,Verbascum lychnitis,Verbascum lychnitis,verb lych
+11787,Verbascum nigrum,Verbascum nigrum,verb nigr
+11788,Verbascum phlomoides,Verbascum phlomoides,verb phlo
+11789,Verbascum phoeniceum,Verbascum phoeniceum,verb phoe
+11794,Verbascum thapsus,Verbascum thapsus s.str.,verb thap
+11799,Verbena officinalis,Verbena officinalis,verb offi
+11810,Veronica anagallis-aquatica,Veronica anagallis-aquatica s.str.,vero anag tica
+11813,Veronica arvensis,Veronica arvensis,vero arve
+11816,Veronica beccabunga,Veronica beccabunga,vero becc
+11819,Veronica catenata,Veronica catenata,vero cate
+11822,Veronica chamaedrys,Veronica chamaedrys ssp. chamaedrys,vero cham cham
+11823,Veronica chamaedrys ssp. chamaedrys,Veronica chamaedrys ssp. chamaedrys,vero cham cham
+11826,Veronica filiformis,Veronica filiformis,vero fili
+11830,Veronica hederifolia,Veronica hederifolia agg.,vero hede aggr
+11832,Veronica montana,Veronica montana,vero mont
+11833,Veronica officinalis,Veronica officinalis,vero offi
+11835,Veronica peregrina,Veronica peregrina,vero pere
+11841,Veronica prostrata,Veronica prostrata s.str.,vero pros
+11844,Veronica serpyllifolia,Veronica serpyllifolia s.lat.,vero serp lat
+11847,Veronica sublobata,Veronica sublobata,vero subl
+11848,Veronica teucrium,Veronica teucrium,vero teuc
+11851,Veronica urticifolia,Veronica urticifolia,vero urti
+11854,Veronica vindobonensis,Veronica vindobonensis,vero vind
+12023,Viburnum lantana,Viburnum lantana,vibu lant
+12024,Viburnum opulus,Viburnum opulus,vibu opul
+12026,Vicia angustifolia,Vicia angustifolia s.lat.,vici angu slat
+12027,Vicia angustifolia ssp. angustifolia,Vicia angustifolia ssp. angustifolia,vici angu angu
+12031,Vicia cassubica,Vicia cassubica,vici cass
+12034,Vicia cracca,Vicia cracca s.str.,vici crac
+12036,Vicia dumetorum,Vicia dumetorum,vici dume
+12041,Vicia hirsuta,Vicia hirsuta,vici hirs
+12043,Vicia lathyroides,Vicia lathyroides,vici lath
+12048,Vicia oroboides,Vicia oroboides,vici orob ides
+12050,Vicia pannonica ssp. pannonica,Vicia pannonica ssp. pannonica,vici pann pann
+12056,Vicia sepium,Vicia sepium,vici sepi
+12060,Vicia tenuifolia,Vicia tenuifolia,vici tenu
+12061,Vicia tetrasperma,Vicia tetrasperma s.str.,vici tetr
+12070,Vinca minor,Vinca minor,vinc mino
+12072,Vincetoxicum hirundinaria,Vincetoxicum hirundinaria,vinc hiru
+12076,Viola alba,Viola alba s.lat.,viol alba slat
+12081,Viola arvensis,Viola arvensis s.lat.,viol arve slat
+12089,Viola canina,Viola canina s.lat.,viol cani slat
+12093,Viola collina,Viola collina,viol coll
+12097,Viola hirta,Viola hirta,viol hirt
+12101,Viola mirabilis,Viola mirabilis,viol mira
+12103,Viola odorata,Viola odorata,viol odor
+12104,Viola palustris,Viola palustris,viol palu
+12107,Viola pumila,Viola pumila,viol pumi
+12109,Viola reichenbachiana,Viola reichenbachiana,viol reic
+12110,Viola riviniana,Viola riviniana,viol rivi
+12112,Viola stagnina,Viola stagnina,viol stag
+12113,Viola suavis,Viola suavis,viol suav
+12116,Viola tricolor,Viola tricolor s.lat.,viol tric slat
+12176,Willemetia stipitata,Willemetia stipitata ssp. stipitata,will stip stip
+12190,Wulfenia sp.,,
