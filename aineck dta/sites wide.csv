@@ -1,4 +1,4 @@
-plot,cov,tcov1,tcov2,scov,hcov,mcov,soil,stones,rock,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,date,alliance.code,alliance,association,comment,altitude,latitude,longitude,accuracy,location,observer
+plot,cov,tcov1,tcov2,scov,hcov,mcov,soil,stones,rock,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,date,alliance.code,alliance,association,comment,elevation,latitude,longitude,accuracy,location,observer
 an01,60,0,0,0,50,15,20,20,0,0,0,0,0.25,0.02,4,4,E,25,2011-07-31,UNC,unclassified,unclassified,unc smp,2127,47.062215N,13.645439E,5,NE Gipfel Aineck,T. Eberl & R. Kaiser
 an02,100,0,0,90,85,25,0,0,0,0,0,2.5,0.4,0.1,8,8,E,20,2011-07-31,MUG-01A,Pinion mugo Pawłowski et al. 1928,Rhododendro ferruginei-Pinetum prostratae,rho fer pin pro,2135,47.061883N,13.645476E,5,NE Gipfel Aineck,T. Eberl & R. Kaiser
 an03,90,0,0,0,60,40,3,0,7,0,0,0,0.15,0.05,4,4,E,30,2011-07-31,LOI-01A,Loiseleurio procumbentis-Vaccinion Br.-Bl. in Br.-Bl. et Jenny 1926,Loiseleurio-Cetrarietum,loi cet,2138,47.061592N,13.645084E,5,NE Gipfel Aineck,T. Eberl & R. Kaiser

@@ -1,4 +1,4 @@
-plot,cov,exp,slope,date,latitude,longitude,altitude,alliance.code,alliance,bark,dbh,exp.trunk,forest.type,geomorphology,pl.lower.limit,pl.upper.limit,pl.width,substrate,vegetation,comment
+plot,cov,exp,slope,date,latitude,longitude,elevation,alliance.code,alliance,bark,dbh,exp.trunk,forest.type,geomorphology,pl.lower.limit,pl.upper.limit,pl.width,substrate,vegetation,comment
 1,99.4,90,0,2006-08-23,47.7833333333N,14.3833333333E,606,UNC,unclassified,2,90,180,2,3,0,220,20,fagu sylv,3,
 2,61.7,,1,2006-08-23,47.7833333333N,14.3833333333E,674,UNC,unclassified,3,40,90,3,3,160,200,20,frax exce,3,
 3,77.1,157.5,0,2006-08-24,47.8333333333N,14.4166666667E,467,UNC,unclassified,3,25,135,5,3,20,180,10,acer pseu,2,

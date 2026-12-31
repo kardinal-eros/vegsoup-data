@@ -16,7 +16,7 @@ Y <- read.delim(file, colClasses = "character")
 names(Y)[1] <- "plot"
 
 #	merge from attributes
-Y$altitude <- a$"Meereshöhe"
+Y$elevation <- a$"Meereshöhe"
 Y$expo <- a$"Exposition"
 Y$slope <- a$"Hangneigung"
 Y$htl1 <- a$"Höhe max BS in m"

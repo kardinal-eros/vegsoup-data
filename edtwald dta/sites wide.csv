@@ -1,4 +1,4 @@
-plot,cov,tcov1,tcov2,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,stones,bare,soil,date,altitude,accuracy,latitude,longitude,alliance.code,alliance,association,observer,location
+plot,cov,tcov1,tcov2,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,stones,bare,soil,date,elevation,accuracy,latitude,longitude,alliance.code,alliance,association,observer,location
 ew01,99,95,0,1,1,91,15,0,1,"0,1","0,2",16,16,F,0,0,0,0,,2012-09-22,559,5,48.556192,13.529440,PIC-01A,Piceion excelsae Pawłowski et al. 1928,Bazzanio-Piceetum  Br.Bl. & Sissingh 1939,R. Kaiser & T. Eberl,Edtwald SSE Freinberg
 ew02,98,92,0,0,1,92,16,0,0,"0,1","0,3",16,16,F,0,0,0,0,,2012-09-22,552,5,48.555734,13.528951,PIC-01A,Piceion excelsae Pawłowski et al. 1928,Bazzanio-Piceetum  Br.Bl. & Sissingh 1939,R. Kaiser & T. Eberl,Edtwald SSE Freinberg
 ew03,99,90,0,2,30,98,22,0,2,"0,1","0,3",16,16,F,0,0,0,0,,2012-09-22,530,5,48.555650,13.528091,PIC-01A,Piceion excelsae Pawłowski et al. 1928,Bazzanio-Piceetum  Br.Bl. & Sissingh 1939,R. Kaiser & T. Eberl,Edtwald SSE Freinberg

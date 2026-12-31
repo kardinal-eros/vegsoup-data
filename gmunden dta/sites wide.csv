@@ -1,4 +1,4 @@
-plot,cov,tcov,scov,hcov,mcov,htl,hsl,hhl1,hhl2,plsx,plsy,expo,slope,date,latitude,longitude,accuracy,altitude,alliance.code,alliance,suballiance,association,type,comments,location,observer
+plot,cov,tcov,scov,hcov,mcov,htl,hsl,hhl1,hhl2,plsx,plsy,expo,slope,date,latitude,longitude,accuracy,elevation,alliance.code,alliance,suballiance,association,type,comments,location,observer
 gm10a,90,90,0,1,2,25,0,0.4,0.7,20,20,N,10,2008-05-31,47.918252N,13.758623E,10,698,PIC-01A,Piceion excelsae Pawłowski et al. 1928,,Luzulo luzoloides-Piceetum Br.-Bl. et Sissingh 1939,Vaccinio-Piceetea,,"Pinsdorfberg, W Steinbruch Steinbichl",T. Eberl & R. Kaiser
 gm10b,85,60,10,20,40,20,3,0.5,1,15,15,N,10,2008-05-31,47.917985N,13.757510E,10,733,PIC-01A,Piceion excelsae Pawłowski et al. 1928,,Luzulo luzoloides-Piceetum Br.-Bl. et Sissingh 1939,,,"Pinsdorfberg, W Steinbruch Steinbichl",T. Eberl & R. Kaiser
 gm10c,95,90,0,75,5,30,0,0.2,0.7,20,20,N,10,2008-05-31,47.920059N,13.760629E,10,680,PIC-01A,Piceion excelsae Pawłowski et al. 1928,,Luzulo luzoloides-Piceetum Br.-Bl. et Sissingh 1939,Vaccinio-Piceetea,,"Pinsdorfberg, W Steinbruch Steinbichl",T. Eberl & R. Kaiser

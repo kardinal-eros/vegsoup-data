@@ -1,4 +1,4 @@
-plot,cov,t1cov,t2cov,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,date,latitude,longitude,accuracy,altitude,alliance.code,alliance,suballiance,association,soil,plot.alternate,comment,location,observer
+plot,cov,t1cov,t2cov,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,date,latitude,longitude,accuracy,elevation,alliance.code,alliance,suballiance,association,soil,plot.alternate,comment,location,observer
 ri01a,98,0,0,0,98,2,0,0,0,0.1,0.9,5,5,F,0,0,0,2009-05-15,48.029434N,12.837934E,10,399,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
 ri01b,98,0,0,0,98,3,0,0,0,0.1,1,5,5,F,0,0,0,2009-05-15,48.028777N,12.836027E,10,376,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser
 ri02a,100,0,0,25,100,40,0,0,5,0.5,1.5,10,10,F,0,0,0,2009-05-15,48.027910N,12.836169E,10,388,UNC,unclassified,,,,,,Austufe der Salzach im Bereich Kraftwerk Riedersbach,T. Eberl & R. Kaiser

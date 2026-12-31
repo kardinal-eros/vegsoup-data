@@ -1,4 +1,4 @@
-plot,cov,tcov1,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,stones,date,latitude,longitude,accuracy,precision.vertical,altitude,alliance.code,alliance,soil,comment,location,observer
+plot,cov,tcov1,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,stones,date,latitude,longitude,accuracy,precision.vertical,elevation,alliance.code,alliance,soil,comment,location,observer
 Morton1947:1158a,10,0,5,10,1,0,0,1,0,0,20,20,S,35,0,0,0,1947-07-15,47.643642N,13.90885E,200,50,730,UNC,unclassified,,Nr. 1158a,"Gößler Wand (Gösslwand), Wand oberhalb Blockhalde",F. Morton
 Morton1947:1159,10,0,0,10,1,0,0,0,0,0,20,20,S,20,0,0,0,1947-07-15,47.64339N,13.908981E,200,50,720,UNC,unclassified,,Nr. 1159,Schutthalde am Fuße der Gößler Wand (Gösslwand),F. Morton
 Morton1947:1170a,10,0,0,10,1,0,0,0,0,0,20,20,S,85,0,0,0,1939-08-09,47.659161N,13.625504E,200,50,1150,UNC,unclassified,,Nr. 1170a,Ewige Wand bei Anzenau,F. Morton

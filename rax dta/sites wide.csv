@@ -1,4 +1,4 @@
-plot,cov,tcov1,tcov2,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,stones,bare,soil,date,altitude,accuracy,latitude,longitude,location,alliance.code,alliance,description,observer
+plot,cov,tcov1,tcov2,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,stones,bare,soil,date,elevation,accuracy,latitude,longitude,location,alliance.code,alliance,description,observer
 rx01,96,0,0,0,94,2,0,0,0,"0,15","0,03",4,4,S,10,2,1,1,,2012-08-20,1887,6,47.704796N,15.714920E,"Rax, Trinksteinsattel",SES-01D,Caricion firmae Gams 1936,bodensaurer Polsterseggenrasen,R. Kaiser
 rx02,99,0,0,0,97,3,0,0,0,"0,15","0,04",4,4,N,7,0,0,1,,2012-08-20,1875,7,47.704881N,15.713448E,Rax,SES-01D,Caricion firmae Gams 1936,bodensaurer Polsterseggenrasen (Kalk-Gämsheidespalier),R. Kaiser
 rx03,97,0,0,0,96,1,0,0,0,"0,12","0,02",4,4,S,2,2,0,1,,2012-08-20,1932,7,47.707302N,15.714812E,Rax,SES-01D,Caricion firmae Gams 1936,bodensaurer Polsterseggenrasen,R. Kaiser

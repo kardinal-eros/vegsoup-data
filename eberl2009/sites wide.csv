@@ -1,4 +1,4 @@
-plot,cov,tcov,scov,hcov,mcov,htl,hsl,hhl1,hhl2,plsx,plsy,expo,exp,slope,date,latitude,longitude,altitude,alliance.code,alliance,syntaxon,comment,location,observer
+plot,cov,tcov,scov,hcov,mcov,htl,hsl,hhl1,hhl2,plsx,plsy,expo,exp,slope,date,latitude,longitude,elevation,alliance.code,alliance,syntaxon,comment,location,observer
 ga01,98,0,0,90,50,0,0,35,60,10,15,,SSW,30,2008-08-12,47.079429N,13.055867E,1895,LOI-01B,Rhododendro ferruginei-Vaccinion Br.-Bl. ex Schnyder 1930,Rhododendretum ferruginei Rübel 1911,,Bockhartsee,T. Eberl & R. Kaiser
 ga02,98,0,3,98,2,0,3,45,120,10,15,,S,30,2008-08-12,47.080170N,13.051597E,1895,LOI-01B,Rhododendro ferruginei-Vaccinion Br.-Bl. ex Schnyder 1930,Rhododendretum ferruginei Rübel 1911,,Bockhartsee,T. Eberl & R. Kaiser
 ga03,85,0,0,85,50,0,0,30,70,10,15,,S,30,2008-08-12,47.080334N,13.048882E,1901,LOI-01B,Rhododendro ferruginei-Vaccinion Br.-Bl. ex Schnyder 1930,Rhododendretum ferruginei Rübel 1911,,Bockhartsee,T. Eberl & R. Kaiser

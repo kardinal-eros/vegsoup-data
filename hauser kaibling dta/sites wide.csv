@@ -1,4 +1,4 @@
-plot,cov,tcov1,tcov2,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,stones,bare,date,soil,altitude,accuracy,latitude,longitude,alliance.code,alliance,location,description,observer,
+plot,cov,tcov1,tcov2,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,stones,bare,date,soil,elevation,accuracy,latitude,longitude,alliance.code,alliance,location,description,observer,
 hk01,99,0,0,0,98,10,0,0,0,"0,4","0,1",4,4,N,3,0,1,0,2011-08-16,,2041,35,47.379935,13.781088,UNC,unclassified,Hauser Kaibling,,R. Kaiser & A. Blaschka,NNE Hauser Kaibling (2015)
 hk02,99,65,0,1,80,85,25,0,"2,5","0,3","0,2",16,16,NE,5,0,0,1,2011-08-16,,1831,10,47.379328,13.784132,UNC,unclassified,Hauser Kaibling,,R. Kaiser & A. Blaschka,NNE Hauser Kaibling (2015)
 hk03,98,0,0,0,90,75,0,0,0,"0,6","0,25",8,8,NE,20,0,0,2,2011-08-16,,1870,8,47.375962,13.782740,UNC,unclassified,Hauser Kaibling,Buntschwingelrasen,R. Kaiser & A. Blaschka,NE Hauser Kaibling (2015)

@@ -46,7 +46,6 @@ obj$expo <- toupper(gsub("[[:punct:]]", "", as.character(a$Exposition)))
 obj$slope <- a$Hangneigung
 obj$elevation <- a$"Seehöhe...100." * 100
 obj$block <- a$Block
-obj$altitude <- a$Seehöhe
 
 #	unique rownames
 rownames(obj) <- paste(key, "Tab1", sprintf("%03d", as.numeric(rownames(obj))), sep = ":")

@@ -3,7 +3,7 @@ plot                                    123
 accuracy                                111
                                         000
                                            
-altitude                                888
+elevation                               888
                                         666
                                         000
                                            

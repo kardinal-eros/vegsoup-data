@@ -1,4 +1,4 @@
-plot,date,cov,tcov,scov,hcov,mcov,rocks,bare,stones,litter,aspect,slope,conductivity,ph,watertable,wellheight,student.group,latitude,longitude,accuracy,altitude,alliance.code,alliance,location,observer
+plot,date,cov,tcov,scov,hcov,mcov,rocks,bare,stones,litter,aspect,slope,conductivity,ph,watertable,wellheight,student.group,latitude,longitude,accuracy,elevation,alliance.code,alliance,location,observer
 prf10,2013-06-12,100,0,5,85,40,0,0,0,0,,,NA,NA,NA,NA,Group 0,"47,1895611747","13,8650878729",1,"1589,92",UNC,unclassified,NE Prebersee N Gallihütte,R. Kaiser & F. Stross
 prf11,2013-06-12,100,0,20,30,60,0,0,0,5,,,24,"6,1",48,50,Group 4,"47,1896608038","13,865469133",1,"1590,07",UNC,unclassified,NE Prebersee N Gallihütte,R. Kaiser & F. Stross
 prm01,2013-06-12,90,0,5,65,80,0,10,0,5,,,NA,NA,NA,NA,Group 4,"47,1896781275","13,8656239646",1,"1588,14",UNC,unclassified,NE Prebersee N Gallihütte,R. Kaiser & F. Stross

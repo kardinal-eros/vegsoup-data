@@ -4,7 +4,7 @@ accuracy                                         222222
                                                  000000
                                                  000000
                                                        
-altitude                                           1   
+elevation                                          1   
                                                  771777
                                                  325221
                                                  000000

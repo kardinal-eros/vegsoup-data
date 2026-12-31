@@ -1,4 +1,4 @@
-plot,cov,tcov1,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,stones,date,latitude,longitude,accuracy,precision.vertical,altitude,alliance.code,alliance,soil,comment,location,observer
+plot,cov,tcov1,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,stones,date,latitude,longitude,accuracy,precision.vertical,elevation,alliance.code,alliance,soil,comment,location,observer
 Morton1950:10/49,10,0,0,10,0,0,0,0,0,0,20,20,S,85,0,0,0,1949-10-12,47.66454N,13.66815E,200,50,1260,UNC,unclassified,,J. Pilz,Zwerchwand,F. Morton
 Morton1950:1322,10,0,0,10,0,10,0,0,0,0,20,20,S,30,0,0,0,1949-08-08,47.494291N,13.952251E,200,50,1100,UNC,unclassified,,Nr. 1322,südexponierte Felsen östlich der Salza Talsperre,F. Morton
 Morton1950:1323,10,0,0,10,1,0,0,0,0,0,20,20,S,15,0,0,0,1949-08-22,47.5283N,14.057188E,200,50,820,UNC,unclassified,,Nr. 1323,Höhenweg von Pürgg nach Stainach. Bei der Wegkapelle links  hinauf zum kleinen Felskogel.Geneigtesplateau unter diesem,F. Morton

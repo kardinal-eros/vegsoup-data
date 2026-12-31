@@ -1,4 +1,4 @@
-plot,cov,t1cov,t2cov,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,date,latitude,longitude,accuracy,altitude,alliance.code,alliance,soil,comment,location,observer
+plot,cov,t1cov,t2cov,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,date,latitude,longitude,accuracy,elevation,alliance.code,alliance,soil,comment,location,observer
 wh01a,100,87,0,0,7,98,15,0,0,0.5,0.1,15,15,F,0,2010-09-12,48.116617N,12.834052E,10,464,UNC,unclassified,,,Oberer Weilhartsforst,T. Eberl
 wh02a,99,60,5,15,70,90,25,15,4,0.7,0.1,20,20,F,0,2010-09-12,48.116642N,12.832971E,10,491,UNC,unclassified,,,Oberer Weilhartsforst,T. Eberl
 wh02b,99,85,0,35,75,95,25,0,3,0.7,0.1,20,20,F,0,2010-09-12,48.114769N,12.833518E,10,451,UNC,unclassified,,,Oberer Weilhartsforst,T. Eberl

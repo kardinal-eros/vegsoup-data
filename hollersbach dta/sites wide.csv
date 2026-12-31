@@ -1,4 +1,4 @@
-plot,cov,t1cov,t2cov,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,date,latitude,longitude,accuracy,altitude,alliance.code,alliance,soil,comment,location,observer
+plot,cov,t1cov,t2cov,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,date,latitude,longitude,accuracy,elevation,alliance.code,alliance,soil,comment,location,observer
 hb01a,75,0,0,0,75,3,0,0,0,1.5,0.5,4,6,F,0,2010-05-26,47.276577N,12.397443E,10,767,UNC,unclassified,,,"Kiesgrube ca. 1,5km W Hollersbach",T. Eberl & R. Kaiser
 hb02a,95,0,0,65,60,5,0,0,2.5,1.4,0.5,5,8,F,0,2010-05-26,47.276932N,12.397598E,10,762,UNC,unclassified,,,"Kiesgrube ca. 1,5km W Hollersbach",T. Eberl & R. Kaiser
 hb02b,90,0,0,55,85,5,0,0,2.5,1.5,0.5,8,8,F,0,2010-05-26,47.275787N,12.395635E,10,762,UNC,unclassified,,,"Kiesgrube ca. 1,5km W Hollersbach",T. Eberl & R. Kaiser

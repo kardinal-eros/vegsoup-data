@@ -1,4 +1,4 @@
-plot,cov,tcov1,tcov2,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,stones,bare,date,altitude,accuracy,latitude,longitude,observer,alliance.code,alliance,association.abbr,typical.sample,location,snowmelt,soil,soil.depth,soil.comment,comment
+plot,cov,tcov1,tcov2,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,stones,bare,date,elevation,accuracy,latitude,longitude,observer,alliance.code,alliance,association.abbr,typical.sample,location,snowmelt,soil,soil.depth,soil.comment,comment
 lf01,97,0,0,0,96,10,0,0,0,"0,5","0,05",4,4,S,15,1,0,2,2011-08-02,1645,4,47.212891N,13.494839E,T. Eberl & R. Kaiser,MOL-03B,Poion alpinae Gams ex Oberd. 1950,cre fes com,no,Lantschfeldtal,intermediate,,,,
 lf02,95,0,0,0,70,70,0,0,0,"0,4","0,02",4,4,S,20,5,0,0,2011-08-02,1654,"9,1",47.212967N,13.494008E,T. Eberl & R. Kaiser,FES-01A,Bromion erecti Koch 1926,car acu bro tha ver,no,Lantschfeldtal,early,,,,
 lf03,97,0,0,0,90,35,0,0,0,"0,45","0,1",4,4,S,20,2,0,1,2011-08-02,1662,"7,9",47.213252N,13.493461E,T. Eberl & R. Kaiser,FES-01A,Bromion erecti Koch 1926,car acu bro tha ver,yes,Lantschfeldtal,early,,,,

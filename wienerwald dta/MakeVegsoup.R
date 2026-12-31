@@ -70,6 +70,9 @@ stopifnot(!any(is.na(ii)))
 obj$alliance.code <- Z$alliance.code[ii]
 obj$alliance <- Z$alliance[ii]
 
+#	Turboveg calls it altitude
+names(obj)[ names(obj) == "altitude" ] <- "elevation"
+
 #	assign result object
 key1 <- sapply(key, gsub, pattern = "[0-9-]", replacement = "")
 key1 <- unique(gsub("WBW", "", key1)) # hard to match automatically

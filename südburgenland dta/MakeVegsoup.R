@@ -59,6 +59,9 @@ stopifnot(!any(is.na(ii)))
 obj$alliance.code <- Z$alliance.code[ii]
 obj$alliance <- Z$alliance[ii]
 
+#	Turboveg calls it altitude
+names(obj)[ names(obj) == "altitude" ] <- "elevation"
+
 #	assign result object
 key1 <- unique(sapply(key, gsub, pattern = "[0-9-]", replacement = ""))
 key2 <- paste(sapply(key, gsub, pattern = "[[:alpha:]]", replacement = ""), collapse = "-")

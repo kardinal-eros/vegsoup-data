@@ -1,4 +1,4 @@
-plot,cov,tcov1,tcov2,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,stones,date,location,observer,soil.comment,comment,altitude,latitude,longitude,accuracy,alliance.code,alliance,suballiance,soil,bedrock
+plot,cov,tcov1,tcov2,scov,hcov,mcov,htl1,htl2,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,stones,date,location,observer,soil.comment,comment,elevation,latitude,longitude,accuracy,alliance.code,alliance,suballiance,soil,bedrock
 rk00,98,0,0,0,98,2,0,0,0,"0,4","0,25",4,4,W,7,0,0,0,2014-05-06,"Rettenkogel, Wiese am Weg zur Laimeralm",R. Kaiser & T. Eberl,,,663,47.704092,13.498651,10,MOL-03A,Triseto flavescentis-Polygonion bistortae Br.-Bl. et Tx. ex Marschall 1947,,,
 rk01,97,65,50,10,85,2,25,18,6,"0,7","0,2",16,16,W,30,0,0,0,2014-07-16,"Kammersbachtachtal, Tal zur Wilden Kammer",R. Kaiser & T. Eberl,,,957,47.644051,13.473336,10,FAG-02B,Fagion sylvaticae Luquet 1926,,,
 rk02,95,80,10,15,85,1,18,12,6,"0,6","0,2",16,16,W,35,0,0,0,2014-07-16,"Kammersbachtachtal, Tal zur Wilden Kammer",R. Kaiser & T. Eberl,,,1100,47.635379,13.476813,10,FAG-02B,Fagion sylvaticae Luquet 1926,,,

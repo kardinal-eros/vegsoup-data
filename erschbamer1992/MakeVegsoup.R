@@ -13,7 +13,7 @@ x1 <- read.verbatim(file, colnames = "Aufnahme Nr.")
 y1 <- header(x1)
 
 # translate and groome names
-names(y1) <- c("plot", "altitude", "aspect", "slope", "cover", "pH", "block")
+names(y1) <- c("plot", "elevation", "aspect", "slope", "cover", "pH", "block")
 
 # promote to Sites object	
 y1$plot <- rownames(y1) # header returns plot names as rownames 
