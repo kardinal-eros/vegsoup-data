@@ -150,17 +150,13 @@ sapply(sapply(mget(k), coverscale), slot, "name")
 #	compress and bind all objects
 l <- sapply(mget(k), function (x) compress(x,
 	retain = c("date", "observer", "location",
-		"accuracy", "altitude", "elevation", "remarks", "dataset", "author", "title", "bibtype",
+		"accuracy", "elevation", "remarks", "dataset", "author", "title", "bibtype",
 		"alliance.code", "alliance")))
 #	test variabales
 #	sapply(l, names, simplify = FALSE)
 #	which(sapply(sapply(l, names, simplify = FALSE), length) != 9)
 
 X <- do.call("bind", l)
-
-#	use altitude if elevation is missing, never the other way round
-ii <- is.na(X$elevation)
-X$elevation[ ii ] <- X$altitude[ ii ]
 
 #	key
 X$id <- row.names(X)

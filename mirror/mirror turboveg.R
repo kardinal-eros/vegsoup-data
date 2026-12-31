@@ -79,13 +79,8 @@ sapply(sapply(mget(k), coverscale), slot, "name")
 j <- unique(unlist(sapply(mget(k), names)))
 
 #	compress and bind all objects
-l <- sapply(mget(k), function (x) compress(x, retain = c("author", "altitude", "elevation", "alliance.code", "alliance"))) # retain = c("author", "title", "accuracy", "observer")
+l <- sapply(mget(k), function (x) compress(x, retain = c("author", "elevation", "alliance.code", "alliance"))) # retain = c("author", "title", "accuracy", "observer")
 X <- do.call("bind", l)
-
-#	use altitude if elevation is missing, never the other way round
-if (!any(names(X) == "elevation")) X$elevation <- NA
-ii <- is.na(X$elevation)
-X$elevation[ ii ] <- X$altitude[ ii ]
 
 #	save to disk
 save(X, file = file.path(path, "mirror", "mirror turboveg.rda"))
