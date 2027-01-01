@@ -6,7 +6,6 @@ bib <- read.bib(file.path(path, "references.bib"), encoding = "UTF-8"); key <- b
 
 file <- file.path(path, "species.csv")
 # promote to class "Species"
-
 X <- species(file, sep = ",")
 X <- X[, 1:4]
 
@@ -21,18 +20,14 @@ XZ <- SpeciesTaxonomy(X, file.y = file)
 # promote to class "Vegsoup"
 obj <- Vegsoup(XZ, Y, coverscale = "domin")
 
-#	coordinates in sites wide.csv are centroids of the polygons in sites.gpkg
-
+#	plot size
 obj$plsx <- 2
 obj$plsy <- 2
 
-#	order layer
-layers(obj)	 <- c("sl", "hl")
 
-#	site variable
-obj$site <- sapply(strsplit(rownames(obj), "-"), head, 1)
+#	site variable, plot names are year-site-plot (e.g. 2009-h1-01)
+obj$site <- sapply(strsplit(rownames(obj), "-"), "[", 2)
 
-names(obj)
 #	assign result object
 assign(key, obj)
 
