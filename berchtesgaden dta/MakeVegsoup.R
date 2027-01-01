@@ -29,8 +29,8 @@ obj$plsy <- 2
 #	order layer
 layers(obj)	 <- c("sl", "hl")
 
-#	site variable
-obj$site <- sapply(strsplit(rownames(obj), "-"), head, 1)
+#	site variable, plot names are year-site-plot (e.g. 2009-h1-01)
+obj$site <- sapply(strsplit(rownames(obj), "-"), "[", 2)
 
 names(obj)
 #	assign result object
