@@ -12,7 +12,7 @@ The condensed data sets in the folder [mirror](mirror) contain 9,185 relevés (a
 - 330 relevés are repetitions of 2019 by L. Bofinger in [berchtesgaden dta](berchtesgaden%20dta).
 - 1,636 relevés are provided by M. Staudinger.
 
-The first three groups involve 2,799 taxa and the last 1,311 taxa (including bryophytes and lichens). Data sets that use their own taxonomy, e.g. lichens or data from other parts of the world, and unfinished data sets are not included in these numbers.
+The first three groups involve 2,800 taxa and the last 1,311 taxa (including bryophytes and lichens). Data sets that use their own taxonomy, e.g. lichens or data from other parts of the world, and unfinished data sets are not included in these numbers.
 
 Up to now, R. Kaiser, M. Staudinger, and T. Eberl are the main contributors. You are welcome to join the project!
 
