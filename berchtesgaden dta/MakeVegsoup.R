@@ -1,6 +1,5 @@
 library(vegsoup)
 require(bibtex)
-require(terra)
 
 path <- "~/Documents/vegsoup-data/berchtesgaden dta"
 bib <- read.bib(file.path(path, "references.bib"), encoding = "UTF-8"); key <- bib$key
@@ -22,42 +21,7 @@ XZ <- SpeciesTaxonomy(X, file.y = file)
 # promote to class "Vegsoup"
 obj <- Vegsoup(XZ, Y, coverscale = "domin")
 
-#	add coordinates from polygon
-pg <- vect("~/Documents/vegsoup-data/berchtesgaden dta/sites.gpkg")
-pg0 <- project(pg, "epsg:3857")
-#	calculate accuracy
-#	initialize a vector to store maximum diameters
-d <- numeric(nrow(pg0))
-
-# Loop through each polygon
-for (i in 1:nrow(pg0)) {
-  # Extract the i-th polygon
-  poly <- pg0[i, ]
-  
-  # Extract the vertices of the polygon
-  boundary <- as.points(poly)
-  
-  # Calculate pairwise distances between all vertices
-  dd <- distance(boundary, boundary)
-  
-  # Find the maximum distance
-  d[i] <- max(dd)
-}
-
-pg$accuracy <- 150 # d
-	
-r <- rep(1:nrow(pg), each = 10)
-pt <- centroids(pg)[r, ]
-pt$accuracy <- 150
-plots <-  paste(pg$SITE[r], sprintf("%02d", 1:10), sep = "-")
-pt <- pt[match(rownames(obj), plots), ]
-
-obj$longitude <- geom(pt, df = TRUE)$x
-obj$latitude <-  geom(pt, df = TRUE)$y
-obj$accuracy <- pt$accuracy
-	
-coordinates(obj) <- ~longitude+latitude
-proj4string(obj) <- CRS("+init=epsg:4326")
+#	coordinates in sites wide.csv are centroids of the polygons in sites.gpkg
 
 obj$plsx <- 2
 obj$plsy <- 2
