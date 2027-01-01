@@ -1,671 +1,341 @@
 plot,cov,scov,hcov,mcov,hsl,hhl1,hhl2,plsx,plsy,expo,slope,rock,bare,stones,date,latitude,longitude,accuracy,elevation,alliance.code,alliance,dung,litter,hlitter,hrock,location,observer
-2009-h1-01,99,0,95,40,0,0.15,0.03,2,2,F,0,0,1,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h1-02,93,0,93,20,0,0.35,0.05,2,2,F,0,0,2,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,5,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h1-03,98,0,90,45,0,0.07,0.02,2,2,F,0,0,1,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h1-04,93,0,93,50,0,0.3,0.05,2,2,F,0,0,7,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,0,5,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h1-05,98,0,90,75,0,0.2,0.04,2,2,F,0,0,1,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,1,1,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h1-06,93,0,90,35,0,0.4,0.1,2,2,F,0,2,2,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,3,2,0,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h1-07,99,0,97,35,0,0.04,0,2,2,F,0,0,1,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,0,0,0.15,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h1-08,93,0,90,35,0,0.3,0.05,2,2,F,0,0,5,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,2,3,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h1-09,98,0,95,40,0,0.1,0.03,2,2,F,0,0,2,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,1,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h1-10,95,0,93,30,0,0.35,0.1,2,2,F,0,0,5,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h2-01,90,0,85,45,0,0.1,0.03,2,2,SE,25,0,10,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h2-02,98,0,90,60,0,0.2,0.05,2,2,SE,25,0,2,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h2-03,98,0,95,25,0,0.2,0.05,2,2,SE,25,0,2,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h2-04,95,0,92,35,0,0.3,0.05,2,2,SE,30,1,4,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,0,0,0,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h2-05,96,0,90,30,0,0.15,0.05,2,2,S,30,0,4,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h2-06,96,0,95,25,0,0.35,0.1,2,2,SE,35,0,4,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h2-07,95,0,90,35,0,0.07,0.03,2,2,SE,25,0,5,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h2-08,95,0,90,45,0,0.3,0.1,2,2,SE,35,0,5,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,0,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h2-09,94,0,90,30,0,0.2,0.05,2,2,SE,25,1,4,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,1,0,0,0.01,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h2-10,97,0,95,25,0,0.3,0.1,2,2,SE,30,1,1,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,1,0,0,0.01,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h3-01,97,0,0,25,0,0.1,0.05,2,2,E,35,0,3,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h3-02,93,0,93,5,0,0.3,0.1,2,2,E,35,0,7,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h3-03,97,0,95,35,0,0.15,0.05,2,2,E,40,0,3,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h3-04,92,0,90,20,0,0.3,0.1,2,2,E,45,0,8,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h3-05,98,0,95,45,0,0.1,0.02,2,2,E,45,0,2,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h3-06,95,0,95,45,0,0.2,0.05,2,2,E,50,0,5,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h3-07,99,0,97,35,0,0.15,0.04,2,2,N,5,0,1,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h3-08,95,0,93,25,0,0.25,0.1,2,2,W,30,0,5,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h3-09,98,0,97,30,0,0.15,0.05,2,2,NW,5,0,0,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h3-10,98,0,95,45,0,0.6,0.2,2,2,S,5,0,2,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h4-01,75,0,70,25,0,0.15,0.1,2,2,NE,5,25,0,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h4-02,95,0,90,75,0,0.1,0.05,2,2,NE,15,5,0,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,2,0,0.03,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h4-03,97,0,95,25,0,0.1,0.03,2,2,NE,10,2,1,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h4-04,95,0,95,55,0,0.7,0.3,2,2,NE,10,5,0,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h4-05,98,0,95,25,0,0.1,0.04,2,2,SE,15,1,1,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0.15,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h4-06,96,0,96,10,0,0.5,0.3,2,2,E,15,4,0,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h4-07,97,0,85,80,0,0.3,0.1,2,2,NE,20,2,1,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h4-08,93,0,90,60,0,0.35,0.1,2,2,NE,20,7,0,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0.4,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h4-09,88,0,85,10,0,0.35,0.15,2,2,NE,10,2,0,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h4-10,98,0,90,70,0,0.35,0.1,2,2,E,15,0,2,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h5-01,98,0,97,5,0,0.5,0.12,2,2,SW,25,1,1,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0.02,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h5-02,97,0,97,3,0,0.1,0.05,2,2,SW,30,3,0,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0.15,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h5-03,99,0,97,10,0,0.05,0.03,2,2,SW,10,1,0,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0.02,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h5-04,99,0,99,40,0,0.2,0.05,2,2,SW,10,0,0,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h5-05,91,0,85,45,0,0.15,0.1,2,2,SW,5,8,1,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h5-06,94,0,80,45,0,0.1,0.03,2,2,W,15,5,0,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0.15,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h5-07,85,0,75,40,0,0.4,0.05,2,2,S,5,25,0,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0.4,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h5-08,98,0,85,85,0,0.08,0.03,2,2,W,10,3,0,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0.03,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h5-09,98,0,95,25,0,0.3,0.05,2,2,S,25,1,1,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h5-10,99,0,98,5,0,0.15,0.1,2,2,S,15,0,1,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h6-01,97,0,75,5,0,0.15,0.1,2,2,W,30,2,1,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,25,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h6-02,75,0,75,30,0,0.15,0.08,2,2,W,35,2,5,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,25,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h6-03,95,0,80,10,0,0.2,0.1,2,2,W,30,4,1,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,15,0.01,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h6-04,68,0,65,25,0,0.15,0.05,2,2,W,30,15,7,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,30,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h6-05,85,4,85,5,1.5,0.25,0.15,2,2,W,25,0,0,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,10,0.02,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h6-06,65,4,60,30,0,0.15,0.05,2,2,W,25,20,20,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,15,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h6-07,95,0,80,10,0,0.15,0.07,2,2,W,35,0,5,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h6-08,85,0,83,35,0,0.15,0.05,2,2,W,35,3,8,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,25,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h6-09,98,0,85,5,0,0.15,0.1,2,2,W,10,2,0,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,20,0.01,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h6-10,90,0,85,25,0,0.15,0.05,2,2,W,35,3,1,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,25,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h7-01,94,0,90,5,0,0.07,0.03,2,2,W,25,3,3,0,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,1,0.01,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h7-02,93,0,83,75,0,0.07,0.03,2,2,W,40,4,3,0,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,2,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h7-03,98,0,97,5,0,0.08,0.05,2,2,W,40,1,1,0,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,15,0.01,0.01,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h7-04,94,0,90,15,0,0.07,0.03,2,2,W,45,5,1,0,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,5,0,0.35,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h7-05,98,0,95,15,0,0.12,0.03,2,2,W,40,1,1,0,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,10,0.01,0.03,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h7-06,80,0,75,25,0,0.08,0.03,2,2,W,40,4,4,12,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,4,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h7-07,96,0,95,5,0,0.12,0.05,2,2,W,45,3,1,0,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,5,0.01,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h7-08,94,0,90,20,0,0.06,0.03,2,2,W,45,1,5,0,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,5,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h7-09,45,0,45,3,0,0.12,0.04,2,2,W,45,10,5,40,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,3,0.01,0.15,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-h7-10,80,0,76,20,0,0.07,0.03,2,2,W,45,15,5,0,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,3,0,0.4,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho1-01,90,0,90,5,0,0.4,0.1,2,2,N,15,8,2,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho1-02,95,0,92,25,0,1,0.2,2,2,NE,20,5,3,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho1-03,88,0,80,10,0,0.5,0.1,2,2,N,35,8,4,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho1-04,95,0,90,55,0,0.5,0.1,2,2,NE,30,5,2,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho1-05,98,0,90,70,0,0.15,0.05,2,2,N,25,2,0,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho1-06,95,0,85,70,0,0.5,0.2,2,2,N,30,5,3,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho1-07,97,0,97,30,0,0.5,0.05,2,2,N,30,0,3,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho1-08,95,0,92,30,0,0.3,0.1,2,2,N,20,2,3,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0.02,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho1-09,99,0,95,55,0,0.4,0.1,2,2,N,10,0,1,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho1-10,95,0,95,25,0,0.7,0.1,2,2,N,10,5,3,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho2-01,99,0,99,35,0,0.2,0.1,2,2,N,10,0,1,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho2-02,98,0,98,50,0,0.35,0.2,2,2,N,15,0,0,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho2-03,98,0,97,60,0,0.25,0.15,2,2,N,10,1,1,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho2-04,96,0,96,45,0,0.5,0.3,2,2,N,7,3,1,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,2,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho2-05,100,0,100,45,0,0.25,0.15,2,2,N,10,0,0,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho2-06,100,0,100,15,0,0.55,0.35,2,2,N,5,0,0,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho2-07,100,0,100,35,0,0.25,0.15,2,2,N,10,0,0,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho2-08,98,0,93,70,0,0.4,0.15,2,2,N,10,0,2,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho2-09,98,0,98,60,0,0.25,0.15,2,2,N,10,0,2,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho2-10,98,0,93,70,0,0.2,0.1,2,2,N,10,0,2,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho3-01,100,75,100,55,1,0.3,0.15,2,2,N,3,0,0,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho3-02,100,0,100,40,0,0.7,0.4,2,2,NE,5,0,0,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,10,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho3-03,100,2,100,30,0.5,0.35,0.2,2,2,N,2,0,0,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho3-04,100,20,98,5,2,0.75,0.35,2,2,NE,5,0,0,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,10,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho3-05,99,60,85,35,2,0.5,0.2,2,2,N,3,1,0,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,0,0,0.4,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho3-06,98,15,98,15,1.8,0.45,0.3,2,2,NE,10,0,2,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,60,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho3-07,98,5,98,15,1.2,0.45,0.3,2,2,E,3,0,0,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho3-08,100,50,95,15,2.2,0.7,0.3,2,2,NE,5,2,0,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,25,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho3-09,100,45,98,15,1.2,0.35,0.25,2,2,NE,3,0,0,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho3-10,99,35,98,25,1.8,0.8,0.4,2,2,E,5,0,1,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,30,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho4-01,85,0,85,15,0,0.2,0.1,2,2,NE,20,0,0,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,35,0.03,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho4-02,95,0,90,60,0,0.3,0.2,2,2,NE,25,3,2,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,25,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho4-03,99,0,95,15,0,0.2,0.1,2,2,NE,15,1,0,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,35,0.02,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho4-04,93,0,93,15,0,0.3,0.1,2,2,NE,20,0,7,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,35,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho4-05,99,0,90,10,0,0.2,0.1,2,2,NE,25,0,1,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,45,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho4-06,96,0,93,20,0,0.25,0.2,2,2,NE,35,0,4,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,25,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho4-07,98,0,95,5,0,0.2,0.1,2,2,NE,10,1,1,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,15,0.01,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho4-08,92,0,90,15,0,0.35,0.2,2,2,NE,30,3,5,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,60,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho4-09,97,0,85,5,0,0.35,0.15,2,2,N,25,3,0,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,35,0.01,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho4-10,90,0,85,25,0,0.3,0.15,2,2,NE,30,5,5,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,40,0,0.5,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho5-01,50,0,45,10,0,0.07,0.03,2,2,E,25,5,45,0,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,5,0.01,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho5-02,75,0,72,20,0,0.05,0.04,2,2,NE,15,0,25,0,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,3,0.03,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho5-03,40,0,35,13,0,0.04,0.02,2,2,E,35,15,2,35,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho5-04,95,0,75,80,0,0.05,0.03,2,2,NE,40,2,3,0,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,2,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho5-05,82,0,75,40,0,0.04,0.01,2,2,NE,10,8,0,0,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,0,0,0.03,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho5-06,90,0,85,55,0,0.05,0.03,2,2,F,0,7,3,0,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,3,0,0.5,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho5-07,75,0,30,75,0,0.03,0.01,2,2,W,40,25,0,0,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,0,0,0.15,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho5-08,80,0,15,80,0,0.05,0.01,2,2,N,25,15,5,0,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,0,0,0.15,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho5-09,62,0,45,65,0,0.05,0.02,2,2,W,45,10,3,35,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,0,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-ho5-10,85,0,70,65,0,0.05,0.03,2,2,E,30,12,3,0,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,3,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t1-01,98,0,98,2,0,1,0.1,2,2,S,30,0,0,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t1-02,95,0,95,3,0,1,0.3,2,2,S,30,0,2,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t1-03,95,0,95,1,0,1,0.1,2,2,S,30,0,5,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t1-04,95,0,95,3,0,1,0.2,2,2,S,30,0,3,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t1-05,98,0,99,2,0,1,0.8,2,2,S,30,2,0,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t1-06,92,0,92,3,0,1,0.2,2,2,S,30,0,7,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t1-07,99,0,99,3,0,0.8,0.1,2,2,S,30,0,1,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t1-08,97,0,96,4,0,1,0.3,2,2,S,30,0,3,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t1-09,85,0,84,2,0,0.7,0.1,2,2,S,30,0,15,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t1-10,90,0,90,2,0,1.2,0.3,2,2,S,35,0,10,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t2-01,80,0,75,5,0,0.25,0.05,2,2,SE,40,0,20,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t2-02,90,0,80,40,0,0.5,0.1,2,2,SE,35,0,10,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t2-03,97,0,80,45,0,0.05,0.01,2,2,SE,35,0,3,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,0,0.02,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t2-04,95,0,93,10,0,0.7,0.2,2,2,SE,35,0,5,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t2-05,100,0,100,2,0,1,0.2,2,2,S,35,0,0,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t2-06,85,0,85,10,0,0.5,0.1,2,2,SE,40,0,10,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,5,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t2-07,96,0,96,10,0,0.7,0.1,2,2,S,40,0,4,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t2-08,97,0,97,5,0,1,0.1,2,2,S,35,0,3,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t2-09,99,0,99,2,0,0.8,0.15,2,2,S,30,0,0,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t2-10,97,0,95,5,0,1,0.2,2,2,S,35,0,2,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,1,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t3-01,100,0,100,1,0,1.1,0.3,2,2,S,30,0,0,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t3-02,95,0,95,2,0,1,0.3,2,2,S,30,0,5,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t3-03,98,0,98,2,0,1,0.15,2,2,S,30,0,0,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t3-04,100,0,100,2,0,1,0.4,2,2,S,30,0,0,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t3-05,99,0,99,2,0,1,0.3,2,2,S,35,0,0,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t3-06,98,0,98,3,0,1,0.4,2,2,S,35,0,2,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t3-07,98,0,98,2,0,0.6,0.25,2,2,S,30,0,0,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t3-08,97,0,97,3,0,1,0.5,2,2,S,30,0,0,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t3-09,98,0,98,3,0,0.9,0.25,2,2,S,35,0,0,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t3-10,99,0,99,2,0,1,0.5,2,2,S,30,0,1,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t4-01,85,0,85,5,0,0.4,0.1,2,2,SE,30,0,3,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,12,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t4-02,95,0,95,1,0,0.9,0.2,2,2,SE,35,0,4,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,1,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t4-03,97,0,97,2,0,0.5,0.2,2,2,SE,30,0,1,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,2,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t4-04,96,0,96,10,0,0.5,0.2,2,2,SE,30,0,3,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,3,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t4-05,90,0,90,3,0,0.25,0.1,2,2,SE,35,0,3,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,8,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t4-06,93,0,75,70,0,0.7,0.2,2,2,SE,42,0,10,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t4-07,90,0,90,10,0,0.45,0.1,2,2,SE,30,0,3,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,7,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t4-08,92,0,80,40,0,0.7,0.2,2,2,SE,45,0,8,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,3,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t4-09,95,0,95,15,0,0.01,0,2,2,SE,40,0,3,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,2,0.03,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t4-10,95,0,85,70,0,0.5,0.2,2,2,SE,45,0,5,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,3,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t5-01,100,0,100,1,0,0.7,0.15,2,2,NW,15,0,0,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,15,0.5,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t5-02,98,0,98,20,0,1.2,0.4,2,2,NW,25,0,2,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,15,0.1,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t5-03,98,0,98,15,0,0.8,0.2,2,2,NW,25,0,0,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,20,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t5-04,99,0,99,35,0,1.1,0.4,2,2,NW,30,0,1,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,20,0.1,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t5-05,98,0,98,15,0,0.4,0.15,2,2,W,20,0,0,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,10,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t5-06,99,0,99,30,0,1.2,0.4,2,2,NW,35,0,1,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,20,0.2,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t5-07,98,0,98,20,0,0.35,0.2,2,2,W,20,0,0,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,25,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t5-08,95,0,95,40,0,1,0.4,2,2,NW,20,0,0,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,25,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t5-09,99,0,99,15,0,0.4,0.15,2,2,W,20,0,0,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,10,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-t5-10,98,0,98,55,0,1,0.5,2,2,NW,25,0,2,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,15,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w1-01,83,0,65,20,0,0.03,0.01,2,2,N,5,0,2,15,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w1-02,85,0,50,70,0,0.3,0.1,2,2,NW,3,0,3,12,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w1-03,64,40,25,0,0,0.2,0.02,2,2,N,5,0,1,35,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w1-04,95,0,58,70,0,0.3,0.1,2,2,NE,3,0,2,3,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,10,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w1-05,85,0,70,30,0,0.1,0.03,2,2,N,5,0,0,15,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w1-06,95,7,85,60,1,0.3,0.1,2,2,NW,5,0,3,2,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,8,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w1-07,82,0,70,25,0,0.1,0.03,2,2,E,5,0,3,15,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w1-08,80,0,60,50,0,0.3,0.1,2,2,SE,3,0,5,15,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,5,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w1-09,90,0,50,40,0,0.1,0.02,2,2,N,5,0,0,10,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w1-10,62,0,55,40,0,0.3,0.1,2,2,SE,5,0,3,35,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,3,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w2-01,55,0,50,10,0,0.3,0.1,2,2,E,15,0,3,15,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w2-02,95,0,75,80,0,1.2,0.3,2,2,SE,25,0,2,5,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,3,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w2-03,35,0,30,15,0,0.15,0.03,2,2,E,30,0,0,50,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,1,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w2-04,60,0,50,50,0,1,0.2,2,2,SE,40,0,0,40,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,10,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w2-05,80,0,70,15,0,0.35,0.1,2,2,E,25,0,2,10,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,8,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w2-06,75,0,75,30,0,0.8,0.3,2,2,SE,20,0,0,10,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,15,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w2-07,85,0,80,20,0,0.25,0.05,2,2,E,25,0,0,10,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,5,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w2-08,75,0,75,10,0,1,0.3,2,2,SE,25,3,2,0,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,20,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w2-09,82,0,82,30,0,0.7,0.2,2,2,E,20,0,0,3,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,15,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w2-10,80,0,75,25,0,1,0.3,2,2,SE,25,0,5,15,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,15,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w3-01,99,0,70,70,0,0.3,0.2,2,2,NE,10,0,1,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w3-02,98,0,85,60,0,0.5,0.2,2,2,F,0,0,2,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,10,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w3-03,90,0,70,35,0,0.25,0.02,2,2,SE,5,0,0,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,10,0.02,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w3-04,98,0,92,55,0,0.5,0.1,2,2,E,7,0,2,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w3-05,95,0,95,35,0,0.2,0.1,2,2,NE,10,0,0,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w3-06,95,0,90,75,0,0.4,0.05,2,2,NE,5,0,2,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w3-07,95,0,90,10,0,0.1,0.03,2,2,NE,5,0,5,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w3-08,98,0,90,80,0,0.4,0.05,2,2,E,3,0,2,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w3-09,95,0,90,10,0,0.1,0.03,2,2,NE,5,0,5,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,1,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w3-10,93,0,85,60,0,0.5,0.2,2,2,SE,3,0,0,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,7,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w4-01,77,0,35,45,0,0.3,0.1,2,2,NE,5,0,3,20,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w4-02,80,8,60,40,0.8,0.5,0.1,2,2,NE,5,0,2,20,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,5,0.03,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w4-03,78,30,60,20,1.5,0.15,0.03,2,2,NE,5,0,2,20,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w4-04,85,0,80,30,0,0.4,0.1,2,2,NE,5,0,3,12,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,5,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w4-05,69,0,50,20,0,0.15,0.05,2,2,NE,5,0,1,30,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w4-06,65,5,45,40,0.7,0.4,0.1,2,2,NE,5,0,5,28,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,2,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w4-07,40,0,35,10,0,0.05,0.02,2,2,NE,5,0,1,60,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w4-08,60,0,45,30,0,0.3,0.05,2,2,NE,5,0,6,32,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,2,0.03,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w4-09,88,0,70,25,0,0.15,0.03,2,2,NE,5,0,2,10,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w4-10,85,15,70,60,0.7,0.5,0.1,2,2,NE,5,0,3,5,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,7,0.03,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w5-01,30,0,30,1,0,0.05,0.03,2,2,E,40,0,0,20,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w5-02,75,0,45,50,0,0.1,0.05,2,2,NE,10,0,0,25,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w5-03,70,2,60,25,0.35,0.05,0.02,2,2,NE,15,0,2,28,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w5-04,85,15,60,75,0.7,0.1,0.05,2,2,NE,15,0,2,13,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,5,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w5-05,85,5,45,60,3,0.06,0.03,2,2,NE,15,0,10,5,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,1.6,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w5-06,95,10,60,90,0.7,0.1,0.05,2,2,NE,5,0,2,3,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w5-07,90,45,60,15,2,0.1,0.05,2,2,NE,15,0,1,5,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,15,0.02,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w5-08,75,5,45,60,0.5,0.15,0.05,2,2,N,12,0,2,23,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w5-09,95,45,75,10,5,0.15,0.1,2,2,NE,15,0,0,5,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,30,0.02,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w5-10,97,20,95,15,1.3,0.25,0.1,2,2,NE,15,0,3,0,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,10,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w6-01,96,0,96,20,0,0.15,0.05,2,2,S,25,0,4,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,15,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w6-02,97,0,97,15,0,0.15,0.1,2,2,S,20,0,3,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,25,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w6-03,72,0,70,25,0,0.2,0.1,2,2,S,30,20,3,5,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,25,0,0.4,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w6-04,85,0,78,35,0,0.2,0.1,2,2,S,35,0,15,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,40,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w6-05,92,0,90,15,0,0.2,0.1,2,2,S,35,0,8,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,40,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w6-06,93,0,93,15,0,0.2,0.1,2,2,S,35,0,7,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,35,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w6-07,96,0,85,45,0,0.15,0.1,2,2,S,35,0,4,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,25,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w6-08,95,0,90,15,0,0.3,0.15,2,2,S,30,3,2,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,15,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w6-09,93,0,93,25,0,0.2,0.1,2,2,S,25,2,5,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,15,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w6-10,95,0,88,30,0,0.25,0.1,2,2,S,30,0,5,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,25,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w7-01,97,0,90,10,0,0.2,0.1,2,2,W,5,3,0,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,20,0.02,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w7-02,96,0,95,10,0,0.2,0.1,2,2,SW,5,4,0,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,20,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w7-03,95,0,90,35,0,0.1,0.04,2,2,NE,35,3,2,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,20,0.01,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w7-04,70,0,65,15,0,0.1,0.05,2,2,N,10,30,0,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,5,0.01,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w7-05,98,0,95,0,0,0.2,0.1,2,2,N,5,2,0,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0.1,15,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w7-06,53,0,50,10,0,0.1,0.03,2,2,N,40,45,1,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,3,0.01,0.5,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w7-07,98,0,95,5,0,0.25,0.1,2,2,N,5,2,0,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w7-08,65,0,60,5,0,0.1,0.04,2,2,NE,5,35,0,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w7-09,91,0,85,35,0,0.1,0.03,2,2,NE,5,5,4,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,3,0.01,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-w7-10,90,0,80,25,0,0.1,0.03,2,2,SE,15,25,0,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,2,0.01,0.15,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma1-01,98,0,85,45,0,0.15,0.1,,,N,15,2,0,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma1-02,98,0,80,70,0,0.5,0.2,,,N,15,0,2,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,5,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma1-03,98,0,85,55,0,0.15,0.05,,,N,25,1,1,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma1-04,93,0,85,65,0,0.6,0.2,,,N,5,7,0,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,5,0.05,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma1-05,93,0,75,80,0,0.15,0.05,,,N,30,5,0,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,2,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma1-06,95,0,85,70,0,0.7,0.2,,,NE,15,5,1,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,3,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma1-07,98,0,98,15,0,0.25,0.1,,,S,5,0,2,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma1-08,95,0,75,75,0,0.5,0.2,,,W,25,5,1,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,1,2,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma1-09,97,0,90,65,0,0.15,0.05,,,N,15,0,3,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma1-10,95,0,92,35,0,0.7,0.2,,,F,0,5,0,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,2,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma2-01,95,0,80,65,0,0.07,0.02,,,NE,5,2,3,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma2-02,94,0,90,15,0,0.3,0.1,,,F,0,0,4,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,2,5,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma2-03,97,0,95,40,0,0.1,0.03,,,NE,5,0,3,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,0,2,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma2-04,90,0,75,40,0,0.3,0.05,,,NE,5,0,6,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,4,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma2-05,97,0,90,40,0,0.1,0.05,,,E,5,0,3,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma2-06,95,0,90,40,0,0.4,0.2,,,F,0,0,5,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,0,5,0.2,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma2-07,93,0,85,60,0,0.25,0.05,,,N,2,1,5,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,1,1,0.01,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma2-08,95,0,90,25,0,0.3,0.1,,,SE,5,0,3,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,0,3,0.1,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma2-09,95,0,87,50,0,0.25,0.05,,,NE,5,0,3,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,0,2,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma2-10,95,0,90,40,0,0.3,0.1,,,W,5,0,5,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,0,2,0.1,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma3-01,59,0,59,3,0,0.2,0.1,,,W,15,1,40,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma3-02,95,0,92,30,0,0.3,0.1,,,W,20,2,3,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma3-03,92,0,85,30,0,0.1,0.05,,,W,10,4,4,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma3-04,94,0,94,25,0,0.35,0.1,,,W,15,5,1,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,5,0,0.5,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma3-05,98,0,98,5,0,0.3,0.15,,,W,5,2,0,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma3-06,95,0,95,10,0,0.4,0.2,,,W,10,5,0,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,0,0,0.35,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma3-07,99,0,98,5,0,0.35,0.15,,,W,15,1,0,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,55,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma3-08,15,0,80,20,0,0.35,0.15,,,W,20,15,5,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,0,0,0.6,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma3-09,98,0,97,5,0,0.3,0.15,,,W,10,2,0,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma3-10,95,0,80,80,0,0.2,0.1,,,NW,20,0,5,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma4-01,98,0,95,0,0,0.15,0.05,,,E,25,1,1,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,40,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma4-02,98,0,98,25,0,0.7,0.35,,,E,25,0,2,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,30,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma4-03,97,0,75,35,0,0.2,0.1,,,E,15,2,1,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,45,0.01,0.03,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma4-04,95,0,92,60,0,0.6,0.25,,,NE,20,3,2,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,15,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma4-05,99,0,97,25,0,0.2,0.07,,,S,15,1,0,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,30,0.01,0.01,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma4-06,90,0,87,25,0,0.6,0.2,,,E,20,2,8,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,3,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma4-07,96,0,95,15,0,0.25,0.1,,,E,15,2,2,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,25,0.02,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma4-08,90,0,85,35,0,0.5,0.3,,,E,20,5,5,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,30,0,0.15,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma4-09,96,0,70,15,0,0.15,0.1,,,E,10,3,1,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,65,0.02,0.25,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma4-10,93,0,90,25,0,0.8,0.35,,,E,10,1,6,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,20,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma5-01,99,0,99,2,0,0.04,0.02,,,N,25,0,0,1,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma5-02,98,0,98,1,0,0.05,0.03,,,N,25,0,0,2,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma5-03,94,0,94,2,0,0.04,0.02,,,N,25,0,2,2,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma5-04,100,0,100,0,0,0.05,0.03,,,N,30,0,0,0,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma5-05,74,0,74,2,0,0.05,0.03,,,N,25,5,1,20,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma5-06,97,0,97,0,0,0.05,0.03,,,N,30,3,0,0,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma5-07,96,0,96,1,0,0.05,0.02,,,N,15,2,1,0,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma5-08,40,0,40,0,0,0.05,0.03,,,N,40,50,0,10,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0.4,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma5-09,38,0,38,2,0,0.05,0.03,,,N,20,0,2,60,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wma5-10,95,0,95,1,0,0.05,0.03,,,N,35,3,0,2,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb1-01,98,0,97,60,0,0.2,0.05,,,N,10,0,0,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb1-02,98,0,95,70,0,0.7,0.3,,,N,10,0,2,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb1-03,98,0,95,35,0,0.1,0.02,,,N,5,0,2,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb1-04,93,0,85,60,0,0.5,0.2,,,N,15,0,7,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb1-05,95,0,90,50,0,0.1,0.03,,,N,10,0,5,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb1-06,98,0,98,65,0,1,0.4,,,N,10,0,2,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb1-07,98,0,95,85,0,0.1,0.03,,,N,10,1,1,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb1-08,99,0,95,70,0,1,0.4,,,N,5,0,1,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb1-09,98,0,95,50,0,0.25,0.1,,,N,10,0,2,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb1-10,95,0,90,65,0,0.5,0.2,,,N,10,2,3,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,2,0,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb2-01,97,0,85,90,0,0.05,0,,,NW,20,0,3,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0.1,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb2-02,98,0,98,50,0,1,0.3,,,NW,10,0,2,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb2-03,99,0,70,95,0,0.1,0.02,,,NW,10,0,1,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb2-04,93,0,90,45,0,0.6,0.3,,,NW,5,3,4,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,2,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb2-05,98,0,90,75,0,0.05,0.02,,,NW,10,0,2,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb2-06,95,0,80,55,0,0.5,0.2,,,NW,5,2,3,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb2-07,98,0,90,80,0,0.15,0.05,,,NW,5,1,1,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb2-08,98,0,97,25,0,0.8,0.3,,,NW,5,0,2,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb2-09,99,0,95,45,0,0.4,0.1,,,NW,5,0,1,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb2-10,98,0,90,45,0,0.8,0.2,,,NW,15,0,2,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb3-01,99,0,95,25,0,0.15,0.1,,,S,10,0,1,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb3-02,98,0,98,10,0,0.5,0.3,,,NE,10,0,2,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb3-03,93,0,85,25,0,0.1,0.03,,,SW,5,3,4,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb3-04,93,0,90,15,0,0.6,0.25,,,F,0,1,3,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,3,2,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb3-05,88,0,85,25,0,0.2,0.1,,,S,10,10,2,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,0,0,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb3-06,93,0,85,35,0,0.3,0.1,,,SW,5,2,3,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,2,1,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb3-07,94,0,90,25,0,0.25,0.15,,,S,10,2,2,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb3-08,90,0,90,10,0,0.8,0.3,,,W,15,7,0,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,3,0,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb3-09,99,0,98,30,0,0.3,0.15,,,SW,10,0,1,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb3-10,93,0,93,15,0,0.7,0.3,,,E,10,1,4,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,0,4,0.2,0.4,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb4-01,59,5,55,25,0.5,0.2,0.05,,,N,30,40,1,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,25,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb4-02,95,3,93,75,1.5,0.5,0.25,,,N,35,5,0,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,25,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb4-03,98,0,80,15,0,0.15,0.05,,,N,30,1,1,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,25,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb4-04,80,0,80,15,0,0.1,0.05,,,N,25,3,17,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,40,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb4-05,97,0,85,15,0,0.2,0.1,,,N,25,1,2,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,35,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb4-06,90,0,90,15,0,0.15,0.05,,,N,10,0,10,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,20,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb4-07,99,0,85,10,0,0.25,0.1,,,N,15,0,1,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,45,0.04,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb4-08,90,3,90,10,1,0.25,0.1,,,N,30,0,10,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,40,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb4-09,94,0,90,10,0,0.2,0.1,,,N,30,2,2,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,40,0.02,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb4-10,30,5,90,15,1,0.25,0.1,,,N,25,0,10,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,40,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb5-01,98,0,98,5,0,0.3,0.15,,,E,50,0,0,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,85,0.07,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb5-02,97,0,97,10,0,0.6,0.35,,,E,45,0,3,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,40,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb5-03,80,0,75,10,0,0.2,0.1,,,E,60,0,15,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,50,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb5-04,89,0,80,60,0,0.6,0.3,,,E,60,8,3,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,35,0,0.5,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb5-05,100,0,100,5,0,0.3,0.15,,,E,25,0,0,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,30,0.04,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb5-06,95,0,92,10,0,0.7,0.3,,,E,45,0,5,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,60,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb5-07,97,0,95,10,0,0.35,0.15,,,E,25,2,1,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,45,0.05,0.25,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb5-08,96,0,93,40,0,0.4,0.2,,,E,25,0,4,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,35,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb5-09,97,0,95,15,0,0.3,0.15,,,E,35,1,2,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,45,0,0.02,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2009-wmb5-10,75,0,70,10,0,0.4,0.2,,,E,50,18,7,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,7,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
-2019-h1-01,98,0,80,10,0,0.4,0.2,2,2,F,0,0,1,0,2019-06-09,47.590260,12.835741,50,820,UNC,unclassified,1,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h1-02,0,5,80,10,1.1,0.2,0.01,2,2,F,0,0,1,0,2019-06-09,47.590260,12.835741,50,820,UNC,unclassified,0,7,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h1-03,90,0,65,70,0,0.4,0.1,2,2,F,0,0,10,0,2019-06-09,47.590260,12.835741,50,820,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h1-04,80,0,80,15,0,0.2,0.1,2,2,F,0,0,0,0,2019-06-09,47.590260,12.835741,50,820,UNC,unclassified,0,20,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h1-05,97,0,65,85,0,0.3,0.1,2,2,F,0,0,3,0,2019-06-09,47.590260,12.835741,50,820,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h1-06,90,0,85,25,0,0.3,0.1,2,2,F,0,0,1,0,2019-06-09,47.590260,12.835741,50,820,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h1-07,97,0,90,85,0,0.9,0.1,2,2,F,0,0,2,0,2019-06-09,47.590260,12.835741,50,820,UNC,unclassified,1,10,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h1-08,90,0,85,35,0,0.25,0.05,2,2,F,0,0,1,0,2019-06-09,47.590260,12.835741,50,820,UNC,unclassified,1,10,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h1-09,99,0,75,75,0,0.4,0.1,2,2,F,0,0,5,0,2019-06-09,47.590260,12.835741,50,820,UNC,unclassified,1,7,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h1-10,97,0,65,60,0,0.2,0.05,2,2,F,0,0,1,0,2019-06-09,47.590260,12.835741,50,820,UNC,unclassified,0,0,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h2-01,70,0,65,25,0,0.5,0.1,2,2,SE,35,0,30,0,2019-06-09,47.574629,12.801190,50,1000,UNC,unclassified,0,2,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h2-02,70,0,65,7,0,0.2,0.1,2,2,SE,30,0,30,0,2019-06-09,47.574629,12.801190,50,1000,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h2-03,50,1,45,15,0.6,0.3,0.1,2,2,SE,35,0,50,0,2019-06-09,47.574629,12.801190,50,1000,UNC,unclassified,0,2,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h2-04,80,0,70,30,0,0.15,0.05,2,2,SE,25,0,15,0,2019-06-09,47.574629,12.801190,50,1000,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h2-05,84,0,82,15,0,0.4,0.1,2,2,SE,15,0,15,0,2019-06-09,47.574629,12.801190,50,1000,UNC,unclassified,1,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h2-06,93,0,85,20,0,0.15,0.05,2,2,SE,25,2,5,0,2019-06-09,47.574629,12.801190,50,1000,UNC,unclassified,1,7,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h2-07,80,0,75,20,0,0.3,0.1,2,2,SE,35,0,20,0,2019-06-09,47.574629,12.801190,50,1000,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h2-08,90,0,85,25,0,0.2,0.1,2,2,SE,15,0,3,0,2019-06-09,47.574629,12.801190,50,1000,UNC,unclassified,3,15,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h2-09,8,0,75,20,0,0.3,0.1,2,2,SE,35,0,20,0,2019-06-09,47.574629,12.801190,50,1000,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h2-10,85,0,70,60,0,0.2,0.05,2,2,SE,15,0,15,0,2019-06-09,47.574629,12.801190,50,1000,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h3-01,90,0,87,40,0,0.3,0.1,2,2,E,40,0,10,0,2019-06-09,47.560429,12.799116,50,1090,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h3-02,97,0,80,15,0,0.2,0.05,2,2,E,45,0,3,0,2019-06-09,47.560429,12.799116,50,1090,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h3-03,85,0,85,25,0,0.3,0.1,2,2,E,35,0,15,0,2019-06-09,47.560429,12.799116,50,1090,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h3-04,93,0,90,10,0,0.15,0.05,2,2,E,20,0,1,0,2019-06-09,47.560429,12.799116,50,1090,UNC,unclassified,0,7,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h3-05,90,0,85,45,0,0.3,0.1,2,2,N,20,0,10,0,2019-06-09,47.560429,12.799116,50,1090,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h3-06,93,85,0,50,0,0.2,0.05,2,2,N,30,0,10,0,2019-06-09,47.560429,12.799116,50,1090,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h3-07,99,0,70,90,0,0.2,0.1,2,2,W,25,0,1,0,2019-06-09,47.560429,12.799116,50,1090,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h3-08,95,0,80,20,0,0.2,0.05,2,2,,25,0,3,0,2019-06-09,47.560429,12.799116,50,1090,UNC,unclassified,0,7,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h3-09,95,0,80,80,0,0.2,0.05,2,2,SW,15,0,1,0,2019-06-09,47.560429,12.799116,50,1090,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h3-10,85,0,80,10,0,0.2,0.05,2,2,E,50,0,7,0,2019-06-09,47.560429,12.799116,50,1090,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h4-01,98,0,94,95,0,0.3,0.1,2,2,NE,3,2,0,0,2019-07-05,47.557120,12.807109,50,1330,UNC,unclassified,0,2,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-h4-02,95,0,55,70,0,0.25,0.07,2,2,E,5,5,0,0,2019-07-05,47.557120,12.807109,50,1330,UNC,unclassified,0,15,0.01,0.4,Nationalpark Berchtesgaden,L. Bofinger
-2019-h4-03,98,0,85,75,0,0.7,0.1,2,2,E,15,0,1,0,2019-07-05,47.557120,12.807109,50,1330,UNC,unclassified,1,,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h4-04,97,0,75,85,0,0.3,0.1,2,2,NE,3,1,,0,2019-07-05,47.557120,12.807109,50,1330,UNC,unclassified,0,10,0.01,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-h4-05,95,0,75,75,0,0.3,0.1,2,2,N,25,2,3,0,2019-07-05,47.557120,12.807109,50,1330,UNC,unclassified,0,5,0.05,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-h4-06,93,0,85,35,0,0.5,0.2,2,2,NE,7,7,1,0,2019-07-05,47.557120,12.807109,50,1330,UNC,unclassified,0,25,0.01,0.7,Nationalpark Berchtesgaden,L. Bofinger
-2019-h4-07,92,0,85,80,0,0.6,0.05,2,2,NE,20,3,5,0,2019-07-05,47.557120,12.807109,50,1330,UNC,unclassified,0,5,0.02,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-h4-08,,,95,5,1,0.35,0.15,2,2,NE,,,0,0,2019-07-05,47.557120,12.807109,50,1330,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h4-09,91,0,85,75,0,0.5,0.1,2,2,E,35,6,3,0,2019-07-05,47.557120,12.807109,50,1330,UNC,unclassified,0,4,0.01,0.6,Nationalpark Berchtesgaden,L. Bofinger
-2019-h4-10,80,0,75,20,0,0.25,0.15,2,2,NE,30,1,2,0,2019-07-05,47.557120,12.807109,50,1330,UNC,unclassified,0,25,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-h5-01,94,0,92,8,0,0.15,0.05,2,2,SW,25,0,6,0,2019-07-05,47.559068,12.816539,50,1580,UNC,unclassified,0,70,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h5-02,90,0,85,3,0,0.15,0.05,2,2,SW,35,1,1,0,2019-07-05,47.559068,12.816539,50,1580,UNC,unclassified,0,50,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-h5-03,93,0,93,2,0,0.5,0.2,2,2,F,0,0,8,0,2019-07-05,47.559068,12.816539,50,1580,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h5-04,80,0,70,15,0,0.15,0.05,2,2,,15,10,1,0,2019-07-05,47.559068,12.816539,50,1580,UNC,unclassified,0,15,0.01,0.25,Nationalpark Berchtesgaden,L. Bofinger
-2019-h5-05,88,0,83,30,0,0.25,0.1,2,2,SE,10,7,5,0,2019-07-05,47.559068,12.816539,50,1580,UNC,unclassified,0,8,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-h5-06,90,0,80,15,0,0.25,0.1,2,2,SE,3,3,0,0,2019-07-05,47.559068,12.816539,50,1580,UNC,unclassified,0,40,0.01,0.25,Nationalpark Berchtesgaden,L. Bofinger
-2019-h5-07,90,0,70,55,0,0.2,0.05,2,2,SW,15,3,7,0,2019-07-05,47.559068,12.816539,50,1580,UNC,unclassified,0,20,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-h5-08,93,0,15,93,0,0.07,0.02,2,2,SW,30,5,,0,2019-07-05,47.559068,12.816539,50,1580,UNC,unclassified,0,15,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-h5-09,92,0,55,85,0,0.25,0.05,2,2,SW,15,4,4,0,2019-07-05,47.559068,12.816539,50,1580,UNC,unclassified,0,20,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-h5-10,50,0,45,5,0,0.1,0.05,2,2,SW,40,1,4,0,2019-07-05,47.559068,12.816539,50,1580,UNC,unclassified,0,50,0.01,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-h6-01,80,0,78,5,0,0.3,0.1,2,2,W,25,4,16,0,2019-07-05,47.555415,12.823069,50,1800,UNC,unclassified,0,35,0.02,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-h6-02,85,0,83,1,0,0.15,0.1,2,2,W,35,5,0,0,2019-07-05,47.555415,12.823069,50,1800,UNC,unclassified,0,85,0.02,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-h6-03,83,0,70,35,0,0.2,0.05,2,2,W,40,7,7,3,2019-07-05,47.555415,12.823069,50,1800,UNC,unclassified,0,25,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-h6-04,65,0,63,3,0,0.15,0.1,2,2,W,35,10,1,0,2019-07-05,47.555415,12.823069,50,1800,UNC,unclassified,0,45,0.02,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-h6-05,83,0,82,10,0,0.25,0.1,2,2,W,30,7,10,0,2019-07-05,47.555415,12.823069,50,1800,UNC,unclassified,0,20,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-h6-06,70,0,65,5,0,0.2,0.1,2,2,W,40,1,10,0,2019-07-05,47.555415,12.823069,50,1800,UNC,unclassified,0,30,0.02,0.15,Nationalpark Berchtesgaden,L. Bofinger
-2019-h6-07,93,12,88,10,0.6,0.25,0.1,2,2,W,35,0,7,0,2019-07-05,47.555415,12.823069,50,1800,UNC,unclassified,0,20,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h6-08,75,0,73,3,0,0.2,0.1,2,2,W,30,1,1,1,2019-07-05,47.555415,12.823069,50,1800,UNC,unclassified,0,55,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-h6-09,80,2,79,4,0.4,0.25,0.1,2,2,W,35,0,20,0,2019-07-05,47.555415,12.823069,50,1800,UNC,unclassified,0,30,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h6-10,40,4,40,1,0,0.15,0.07,2,2,NW,30,8,0,0,2019-07-05,47.555415,12.823069,50,1800,UNC,unclassified,0,80,0.02,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-h7-01,93,0,85,35,0,0.25,0.05,2,2,W,30,0,6,1,2019-07-05,47.552077,12.829740,50,1980,UNC,unclassified,0,12,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-h7-02,90,0,90,1,0,0.15,0.02,2,2,W,,4,1,0,2019-07-05,47.552077,12.829740,50,1980,UNC,unclassified,0,10,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-h7-03,83,0,82,7,0,0.3,0.1,2,2,W,45,6,10,1,2019-07-05,47.552077,12.829740,50,1980,UNC,unclassified,0,15,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-h7-04,70,0,70,3,0,0.2,0.1,2,2,W,45,7,1,0,2019-07-05,47.552077,12.829740,50,1980,UNC,unclassified,0,50,0.01,0.5,Nationalpark Berchtesgaden,L. Bofinger
-2019-h7-05,85,0,80,50,0,0.3,0.05,2,2,W,40,8,7,0,2019-07-05,47.552077,12.829740,50,1980,UNC,unclassified,0,10,0.01,0.6,Nationalpark Berchtesgaden,L. Bofinger
-2019-h7-06,80,0,80,1,0,0.25,0.15,2,2,W,50,1,2,0,2019-07-05,47.552077,12.829740,50,1980,UNC,unclassified,0,35,0.01,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-h7-07,85,0,80,15,0,0.25,0.05,2,2,W,40,5,10,0,2019-07-05,47.552077,12.829740,50,1980,UNC,unclassified,0,15,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-h7-08,75,0,70,10,0,0.25,0.1,2,2,W,45,15,5,0,2019-07-05,47.552077,12.829740,50,1980,UNC,unclassified,0,30,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-h7-09,86,0,83,30,0,0.25,0.05,2,2,W,40,8,6,0,2019-07-05,47.552077,12.829740,50,1980,UNC,unclassified,0,15,0.05,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-h7-10,80,0,75,5,0,0.15,0.07,2,2,W,30,1,7,0,2019-07-05,47.552077,12.829740,50,1980,UNC,unclassified,0,15,0.01,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho1-01,87,0,75,75,0,0.7,0.15,2,2,NE,20,3,10,0,2019-06-13,47.603719,12.880530,50,830,UNC,unclassified,0,5,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho1-02,75,0,70,55,0,0.3,0.1,2,2,NE,30,0,25,0,2019-06-13,47.603719,12.880530,50,830,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho1-03,97,0,83,95,0,0.5,0.1,2,2,NW,40,0,3,0,2019-06-13,47.603719,12.880530,50,830,UNC,unclassified,0,3,0.1,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho1-04,90,0,80,70,0,0.6,0.2,2,2,N,25,5,5,0,2019-06-13,47.603719,12.880530,50,830,UNC,unclassified,0,5,0.01,0.45,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho1-05,92.5,0,87,70,0,0.4,0.1,2,2,N,30,7,0.5,0,2019-06-13,47.603719,12.880530,50,830,UNC,unclassified,0,1,0.01,0.4,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho1-06,90,0,85,35,0,0.7,0.3,2,2,N,10,10,5,0,2019-06-13,47.603719,12.880530,50,830,UNC,unclassified,0,7,0.01,0.4,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho1-07,90,0,80,60,0,0.5,0.05,2,2,NW,20,,8,0,2019-06-13,47.603719,12.880530,50,830,UNC,unclassified,0,1,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho1-08,70,0,80,25,0,0.5,0.2,2,2,N,20,5,5,0,2019-06-13,47.603719,12.880530,50,830,UNC,unclassified,0,7,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho1-09,90,0,85,25,0,0.25,0.05,2,2,N,15,5,5,0,2019-06-13,47.603719,12.880530,50,830,UNC,unclassified,0,1,0.01,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho1-10,97,0,70,20,0,0.5,0.2,2,2,N,25,0,7,0,2019-06-13,47.603719,12.880530,50,830,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho2-01,100,0,90,85,0,0.5,0.2,2,2,N,10,0,0,0,2019-06-13,47.589404,12.893117,50,1050,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho2-02,99,0,99,3,0,0.4,0.2,2,2,N,7,0,0,0,2019-06-13,47.589404,12.893117,50,1050,UNC,unclassified,0,50,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho2-03,100,0,97,95,0,0.3,0.15,2,2,N,10,0,0,0,2019-06-13,47.589404,12.893117,50,1050,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho2-04,100,0,100,3,0,0.6,0.35,2,2,N,10,0,0,0,2019-06-13,47.589404,12.893117,50,1050,UNC,unclassified,0,50,0.03,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho2-05,99,0,92,95,0,0.3,0.15,2,2,N,10,0,1,0,2019-06-13,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho2-06,99,0,75,20,0,0.3,0.15,2,2,N,7,0,1,0,2019-06-13,47.589404,12.893117,50,1050,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho2-07,100,0,94,85,0,0.4,0.2,2,2,,10,0,0,0,2019-06-13,47.589404,12.893117,50,1050,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho2-08,97,0,93,60,0,0.5,0.2,2,2,N,10,0,3,0,2019-06-13,47.589404,12.893117,50,1050,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho2-09,100,0,99,20,0,0.6,0.2,2,2,N,15,0,0,0,2019-06-13,47.589404,12.893117,50,1050,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho2-10,99,0,75,90,0,0.25,0.1,2,2,E,5,0,1,0,2019-06-13,47.589404,12.893117,50,1050,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho3-01,100,0,98,97,0,0.8,0.1,2,2,NE,3,0,0,0,2019-07-04,47.584147,12.887505,50,1340,UNC,unclassified,0,2,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho3-02,100,0,100,70,0,0.55,0.25,2,2,E,5,0,0,0,2019-07-04,47.584147,12.887505,50,1340,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho3-03,100,0,96,45,0,0.9,0.1,2,2,F,0,3,0,0,2019-07-04,47.584147,12.887505,50,1340,UNC,unclassified,0,0,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho3-04,97,0,77,80,0,0.6,0.25,2,2,E,5,3,0,0,2019-07-04,47.584147,12.887505,50,1340,UNC,unclassified,0,7,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho3-05,99,0,98,80,0,0.7,0.15,2,2,NE,3,0,1,0,2019-07-04,47.584147,12.887505,50,1340,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho3-06,100,0,100,70,0,0.6,0.3,2,2,NE,7,0,0,0,2019-07-04,47.584147,12.887505,50,1340,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho3-07,97,0,96,80,0,0.5,0.15,2,2,NE,5,0,3,0,2019-07-04,47.584147,12.887505,50,1340,UNC,unclassified,0,2,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho3-08,99,0,99,85,0,0.5,0.25,2,2,NE,5,0,1,0,2019-07-04,47.584147,12.887505,50,1340,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho3-09,99,0,97,60,0,0.6,0.15,2,2,N,15,1,0,0,2019-07-04,47.584147,12.887505,50,1340,UNC,unclassified,0,5,0.01,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho3-10,100,0,100,20,0,0.6,0.3,2,2,N,3,0,0,0,2019-07-04,47.584147,12.887505,50,1340,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho4-01,93,0,88,30,0,0.3,0.1,2,2,NE,25,3,4,0,2019-07-04,47.583090,12.882177,50,1580,UNC,unclassified,0,65,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho4-02,85,0,85,20,0,0.5,0.25,2,2,NE,30,1,0,0,2019-07-04,47.583090,12.882177,50,1580,UNC,unclassified,0,80,0.2,0.4,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho4-03,94,0,92,20,0,0.5,0.15,2,2,NE,15,2,4,0,2019-07-04,47.583090,12.882177,50,1580,UNC,unclassified,0,15,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho4-04,85,0,85,25,0,0.6,0.4,2,2,NE,35,0,1,0,2019-07-04,47.583090,12.882177,50,1580,UNC,unclassified,0,60,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho4-05,98,0,75,95,0,0.3,0.1,2,2,NE,20,0,2,0,2019-07-04,47.583090,12.882177,50,1580,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho4-06,90,0,85,15,0,0.25,0.15,2,2,E,30,0,3,0,2019-07-04,47.583090,12.882177,50,1580,UNC,unclassified,0,90,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho4-07,92,0,88,40,0,0.5,0.1,2,2,NE,35,3,5,0,2019-07-04,47.583090,12.882177,50,1580,UNC,unclassified,0,25,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho4-08,75,0,70,15,0,0.45,0.2,2,2,NE,30,3,0,0,2019-07-04,47.583090,12.882177,50,1580,UNC,unclassified,0,70,0.02,0.15,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho4-09,87,0,85,15,0,0.3,0.1,2,2,NE,25,0,13,0,2019-07-04,47.583090,12.882177,50,1580,UNC,unclassified,0,70,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho4-10,95,0,93,5,0,0.45,0.25,2,2,NE,35,1,2,0,2019-07-04,47.583090,12.882177,50,1580,UNC,unclassified,0,70,0.02,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho5-01,44,0,40,12,0,0.1,0.05,2,2,NE,,50,1,5,2019-07-04,47.578203,12.877023,50,1830,UNC,unclassified,0,2,0.02,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho5-02,60,0,50,15,0,0.07,0.02,2,2,NE,15,55,0,1,2019-07-04,47.578203,12.877023,50,1830,UNC,unclassified,0,0,0,0.35,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho5-03,65,0,55,30,0,0.15,0.05,2,2,NE,30,28,1,6,2019-07-04,47.578203,12.877023,50,1830,UNC,unclassified,0,2,0.02,0.5,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho5-04,35,0,30,5,0,0.1,0.02,2,2,NE,30,60,0,3,2019-07-04,47.578203,12.877023,50,1830,UNC,unclassified,0,1,0.01,0.6,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho5-05,82,0,75,55,0,0.2,0.05,2,2,N,5,15,3,0,2019-07-04,47.578203,12.877023,50,1830,UNC,unclassified,0,3,0.02,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho5-06,80,0,75,10,0,0.1,0.02,2,2,NE,3,20,0,0,2019-07-04,47.578203,12.877023,50,1830,UNC,unclassified,1,1,0.01,0.4,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho5-07,83,0,45,80,0,0.15,0.05,2,2,NE,25,15,2,0,2019-07-04,47.578203,12.877023,50,1830,UNC,unclassified,0,1,0.02,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho5-08,50,0,45,7,0,0.1,0.02,2,2,SE,50,25,10,0,2019-07-04,47.578203,12.877023,50,1830,UNC,unclassified,0,15,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho5-09,94,0,75,80,0,0.15,0.05,2,2,NE,5,0,5,0,2019-07-04,47.578203,12.877023,50,1830,UNC,unclassified,1,6,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-ho5-10,93,0,55,75,0,0.1,0.02,2,2,E,15,7,0,0,2019-07-04,47.578203,12.877023,50,1830,UNC,unclassified,1,0,0,0.25,Nationalpark Berchtesgaden,L. Bofinger
-2019-t1-01,83,0,83,1,0,1,0.3,2,2,S,30,0,10,0,2019-06-08,47.609696,12.899134,50,730,UNC,unclassified,0,20,0.1,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t1-02,8,0,80,5,0,0.7,0.4,2,2,S,30,0,3,0,2019-06-08,47.609696,12.899134,50,730,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t1-03,95,0,1,95,0,1.1,0.4,2,2,SE,30,0,5,0,2019-06-08,47.609696,12.899134,50,730,UNC,unclassified,0,30,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t1-04,97,0,97,3,0,1.2,0.3,2,2,S,30,0,1,0,2019-06-08,47.609696,12.899134,50,730,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t1-05,85,0,85,1,0,1.1,0.2,2,2,S,30,0,10,0,2019-06-08,47.609696,12.899134,50,730,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t1-06,95,0,95,3,0,0.9,0.4,2,2,S,35,0,1,0,2019-06-08,47.609696,12.899134,50,730,UNC,unclassified,0,10,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t1-07,97,0,97,1,0,1.1,0.3,2,2,S,20,0,3,0,2019-06-08,47.609696,12.899134,50,730,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t1-08,80,0,80,1,0,0.7,0.3,2,2,S,30,0,5,0,2019-06-08,47.609696,12.899134,50,730,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t1-09,90,0,90,1,0,1.1,0.3,2,2,S,30,0,10,0,2019-06-08,47.609696,12.899134,50,730,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t1-10,90,0,90,3,0,0.7,0.25,2,2,S,25,0,5,0,2019-06-08,47.609696,12.899134,50,730,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t2-01,93,0,93,1,0,1.3,0.4,2,2,S,30,0,0.5,0,2019-06-08,47.607880,12.912434,50,740,UNC,unclassified,0,25,0.1,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t2-02,90,0,90,1,0,0.8,0.3,2,2,S,25,0,10,0,2019-06-08,47.607880,12.912434,50,740,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t2-03,80,0,80,1,0,1,0.2,2,2,S,35,0,10,0,2019-06-08,47.607880,12.912434,50,740,UNC,unclassified,0,30,0.1,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t2-04,85,0,85,1,0,0.8,0.35,2,2,S,30,0,15,0,2019-06-08,47.607880,12.912434,50,740,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t2-05,60,0,60,3,0,0.4,0.1,2,2,S,30,0,35,0,2019-06-08,47.607880,12.912434,50,740,UNC,unclassified,0,15,0.1,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t2-06,65,0,65,1,0,0.6,0.15,2,2,SE,35,0,35,0,2019-06-08,47.607880,12.912434,50,740,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t2-07,70,0,70,5,0,0.5,0.1,2,2,S,35,0,25,0,2019-06-08,47.607880,12.912434,50,740,UNC,unclassified,0,7,0.1,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t2-08,85,0,85,1,0,0.6,0.15,2,2,SE,35,0,7,0,2019-06-08,47.607880,12.912434,50,740,UNC,unclassified,0,7,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t2-09,85,0,85,1,0,0.8,0.2,2,2,S,35,0,5,0,2019-06-08,47.607880,12.912434,50,740,UNC,unclassified,0,20,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t2-10,75,0,75,1,0,0.6,0.1,2,2,S,30,0,5,0,2019-06-08,47.607880,12.912434,50,740,UNC,unclassified,0,15,0.03,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t4-01,80,0,75,10,0,0.5,0.1,2,2,SE,30,0,3,0,2019-06-08,47.612508,12.942637,50,650,UNC,unclassified,0,25,0.1,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t4-02,75,0,75,5,0,0.3,0.1,2,2,SE,25,0,7,0,2019-06-08,47.612508,12.942637,50,650,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t4-03,93,0,93,1,0,0.7,0.3,2,2,SE,35,0,3,0,2019-06-08,47.612508,12.942637,50,650,UNC,unclassified,0,25,0.1,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t4-04,70,0,65,25,0,0.7,0.3,2,2,SE,40,0,5,0,2019-06-08,47.612508,12.942637,50,650,UNC,unclassified,0,20,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t4-05,60,0,55,7,0,0.9,0.1,2,2,SE,35,0,35,0,2019-06-08,47.612508,12.942637,50,650,UNC,unclassified,0,8,0.1,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t4-06,80,0,80,10,0,0.7,0.25,2,2,SE,45,0,3,0,2019-06-08,47.612508,12.942637,50,650,UNC,unclassified,0,25,0.03,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t4-07,90,0,75,40,0,1,0.1,2,2,SE,40,0,10,0,2019-06-08,47.612508,12.942637,50,650,UNC,unclassified,0,15,0.1,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t4-08,70,0,70,5,0,0.8,0.35,2,2,S,30,0,0,0,2019-06-08,47.612508,12.942637,50,650,UNC,unclassified,0,25,0.05,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t4-09,97,0,93,80,0,0.9,0.1,2,2,NE,25,0,3,0,2019-06-08,47.612508,12.942637,50,650,UNC,unclassified,0,10,0.1,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t4-10,90,0,60,30,0,0.6,0.15,2,2,NW,20,0,0,0,2019-06-08,47.612508,12.942637,50,650,UNC,unclassified,0,20,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t5-01,100,0,98,60,0,0.6,0.2,2,2,F,0,0,0,0,2019-06-09,47.604195,12.946892,50,750,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t5-02,100,0,100,5,0,0.5,0.2,2,2,F,0,0,0,0,2019-06-09,47.604195,12.946892,50,750,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t5-03,100,0,98,45,0,0.7,0.2,2,2,F,0,0,0,0,2019-06-09,47.604195,12.946892,50,750,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t5-04,99,0,99,3,0,0.6,0.2,2,2,F,0,0,1,0,2019-06-09,47.604195,12.946892,50,750,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t5-05,100,0,98,65,0,0.7,0.3,2,2,F,0,0,0,0,2019-06-09,47.604195,12.946892,50,750,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t5-06,97,0,97,1,0,0.7,0.2,2,2,F,0,0,3,0,2019-06-09,47.604195,12.946892,50,750,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t5-07,93,0,90,10,0,0.8,0.3,2,2,F,0,0,7,0,2019-06-09,47.604195,12.946892,50,750,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t5-08,95,0,95,7,0,0.6,0.15,2,2,F,0,0,5,0,2019-06-09,47.604195,12.946892,50,750,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t5-09,97,0,93,45,0,0.6,0.3,2,2,F,0,0,3,0,2019-06-09,47.604195,12.946892,50,750,UNC,unclassified,0,7,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-t5-10,100,0,100,1,0,0.8,0.3,2,2,F,0,0,0,0,2019-06-09,47.604195,12.946892,50,750,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w1-01,65,0,35,50,0,0.25,0.05,2,2,N,5,0,0,35,2019-06-10,47.580092,12.905263,50,820,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w1-02,60,0,50,50,0,0.15,0.03,2,2,N,10,0,0,40,2019-06-10,47.580092,12.905263,50,820,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w1-03,97,0,40,75,0,0.2,0.05,2,2,NE,3,1,0,2,2019-06-10,47.580092,12.905263,50,820,UNC,unclassified,0,,0.01,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-w1-04,93,0,45,80,0,0.2,0.05,2,2,N,10,0,0,7,2019-06-10,47.580092,12.905263,50,820,UNC,unclassified,0,45,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w1-05,95,0,60,75,0,0.2,0.05,2,2,N,5,1,0,4,2019-06-10,47.580092,12.905263,50,820,UNC,unclassified,0,25,0.01,0.03,Nationalpark Berchtesgaden,L. Bofinger
-2019-w1-06,85,0,35,75,0,0.2,0.05,2,2,N,10,0,0,15,2019-06-10,47.580092,12.905263,50,820,UNC,unclassified,0,25,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w1-07,96,0,60,50,0,0.2,0.05,2,2,N,10,3,0,1,2019-06-10,47.580092,12.905263,50,820,UNC,unclassified,0,25,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-w1-08,93,3,60,45,0.7,0.2,0.1,2,2,N,10,0,0,7,2019-06-10,47.580092,12.905263,50,820,UNC,unclassified,0,35,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w1-09,99,0,55,60,0,0.2,0.05,2,2,N,10,0,0,1,2019-06-10,47.580092,12.905263,50,820,UNC,unclassified,0,30,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w1-10,93,0,60,25,0,0.2,0.07,2,2,N,10,0,0,7,2019-06-10,47.580092,12.905263,50,820,UNC,unclassified,0,40,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w2-01,85,0,80,35,0,0.9,0.2,2,2,E,14,10,0,0,2019-06-10,47.572064,12.893326,50,1060,UNC,unclassified,0,35,0.05,0.4,Nationalpark Berchtesgaden,L. Bofinger
-2019-w2-02,30,0,25,5,0,0.5,0.2,2,2,E,20,0,0,70,2019-06-10,47.572064,12.893326,50,1060,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w2-03,50,0,20,30,0,0.2,0.05,2,2,SE,30,0,0,49,2019-06-10,47.572064,12.893326,50,1060,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w2-04,93,0,90,5,0,0.7,0.35,2,2,E,15,1,0,0,2019-06-10,47.572064,12.893326,50,1060,UNC,unclassified,0,60,0.05,0.35,Nationalpark Berchtesgaden,L. Bofinger
-2019-w2-05,95,0,90,35,0,0.7,0.2,2,2,E,35,3,2,0,2019-06-10,47.572064,12.893326,50,1060,UNC,unclassified,0,15,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-w2-06,85,0,25,0,0,0.5,0.35,2,2,SE,40,3,0,0,2019-06-10,47.572064,12.893326,50,1060,UNC,unclassified,0,30,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w2-07,80,0,75,65,0,0.8,0.2,2,2,E,25,20,2,0,2019-06-10,47.572064,12.893326,50,1060,UNC,unclassified,0,20,0.01,0.6,Nationalpark Berchtesgaden,L. Bofinger
-2019-w2-08,70,7,60,5,1.8,0.6,0.4,2,2,E,20,0,0,30,2019-06-10,47.572064,12.893326,50,1060,UNC,unclassified,0,20,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w2-09,75,10,60,20,0.3,0.7,0.2,2,2,E,25,0,0,25,2019-06-10,47.572064,12.893326,50,1060,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w2-10,60,0,55,20,0,0.6,0.2,2,2,SE,35,3,0,40,2019-06-10,47.572064,12.893326,50,1060,UNC,unclassified,0,10,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-w3-01,100,0,55,95,0,0.2,0.05,2,2,E,2,0,0,0,2019-06-10,47.553078,12.884208,50,1170,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w3-02,100,0,75,80,0,0.2,0.1,2,2,SE,5,0,0,0,2019-06-10,47.553078,12.884208,50,1170,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w3-03,100,0,60,98,0,0.3,0.1,2,2,NE,10,0,0,0,2019-06-10,47.553078,12.884208,50,1170,UNC,unclassified,0,,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w3-04,100,0,70,90,0,0.2,0.07,2,2,F,0,0,0,0,2019-06-10,47.553078,12.884208,50,1170,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w3-05,100,0,70,98,0,0.3,0.1,2,2,NE,8,0,0,0,2019-06-10,47.553078,12.884208,50,1170,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w3-06,99,0,45,97,0,0.15,0.05,2,2,NE,10,0,1,0,2019-06-10,47.553078,12.884208,50,1170,UNC,unclassified,0,7,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w3-07,99,0,50,99,0,0.25,0.1,2,2,NE,7,0,1,0,2019-06-10,47.553078,12.884208,50,1170,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w3-08,100,0,35,70,0,0.25,0.15,2,2,NE,5,0,0,0,2019-06-10,47.553078,12.884208,50,1170,UNC,unclassified,0,35,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w3-09,100,0,50,98,0,0.25,0.1,2,2,E,10,0,0,0,2019-06-10,47.553078,12.884208,50,1170,UNC,unclassified,0,50,0.1,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w3-10,100,0,80,80,0,0.15,0.05,2,2,E,5,0,0,0,2019-06-10,47.553078,12.884208,50,1170,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w4-01,65,10,35,40,,0.3,0.05,2,2,NE,10,0,0,35,2019-06-10,47.548599,12.878048,50,1240,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w4-02,85,5,35,40,0.6,0.2,0.05,2,2,E,10,0,0,15,2019-06-10,47.548599,12.878048,50,1240,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w4-03,86,25,70,65,0.8,0.25,0.05,2,2,NE,10,0,,12,2019-06-10,47.548599,12.878048,50,1240,UNC,unclassified,0,8,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w4-04,90,3,60,40,0.55,0.2,0.05,2,2,E,10,0,1,10,2019-06-10,47.548599,12.878048,50,1240,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w4-05,83,15,50,75,1.1,0.25,0.05,2,2,NE,10,0,2,15,2019-06-10,47.548599,12.878048,50,1240,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w4-06,50,0,50,5,0,0.2,0.05,2,2,E,10,0,0,50,2019-06-10,47.548599,12.878048,50,1240,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w4-07,54,0,40,47,0,0.3,0.05,2,2,NE,10,0,1,45,2019-06-10,47.548599,12.878048,50,1240,UNC,unclassified,0,7,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w4-08,95,15,80,25,1.1,0.2,0.05,2,2,E,10,0,1,55,2019-06-10,47.548599,12.878048,50,1240,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w4-09,90,10,60,70,1,0.25,0.1,2,2,NE,10,0,1,10,2019-06-10,47.548599,12.878048,50,1240,UNC,unclassified,0,10,0.3,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w4-10,80,0,60,55,0,0.15,0.03,2,2,E,10,0,0,20,2019-06-10,47.548599,12.878048,50,1240,UNC,unclassified,0,7,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w5-01,94,18,70,40,1.5,0.25,0.05,2,2,N,15,0,3,3,2019-07-10,47.531697,12.897659,50,1440,UNC,unclassified,0,2,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w5-02,80,30,75,7,3,0.25,0.05,2,2,N,15,0,2,0,2019-07-10,47.531697,12.897659,50,1440,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w5-03,96,0,85,35,0,0.3,0.05,2,2,N,12,0,4,0,2019-07-10,47.531697,12.897659,50,1440,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w5-04,87,1,70,15,0.5,0.15,0.03,2,2,N,15,0,10,3,2019-07-10,47.531697,12.897659,50,1440,UNC,unclassified,0,1,0,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w5-05,81,7,70,20,1.2,0.4,0.05,2,2,N,15,0,4,15,2019-07-10,47.531697,12.897659,50,1440,UNC,unclassified,0,2,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w5-06,45,3,80,20,0.8,0.25,0.1,2,2,N,15,1,3,1,2019-07-10,47.531697,12.897659,50,1440,UNC,unclassified,0,5,0.01,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-w5-07,47,0,43,15,0,0.2,0.05,2,2,N,15,0,3,50,2019-07-10,47.531697,12.897659,50,1440,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w5-08,60,5,30,60,1.1,0.2,0.02,2,2,N,15,0,1,40,2019-07-10,47.531697,12.897659,50,1440,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w5-09,38,3,35,15,0.5,0.25,0.05,2,2,N,15,0,,60,2019-07-10,47.531697,12.897659,50,1440,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w5-10,70,7,40,15,1.8,0.15,0.02,2,2,N,15,1,7,30,2019-07-10,47.531697,12.897659,50,1440,UNC,unclassified,0,7,0.01,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-w6-01,95,0,94,7,0,0.4,0.1,2,2,S,30,2,3,0,2019-07-10,47.526297,12.914267,50,1810,UNC,unclassified,0,25,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-w6-02,90,0,90,1,0,0.25,0.1,2,2,S,30,0,0,0,2019-07-10,47.526297,12.914267,50,1810,UNC,unclassified,0,80,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w6-03,94,2,93,3,0.8,0.3,0.1,2,2,S,30,0,6,0,2019-07-10,47.526297,12.914267,50,1810,UNC,unclassified,0,30,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w6-04,80,0,77,5,0,0.25,0.1,2,2,S,35,5,10,0,2019-07-10,47.526297,12.914267,50,1810,UNC,unclassified,0,25,0.02,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-w6-05,95,0,95,2,0,0.25,0.1,2,2,S,30,0,5,0,2019-07-10,47.526297,12.914267,50,1810,UNC,unclassified,0,20,0.05,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w6-06,75,0,75,1,0,0.25,0.15,2,2,S,35,3,2,0,2019-07-10,47.526297,12.914267,50,1810,UNC,unclassified,0,75,0.02,0.15,Nationalpark Berchtesgaden,L. Bofinger
-2019-w6-07,97,0,95,20,0,0.3,0.1,2,2,S,25,0,3,0,2019-07-10,47.526297,12.914267,50,1810,UNC,unclassified,0,25,0.03,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w6-08,85,0,85,1,0,0.3,0.15,2,2,S,35,0,0,0,2019-07-10,47.526297,12.914267,50,1810,UNC,unclassified,0,80,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w6-09,99,0,93,4,0,0.3,0.1,2,2,S,35,0,7,0,2019-07-10,47.526297,12.914267,50,1810,UNC,unclassified,0,30,0.05,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w6-10,70,0,70,1,0,0.35,0.2,2,2,S,35,0,1,0,2019-07-10,47.526297,12.914267,50,1810,UNC,unclassified,0,70,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-w7-01,92,0,91,5,0,0.3,0.1,2,2,S,25,6,2,0,2019-07-10,47.527883,12.918724,50,2000,UNC,unclassified,0,30,0.02,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-w7-02,85,0,85,3,0,0.3,0.15,2,2,SE,30,7,0,0,2019-07-10,47.527883,12.918724,50,2000,UNC,unclassified,0,65,0.02,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-w7-03,79,0,77,15,0,0.3,0.1,2,2,SW,25,9,12,0,2019-07-10,47.527883,12.918724,50,2000,UNC,unclassified,0,55,0.05,0.25,Nationalpark Berchtesgaden,L. Bofinger
-2019-w7-04,80,0,80,1,0,0.15,0.07,2,2,W,5,17,1,0,2019-07-10,47.527883,12.918724,50,2000,UNC,unclassified,0,40,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-w7-05,94,0,93,20,0,0.25,0.05,2,2,NW,5,4,2,0,2019-07-10,47.527883,12.918724,50,2000,UNC,unclassified,0,15,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-w7-06,95,0,90,35,0,0.2,0.07,2,2,N,5,1,2,0,2019-07-10,47.527883,12.918724,50,2000,UNC,unclassified,0,15,0.01,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-w7-07,88,0,87,10,0,0.25,0.05,2,2,E,25,10,2,0,2019-07-10,47.527883,12.918724,50,2000,UNC,unclassified,0,10,0.01,0.4,Nationalpark Berchtesgaden,L. Bofinger
-2019-w7-08,65,0,60,10,0,0.25,0.1,2,2,S,20,45,0,0,2019-07-10,47.527883,12.918724,50,2000,UNC,unclassified,0,45,0.01,0.7,Nationalpark Berchtesgaden,L. Bofinger
-2019-w7-09,97,0,96,5,0,0.3,0.05,2,2,E,12,2,1,0,2019-07-10,47.527883,12.918724,50,2000,UNC,unclassified,0,20,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-w7-10,80,0,65,30,0,0.1,0.02,2,2,F,0,3,15,0,2019-07-10,47.527883,12.918724,50,2000,UNC,unclassified,0,5,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma1-01,95,0,85,40,0,0.3,0.1,2,2,N,15,1,4,0,2019-06-09,47.595143,12.923739,50,760,UNC,unclassified,0,1,0.01,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma1-02,97,0,95,40,0,0.2,0.05,2,2,N,5,3,0,0,2019-06-09,47.595143,12.923739,50,760,UNC,unclassified,0,3,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma1-03,96,0,80,85,0,0.4,0.05,2,2,N,3,1,3,0,2019-06-09,47.595143,12.923739,50,760,UNC,unclassified,0,1,0.1,0.02,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma1-04,95,0,80,75,0,0.2,0,2,2,N,10,3,2,0,2019-06-09,47.595143,12.923739,50,760,UNC,unclassified,0,3,,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma1-05,70,0,60,65,0,0.4,0.1,2,2,NW,5,20,10,0,2019-06-09,47.595143,12.923739,50,760,UNC,unclassified,0,1,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma1-06,95,0,85,60,0,0.25,0.05,2,2,NW,10,10,3,0,2019-06-09,47.595143,12.923739,50,760,UNC,unclassified,1,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma1-07,99,0,90,95,0,0.6,0.1,2,2,NW,5,0,1,0,2019-06-09,47.595143,12.923739,50,760,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma1-08,97,0,75,60,0,0.25,0.1,2,2,NW,10,1,1,0,2019-06-09,47.595143,12.923739,50,760,UNC,unclassified,0,3,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma1-09,91,0,75,85,0,0.6,0.1,2,2,NW,10,7,2,0,2019-06-09,47.595143,12.923739,50,760,UNC,unclassified,0.5,1,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma1-10,75,0,65,30,0,0.4,0.2,2,2,N,5,20,7,0,2019-06-09,47.595143,12.923739,50,760,UNC,unclassified,0,5,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma2-01,90,0,88,5,0,0.3,0.05,2,2,S,7,0,10,0,2019-06-29,47.583541,12.940872,50,1250,UNC,unclassified,1,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma2-02,95,0,85,40,0,0.15,0.05,2,2,F,0,0,4,0,2019-06-29,47.583541,12.940872,50,1250,UNC,unclassified,1,15,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma2-03,93,0,85,50,0,0.3,0.05,2,2,NE,10,1,6,0,2019-06-29,47.583541,12.940872,50,1250,UNC,unclassified,0,5,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma2-04,95,0,85,45,0,0.1,0.05,2,2,NW,3,0,5,0,2019-06-29,47.583541,12.940872,50,1250,UNC,unclassified,0,7,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma2-05,75,0,65,50,0,0.3,0.05,2,2,NE,35,0,25,0,2019-06-29,47.583541,12.940872,50,1250,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma2-06,90,0,85,15,0,0.15,0.05,2,2,N,20,0,10,0,2019-06-29,47.583541,12.940872,50,1250,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma2-07,91,0,85,15,0,0.25,0.05,2,2,NE,15,0,7,0,2019-06-29,47.583541,12.940872,50,1250,UNC,unclassified,2,4,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma2-08,90,0,85,10,0,0.1,0.03,2,2,N,7,0,8,0,2019-06-29,47.583541,12.940872,50,1250,UNC,unclassified,1,10,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma2-09,85,0,82,8,0,0.25,0.05,2,2,NE,15,0,15,0,2019-06-29,47.583541,12.940872,50,1250,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma2-10,95,0,85,30,0,0.1,0.03,2,2,N,7,3,2,0,2019-06-29,47.583541,12.940872,50,1250,UNC,unclassified,0,15,0.01,0.15,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma3-01,88,0,87,5,0,0.3,0.05,2,2,W,20,4,7,0,2019-06-29,47.577525,12.942976,50,1420,UNC,unclassified,0,2,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma3-02,85,0,80,15,0,0.35,0.1,2,2,NW,30,0,15,0,2019-06-29,47.577525,12.942976,50,1420,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma3-03,83,0,81,15,0,0.3,0.1,2,2,W,20,12,5,0,2019-06-29,47.577525,12.942976,50,1420,UNC,unclassified,0,2,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma3-04,90,0,80,20,0,0.2,0.05,2,2,NW,10,,8,0,2019-06-29,47.577525,12.942976,50,1420,UNC,unclassified,0,7,0.01,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma3-05,79,0,75,25,0,0.35,0.1,2,2,NW,20,15,6,0,2019-06-29,47.577525,12.942976,50,1420,UNC,unclassified,0,5,0.01,0.35,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma3-06,93,0,90,40,0,0.4,0.1,2,2,NW,25,2,5,0,2019-06-29,47.577525,12.942976,50,1420,UNC,unclassified,0,15,0.01,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma3-07,95,0,80,50,0,0.25,0.05,2,2,W,20,0,5,0,2019-06-29,47.577525,12.942976,50,1420,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma3-08,87,0,80,20,0,0.35,0.15,2,2,NW,15,6,7,0,2019-06-29,47.577525,12.942976,50,1420,UNC,unclassified,0,20,0.01,0.25,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma3-09,93,0,90,7,0,0.5,0.1,2,2,W,20,1,6,0,2019-06-29,47.577525,12.942976,50,1420,UNC,unclassified,0,3,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma3-10,90,0,80,25,0,0.3,0.1,2,2,NW,10,7,3,0,2019-06-29,47.577525,12.942976,50,1420,UNC,unclassified,0,10,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma4-01,91,0,90,2,0,0.3,0.1,2,2,E,25,9,5,0,2019-06-30,47.572059,12.940277,50,1650,UNC,unclassified,0,15,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma4-02,95,0,93,3,0,0.5,0.2,2,2,E,20,3,2,0,2019-06-30,47.572059,12.940277,50,1650,UNC,unclassified,0,70,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma4-03,85,0,85,3,0,0.3,0.1,2,2,E,30,8,7,0,2019-06-30,47.572059,12.940277,50,1650,UNC,unclassified,0,60,0.01,0.4,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma4-04,99,0,99,10,0,0.7,0.3,2,2,E,15,1,0,0,2019-06-30,47.572059,12.940277,50,1650,UNC,unclassified,0,80,0.02,0.35,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma4-05,84,0,82,15,0,0.3,0.1,2,2,E,30,1,15,0,2019-06-30,47.572059,12.940277,50,1650,UNC,unclassified,0,55,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma4-06,87,0,83,10,0,0.4,0.15,2,2,E,15,10,3,0,2019-06-30,47.572059,12.940277,50,1650,UNC,unclassified,0,75,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma4-07,92,0,91,2,0,0.25,0.1,2,2,E,20,5,3,0,2019-06-30,47.572059,12.940277,50,1650,UNC,unclassified,0,30,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma4-08,87,0,83,10,0,0.35,0.15,2,2,E,10,7,6,0,2019-06-30,47.572059,12.940277,50,1650,UNC,unclassified,0,45,0.01,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma4-09,85,0,83,5,0,0.3,0.1,2,2,E,30,10,5,0,2019-06-30,47.572059,12.940277,50,1650,UNC,unclassified,0,30,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma4-10,93,0,87,20,0,0.25,0.15,2,2,E,30,5,2,0,2019-06-30,47.572059,12.940277,50,1650,UNC,unclassified,0,60,0.01,0.35,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma5-01,96,0,96,0,0,0.1,0.02,2,2,N,30,2,0,2,2019-06-30,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma5-02,20,0,20,0,0,0.05,0.01,2,2,N,25,70,0,10,2019-06-30,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma5-03,88,0,88,1,0,0.1,0.02,2,2,N,35,4,1,7,2019-06-30,47.568199,12.930988,50,2010,UNC,unclassified,0,5,0.02,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma5-04,85,0,85,1,0,0.05,0.01,2,2,N,30,15,1,0,2019-06-30,47.568199,12.930988,50,2010,UNC,unclassified,0,,0.01,0.4,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma5-05,50,0,50,0,0,0.1,0.02,2,2,N,35,49,0,1,2019-06-30,47.568199,12.930988,50,2010,UNC,unclassified,0,5,0.02,0.4,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma5-06,55,0,55,1,0,0.2,0.07,2,2,N,25,0,0,40,2019-06-30,47.568199,12.930988,50,2010,UNC,unclassified,0,7,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma5-07,85,0,85,1,0,0.2,0.02,2,2,N,35,0,0,15,2019-06-30,47.568199,12.930988,50,2010,UNC,unclassified,0,20,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma5-08,99,0,99,1,0,0.1,0.01,2,2,N,30,1,0,0,2019-06-30,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma5-09,93,0,93,1,0,0.1,0.02,2,2,N,30,3,0,4,2019-06-30,47.568199,12.930988,50,2010,UNC,unclassified,0,5,0.02,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-wma5-10,40,0,40,1,0,0.07,0.02,2,2,N,30,30,0,30,2019-06-30,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0.15,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb1-01,97,0,92,70,0,0.5,0.2,2,2,N,15,0,1,0,2019-06-13,47.589927,12.943890,50,960,UNC,unclassified,2,1,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb1-02,97,0,90,85,0,0.3,0.05,2,2,N,10,1,2,0,2019-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,1,0.01,0.01,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb1-03,95,0,93,25,0,0.5,0.1,2,2,N,10,0,3,2,2019-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,2,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb1-04,95,0,93,70,0,0.6,0.1,2,2,N,10,2,3,0,2019-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb1-05,82,0,80,30,0,0.5,0.1,2,2,N,8,0,1,17,2019-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb1-06,97,0,90,30,0,0.4,0.05,2,2,N,10,0,3,0,2019-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb1-07,91,0,75,80,0,0.25,0.05,2,2,N,15,0,1,3,2019-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb1-08,97,0,80,45,0,0.3,0.05,2,2,N,10,0,3,0,2019-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb1-09,96,0,91,40,0,0.35,0.1,2,2,N,8,0,3,0,2019-06-13,47.589927,12.943890,50,960,UNC,unclassified,1,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb1-10,95,0,85,20,0,0.65,0.1,2,2,N,10,0,5,0,2019-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb2-01,95,0,93,70,0,0.4,0.2,2,2,NW,25,2,3,0,2019-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,5,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb2-02,97,0,70,95,0,0.3,0.1,2,2,NW,15,1,2,0,2019-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb2-03,98,0,97,15,0,0.4,0.15,2,2,NW,8,0,0,0,2019-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,25,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb2-04,97,0,60,90,0,0.3,0.15,2,2,,15,2,1,0,2019-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,3,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb2-05,88,0,60,65,,0.3,0.05,2,2,W,25,2,10,0,2019-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,3,0.05,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb2-06,99,0,75,80,0,0.3,0.1,2,2,NW,20,1,0,0,2019-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,3,0.01,0.01,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb2-07,96,0,65,93,0,0.35,0.05,2,2,NW,25,2,2,0,2019-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,3,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb2-08,95,0,90,30,0,0.5,0.15,2,2,N,20,3,2,0,2019-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,10,0.01,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb2-09,98,0,92,45,0,0.5,0.2,2,2,NW,5,1,1,0,2019-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,2,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb2-10,100,0,95,30,0,0.25,0.05,2,2,NW,15,0,0,0,2019-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,20,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb3-01,85,0,84,3,0,0.5,0.1,2,2,SE,25,2,13,0,2019-06-29,47.569099,12.961588,50,1420,UNC,unclassified,0,5,0.01,0.15,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb3-02,95,0,85,5,0,0.65,0.07,2,2,SE,5,3,2,0,2019-06-29,47.569099,12.961588,50,1420,UNC,unclassified,0,10,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb3-03,77,0,70,18,0,0.3,0.05,2,2,SE,15,25,8,0,2019-06-29,47.569099,12.961588,50,1420,UNC,unclassified,0,3,0.01,0.25,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb3-04,90,0,75,30,0,0.7,0.15,2,2,N,25,7,3,0,2019-06-29,47.569099,12.961588,50,1420,UNC,unclassified,0,25,0.01,0.25,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb3-05,95,0,93,3,0,0.6,0.05,2,2,NW,5,2,3,0,2019-06-29,47.569099,12.961588,50,1420,UNC,unclassified,0,20,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb3-06,95,0,90,5,0,0.65,0.1,2,2,W,3,1,3,0,2019-06-29,47.569099,12.961588,50,1420,UNC,unclassified,0,15,0.01,0.15,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb3-07,95,0,95,1,0,0.5,0.1,2,2,SE,5,1,3,0,2019-06-29,47.569099,12.961588,50,1420,UNC,unclassified,1,10,0.01,0.05,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb3-08,90,0,75,25,0,0.5,0.35,2,2,NE,3,3,1,0,2019-06-29,47.569099,12.961588,50,1420,UNC,unclassified,1,30,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb3-09,88,0,55,50,0,0.25,0.05,2,2,W,20,2,10,0,2019-06-29,47.569099,12.961588,50,1420,UNC,unclassified,0,5,0.01,0.01,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb3-10,93,0,85,15,0,0.6,0.1,2,2,NE,10,3,4,0,2019-06-29,47.569099,12.961588,50,1420,UNC,unclassified,0,15,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb4-01,70,3,68,3,0.8,0.3,0.1,2,2,NE,20,2,28,0,2019-06-30,47.574483,12.924078,50,1750,UNC,unclassified,0,70,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb4-02,75,5,75,5,0.5,0.25,0.1,2,2,NE,30,0,3,0,2019-06-30,47.574483,12.924078,50,1750,UNC,unclassified,0,45,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb4-03,70,2,70,12,1,0.25,0.1,2,2,NE,30,6,24,0,2019-06-30,47.574483,12.924078,50,1750,UNC,unclassified,0,65,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb4-04,75,0,75,1,0,0.3,0.15,2,2,NE,35,2,3,0,2019-06-30,47.574483,12.924078,50,1750,UNC,unclassified,0,85,0.02,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb4-05,90,0,70,40,0,0.2,0.1,2,2,NE,25,3,30,0,2019-06-30,47.574483,12.924078,50,1750,UNC,unclassified,0,50,0.05,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb4-06,50,0,50,1,0,0.2,0.1,2,2,NE,30,0,0,0,2019-06-30,47.574483,12.924078,50,1750,UNC,unclassified,0,85,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb4-07,85,20,80,55,0.9,0.3,0.1,2,2,NE,30,0,15,0,2019-06-30,47.574483,12.924078,50,1750,UNC,unclassified,0,85,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb4-08,60,0,60,1,0,0.3,0.15,2,2,NE,30,0,0,0,2019-06-30,47.574483,12.924078,50,1750,UNC,unclassified,0,85,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb4-09,90,3,80,60,1,0.3,0.1,2,2,NE,35,2,10,0,2019-06-30,47.574483,12.924078,50,1750,UNC,unclassified,0,80,0.01,0.2,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb4-10,75,7,70,5,2,0.3,0.1,2,2,NE,35,10,1,0,2019-06-30,47.574483,12.924078,50,1750,UNC,unclassified,0,70,0.02,0.7,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb5-01,85,0,84,8,0,0.5,0.1,2,2,E,50,10,5,0,2019-06-30,47.571948,12.935916,50,1810,UNC,unclassified,0,15,0.01,0.7,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb5-02,90,0,75,30,0,0.3,0.2,2,2,E,50,7,3,0,2019-06-30,47.571948,12.935916,50,1810,UNC,unclassified,0,55,0.02,0.3,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb5-03,93,0,93,1,0,0.4,0.1,2,2,E,40,0,7,0,2019-06-30,47.571948,12.935916,50,1810,UNC,unclassified,0,80,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb5-04,95,0,95,1,0,0.45,0.25,2,2,E,45,0,5,0,2019-06-30,47.571948,12.935916,50,1810,UNC,unclassified,0,80,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb5-05,96,0,96,1,0,0.3,0.15,2,2,E,25,0,4,0,2019-06-30,47.571948,12.935916,50,1810,UNC,unclassified,0,85,0.01,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb5-06,99,0,99,1,0,0.45,0.3,2,2,E,45,0,1,0,2019-06-30,47.571948,12.935916,50,1810,UNC,unclassified,0,80,0.02,0,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb5-07,93,0,93,6,0,0.4,0.15,2,2,E,40,1,6,0,2019-06-30,47.571948,12.935916,50,1810,UNC,unclassified,0,75,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb5-08,93,0,90,25,0,0.35,0.2,2,2,E,25,5,2,0,2019-06-30,47.571948,12.935916,50,1810,UNC,unclassified,0,60,0.02,0.15,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb5-09,91,0,90,3,0,0.4,0.15,2,2,E,45,3,6,0,2019-06-30,47.571948,12.935916,50,1810,UNC,unclassified,0,80,0.01,0.1,Nationalpark Berchtesgaden,L. Bofinger
-2019-wmb5-10,80,0,80,1,0,0.35,0.2,2,2,E,40,2,1,0,2019-06-30,47.571948,12.935916,50,1810,UNC,unclassified,0,90,0.02,0.25,Nationalpark Berchtesgaden,L. Bofinger
+H1-01,99,0,95,40,0,0.15,0.03,2,2,F,0,0,1,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H1-02,93,0,93,20,0,0.35,0.05,2,2,F,0,0,2,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,5,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H1-03,98,0,90,45,0,0.07,0.02,2,2,F,0,0,1,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H1-04,93,0,93,50,0,0.3,0.05,2,2,F,0,0,7,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,0,5,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H1-05,98,0,90,75,0,0.2,0.04,2,2,F,0,0,1,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,1,1,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H1-06,93,0,90,35,0,0.4,0.1,2,2,F,0,2,2,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,3,2,0,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H1-07,99,0,97,35,0,0.04,0,2,2,F,0,0,1,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,0,0,0.15,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H1-08,93,0,90,35,0,0.3,0.05,2,2,F,0,0,5,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,2,3,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H1-09,98,0,95,40,0,0.1,0.03,2,2,F,0,0,2,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,1,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H1-10,95,0,93,30,0,0.35,0.1,2,2,F,0,0,5,0,2009-06-16,47.590260,12.835741,50,820,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H2-01,90,0,85,45,0,0.1,0.03,2,2,SE,25,0,10,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H2-02,98,0,90,60,0,0.2,0.05,2,2,SE,25,0,2,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H2-03,98,0,95,25,0,0.2,0.05,2,2,SE,25,0,2,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H2-04,95,0,92,35,0,0.3,0.05,2,2,SE,30,1,4,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,0,0,0,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H2-05,96,0,90,30,0,0.15,0.05,2,2,S,30,0,4,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H2-06,96,0,95,25,0,0.35,0.1,2,2,SE,35,0,4,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H2-07,95,0,90,35,0,0.07,0.03,2,2,SE,25,0,5,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H2-08,95,0,90,45,0,0.3,0.1,2,2,SE,35,0,5,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,0,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H2-09,94,0,90,30,0,0.2,0.05,2,2,SE,25,1,4,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,1,0,0,0.01,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H2-10,97,0,95,25,0,0.3,0.1,2,2,SE,30,1,1,0,2009-06-16,47.574629,12.801190,50,1000,UNC,unclassified,1,0,0,0.01,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H3-01,97,0,0,25,0,0.1,0.05,2,2,E,35,0,3,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H3-02,93,0,93,5,0,0.3,0.1,2,2,E,35,0,7,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H3-03,97,0,95,35,0,0.15,0.05,2,2,E,40,0,3,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H3-04,92,0,90,20,0,0.3,0.1,2,2,E,45,0,8,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H3-05,98,0,95,45,0,0.1,0.02,2,2,E,45,0,2,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H3-06,95,0,95,45,0,0.2,0.05,2,2,E,50,0,5,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H3-07,99,0,97,35,0,0.15,0.04,2,2,N,5,0,1,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H3-08,95,0,93,25,0,0.25,0.1,2,2,W,30,0,5,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H3-09,98,0,97,30,0,0.15,0.05,2,2,NW,5,0,0,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H3-10,98,0,95,45,0,0.6,0.2,2,2,S,5,0,2,0,2009-06-16,47.560429,12.799116,50,1090,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H4-01,75,0,70,25,0,0.15,0.1,2,2,NE,5,25,0,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H4-02,95,0,90,75,0,0.1,0.05,2,2,NE,15,5,0,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,2,0,0.03,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H4-03,97,0,95,25,0,0.1,0.03,2,2,NE,10,2,1,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H4-04,95,0,95,55,0,0.7,0.3,2,2,NE,10,5,0,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H4-05,98,0,95,25,0,0.1,0.04,2,2,SE,15,1,1,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0.15,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H4-06,96,0,96,10,0,0.5,0.3,2,2,E,15,4,0,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H4-07,97,0,85,80,0,0.3,0.1,2,2,NE,20,2,1,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H4-08,93,0,90,60,0,0.35,0.1,2,2,NE,20,7,0,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0.4,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H4-09,88,0,85,10,0,0.35,0.15,2,2,NE,10,2,0,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H4-10,98,0,90,70,0,0.35,0.1,2,2,E,15,0,2,0,2009-06-16,47.557120,12.807109,50,1330,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H5-01,98,0,97,5,0,0.5,0.12,2,2,SW,25,1,1,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0.02,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H5-02,97,0,97,3,0,0.1,0.05,2,2,SW,30,3,0,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0.15,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H5-03,99,0,97,10,0,0.05,0.03,2,2,SW,10,1,0,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0.02,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H5-04,99,0,99,40,0,0.2,0.05,2,2,SW,10,0,0,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H5-05,91,0,85,45,0,0.15,0.1,2,2,SW,5,8,1,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H5-06,94,0,80,45,0,0.1,0.03,2,2,W,15,5,0,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0.15,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H5-07,85,0,75,40,0,0.4,0.05,2,2,S,5,25,0,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0.4,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H5-08,98,0,85,85,0,0.08,0.03,2,2,W,10,3,0,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0.03,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H5-09,98,0,95,25,0,0.3,0.05,2,2,S,25,1,1,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,0,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H5-10,99,0,98,5,0,0.15,0.1,2,2,S,15,0,1,0,2009-07-01,47.559068,12.816539,50,1580,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H6-01,97,0,75,5,0,0.15,0.1,2,2,W,30,2,1,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,25,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H6-02,75,0,75,30,0,0.15,0.08,2,2,W,35,2,5,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,25,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H6-03,95,0,80,10,0,0.2,0.1,2,2,W,30,4,1,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,15,0.01,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H6-04,68,0,65,25,0,0.15,0.05,2,2,W,30,15,7,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,30,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H6-05,85,4,85,5,1.5,0.25,0.15,2,2,W,25,0,0,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,10,0.02,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H6-06,65,4,60,30,0,0.15,0.05,2,2,W,25,20,20,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,15,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H6-07,95,0,80,10,0,0.15,0.07,2,2,W,35,0,5,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H6-08,85,0,83,35,0,0.15,0.05,2,2,W,35,3,8,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,25,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H6-09,98,0,85,5,0,0.15,0.1,2,2,W,10,2,0,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,20,0.01,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H6-10,90,0,85,25,0,0.15,0.05,2,2,W,35,3,1,0,2009-07-01,47.555415,12.823069,50,1800,UNC,unclassified,0,25,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H7-01,94,0,90,5,0,0.07,0.03,2,2,W,25,3,3,0,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,1,0.01,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H7-02,93,0,83,75,0,0.07,0.03,2,2,W,40,4,3,0,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,2,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H7-03,98,0,97,5,0,0.08,0.05,2,2,W,40,1,1,0,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,15,0.01,0.01,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H7-04,94,0,90,15,0,0.07,0.03,2,2,W,45,5,1,0,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,5,0,0.35,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H7-05,98,0,95,15,0,0.12,0.03,2,2,W,40,1,1,0,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,10,0.01,0.03,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H7-06,80,0,75,25,0,0.08,0.03,2,2,W,40,4,4,12,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,4,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H7-07,96,0,95,5,0,0.12,0.05,2,2,W,45,3,1,0,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,5,0.01,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H7-08,94,0,90,20,0,0.06,0.03,2,2,W,45,1,5,0,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,5,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H7-09,45,0,45,3,0,0.12,0.04,2,2,W,45,10,5,40,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,3,0.01,0.15,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+H7-10,80,0,76,20,0,0.07,0.03,2,2,W,45,15,5,0,2009-07-01,47.552077,12.829740,50,1980,UNC,unclassified,0,3,0,0.4,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO1-01,90,0,90,5,0,0.4,0.1,2,2,N,15,8,2,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO1-02,95,0,92,25,0,1,0.2,2,2,NE,20,5,3,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO1-03,88,0,80,10,0,0.5,0.1,2,2,N,35,8,4,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO1-04,95,0,90,55,0,0.5,0.1,2,2,NE,30,5,2,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO1-05,98,0,90,70,0,0.15,0.05,2,2,N,25,2,0,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO1-06,95,0,85,70,0,0.5,0.2,2,2,N,30,5,3,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO1-07,97,0,97,30,0,0.5,0.05,2,2,N,30,0,3,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO1-08,95,0,92,30,0,0.3,0.1,2,2,N,20,2,3,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0.02,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO1-09,99,0,95,55,0,0.4,0.1,2,2,N,10,0,1,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO1-10,95,0,95,25,0,0.7,0.1,2,2,N,10,5,3,0,2009-06-10,47.603719,12.880530,50,830,UNC,unclassified,0,0,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO2-01,99,0,99,35,0,0.2,0.1,2,2,N,10,0,1,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO2-02,98,0,98,50,0,0.35,0.2,2,2,N,15,0,0,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO2-03,98,0,97,60,0,0.25,0.15,2,2,N,10,1,1,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO2-04,96,0,96,45,0,0.5,0.3,2,2,N,7,3,1,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,2,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO2-05,100,0,100,45,0,0.25,0.15,2,2,N,10,0,0,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO2-06,100,0,100,15,0,0.55,0.35,2,2,N,5,0,0,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO2-07,100,0,100,35,0,0.25,0.15,2,2,N,10,0,0,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO2-08,98,0,93,70,0,0.4,0.15,2,2,N,10,0,2,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO2-09,98,0,98,60,0,0.25,0.15,2,2,N,10,0,2,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO2-10,98,0,93,70,0,0.2,0.1,2,2,N,10,0,2,0,2009-06-18,47.589404,12.893117,50,1050,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO3-01,100,75,100,55,1,0.3,0.15,2,2,N,3,0,0,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO3-02,100,0,100,40,0,0.7,0.4,2,2,NE,5,0,0,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,10,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO3-03,100,2,100,30,0.5,0.35,0.2,2,2,N,2,0,0,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO3-04,100,20,98,5,2,0.75,0.35,2,2,NE,5,0,0,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,10,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO3-05,99,60,85,35,2,0.5,0.2,2,2,N,3,1,0,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,0,0,0.4,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO3-06,98,15,98,15,1.8,0.45,0.3,2,2,NE,10,0,2,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,60,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO3-07,98,5,98,15,1.2,0.45,0.3,2,2,E,3,0,0,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO3-08,100,50,95,15,2.2,0.7,0.3,2,2,NE,5,2,0,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,25,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO3-09,100,45,98,15,1.2,0.35,0.25,2,2,NE,3,0,0,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO3-10,99,35,98,25,1.8,0.8,0.4,2,2,E,5,0,1,0,2009-06-18,47.584147,12.887505,50,1340,UNC,unclassified,0,30,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO4-01,85,0,85,15,0,0.2,0.1,2,2,NE,20,0,0,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,35,0.03,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO4-02,95,0,90,60,0,0.3,0.2,2,2,NE,25,3,2,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,25,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO4-03,99,0,95,15,0,0.2,0.1,2,2,NE,15,1,0,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,35,0.02,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO4-04,93,0,93,15,0,0.3,0.1,2,2,NE,20,0,7,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,35,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO4-05,99,0,90,10,0,0.2,0.1,2,2,NE,25,0,1,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,45,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO4-06,96,0,93,20,0,0.25,0.2,2,2,NE,35,0,4,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,25,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO4-07,98,0,95,5,0,0.2,0.1,2,2,NE,10,1,1,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,15,0.01,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO4-08,92,0,90,15,0,0.35,0.2,2,2,NE,30,3,5,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,60,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO4-09,97,0,85,5,0,0.35,0.15,2,2,N,25,3,0,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,35,0.01,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO4-10,90,0,85,25,0,0.3,0.15,2,2,NE,30,5,5,0,2009-06-18,47.583090,12.882177,50,1580,UNC,unclassified,0,40,0,0.5,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO5-01,50,0,45,10,0,0.07,0.03,2,2,E,25,5,45,0,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,5,0.01,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO5-02,75,0,72,20,0,0.05,0.04,2,2,NE,15,0,25,0,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,3,0.03,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO5-03,40,0,35,13,0,0.04,0.02,2,2,E,35,15,2,35,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO5-04,95,0,75,80,0,0.05,0.03,2,2,NE,40,2,3,0,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,2,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO5-05,82,0,75,40,0,0.04,0.01,2,2,NE,10,8,0,0,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,0,0,0.03,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO5-06,90,0,85,55,0,0.05,0.03,2,2,F,0,7,3,0,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,3,0,0.5,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO5-07,75,0,30,75,0,0.03,0.01,2,2,W,40,25,0,0,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,0,0,0.15,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO5-08,80,0,15,80,0,0.05,0.01,2,2,N,25,15,5,0,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,0,0,0.15,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO5-09,62,0,45,65,0,0.05,0.02,2,2,W,45,10,3,35,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,0,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+HO5-10,85,0,70,65,0,0.05,0.03,2,2,E,30,12,3,0,2009-06-18,47.578203,12.877023,50,1830,UNC,unclassified,0,3,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T1-01,98,0,98,2,0,1,0.1,2,2,S,30,0,0,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T1-02,95,0,95,3,0,1,0.3,2,2,S,30,0,2,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T1-03,95,0,95,1,0,1,0.1,2,2,S,30,0,5,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T1-04,95,0,95,3,0,1,0.2,2,2,S,30,0,3,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T1-05,98,0,99,2,0,1,0.8,2,2,S,30,2,0,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T1-06,92,0,92,3,0,1,0.2,2,2,S,30,0,7,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T1-07,99,0,99,3,0,0.8,0.1,2,2,S,30,0,1,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T1-08,97,0,96,4,0,1,0.3,2,2,S,30,0,3,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T1-09,85,0,84,2,0,0.7,0.1,2,2,S,30,0,15,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T1-10,90,0,90,2,0,1.2,0.3,2,2,S,35,0,10,0,2009-06-10,47.609696,12.899134,50,730,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T2-01,80,0,75,5,0,0.25,0.05,2,2,SE,40,0,20,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T2-02,90,0,80,40,0,0.5,0.1,2,2,SE,35,0,10,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T2-03,97,0,80,45,0,0.05,0.01,2,2,SE,35,0,3,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,0,0.02,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T2-04,95,0,93,10,0,0.7,0.2,2,2,SE,35,0,5,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T2-05,100,0,100,2,0,1,0.2,2,2,S,35,0,0,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T2-06,85,0,85,10,0,0.5,0.1,2,2,SE,40,0,10,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,5,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T2-07,96,0,96,10,0,0.7,0.1,2,2,S,40,0,4,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T2-08,97,0,97,5,0,1,0.1,2,2,S,35,0,3,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T2-09,99,0,99,2,0,0.8,0.15,2,2,S,30,0,0,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T2-10,97,0,95,5,0,1,0.2,2,2,S,35,0,2,0,2009-06-10,47.607880,12.912434,50,740,UNC,unclassified,0,1,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T3-01,100,0,100,1,0,1.1,0.3,2,2,S,30,0,0,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T3-02,95,0,95,2,0,1,0.3,2,2,S,30,0,5,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T3-03,98,0,98,2,0,1,0.15,2,2,S,30,0,0,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T3-04,100,0,100,2,0,1,0.4,2,2,S,30,0,0,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T3-05,99,0,99,2,0,1,0.3,2,2,S,35,0,0,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T3-06,98,0,98,3,0,1,0.4,2,2,S,35,0,2,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T3-07,98,0,98,2,0,0.6,0.25,2,2,S,30,0,0,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T3-08,97,0,97,3,0,1,0.5,2,2,S,30,0,0,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T3-09,98,0,98,3,0,0.9,0.25,2,2,S,35,0,0,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T3-10,99,0,99,2,0,1,0.5,2,2,S,30,0,1,0,2009-06-10,47.605365,12.918605,50,660,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T4-01,85,0,85,5,0,0.4,0.1,2,2,SE,30,0,3,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,12,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T4-02,95,0,95,1,0,0.9,0.2,2,2,SE,35,0,4,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,1,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T4-03,97,0,97,2,0,0.5,0.2,2,2,SE,30,0,1,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,2,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T4-04,96,0,96,10,0,0.5,0.2,2,2,SE,30,0,3,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,3,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T4-05,90,0,90,3,0,0.25,0.1,2,2,SE,35,0,3,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,8,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T4-06,93,0,75,70,0,0.7,0.2,2,2,SE,42,0,10,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T4-07,90,0,90,10,0,0.45,0.1,2,2,SE,30,0,3,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,7,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T4-08,92,0,80,40,0,0.7,0.2,2,2,SE,45,0,8,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,3,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T4-09,95,0,95,15,0,0.01,0,2,2,SE,40,0,3,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,2,0.03,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T4-10,95,0,85,70,0,0.5,0.2,2,2,SE,45,0,5,0,2009-06-11,47.612508,12.942637,50,650,UNC,unclassified,0,3,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T5-01,100,0,100,1,0,0.7,0.15,2,2,NW,15,0,0,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,15,0.5,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T5-02,98,0,98,20,0,1.2,0.4,2,2,NW,25,0,2,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,15,0.1,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T5-03,98,0,98,15,0,0.8,0.2,2,2,NW,25,0,0,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,20,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T5-04,99,0,99,35,0,1.1,0.4,2,2,NW,30,0,1,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,20,0.1,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T5-05,98,0,98,15,0,0.4,0.15,2,2,W,20,0,0,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,10,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T5-06,99,0,99,30,0,1.2,0.4,2,2,NW,35,0,1,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,20,0.2,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T5-07,98,0,98,20,0,0.35,0.2,2,2,W,20,0,0,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,25,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T5-08,95,0,95,40,0,1,0.4,2,2,NW,20,0,0,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,25,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T5-09,99,0,99,15,0,0.4,0.15,2,2,W,20,0,0,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,10,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+T5-10,98,0,98,55,0,1,0.5,2,2,NW,25,0,2,0,2009-06-13,47.604195,12.946892,50,750,UNC,unclassified,0,15,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W1-01,83,0,65,20,0,0.03,0.01,2,2,N,5,0,2,15,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W1-02,85,0,50,70,0,0.3,0.1,2,2,NW,3,0,3,12,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W1-03,64,40,25,0,0,0.2,0.02,2,2,N,5,0,1,35,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W1-04,95,0,58,70,0,0.3,0.1,2,2,NE,3,0,2,3,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,10,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W1-05,85,0,70,30,0,0.1,0.03,2,2,N,5,0,0,15,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W1-06,95,7,85,60,1,0.3,0.1,2,2,NW,5,0,3,2,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,8,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W1-07,82,0,70,25,0,0.1,0.03,2,2,E,5,0,3,15,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W1-08,80,0,60,50,0,0.3,0.1,2,2,SE,3,0,5,15,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,5,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W1-09,90,0,50,40,0,0.1,0.02,2,2,N,5,0,0,10,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W1-10,62,0,55,40,0,0.3,0.1,2,2,SE,5,0,3,35,2009-06-12,47.580092,12.905263,50,820,UNC,unclassified,0,3,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W2-01,55,0,50,10,0,0.3,0.1,2,2,E,15,0,3,15,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W2-02,95,0,75,80,0,1.2,0.3,2,2,SE,25,0,2,5,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,3,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W2-03,35,0,30,15,0,0.15,0.03,2,2,E,30,0,0,50,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,1,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W2-04,60,0,50,50,0,1,0.2,2,2,SE,40,0,0,40,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,10,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W2-05,80,0,70,15,0,0.35,0.1,2,2,E,25,0,2,10,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,8,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W2-06,75,0,75,30,0,0.8,0.3,2,2,SE,20,0,0,10,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,15,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W2-07,85,0,80,20,0,0.25,0.05,2,2,E,25,0,0,10,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,5,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W2-08,75,0,75,10,0,1,0.3,2,2,SE,25,3,2,0,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,20,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W2-09,82,0,82,30,0,0.7,0.2,2,2,E,20,0,0,3,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,15,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W2-10,80,0,75,25,0,1,0.3,2,2,SE,25,0,5,15,2009-06-12,47.572064,12.893326,50,1060,UNC,unclassified,0,15,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W3-01,99,0,70,70,0,0.3,0.2,2,2,NE,10,0,1,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W3-02,98,0,85,60,0,0.5,0.2,2,2,F,0,0,2,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,10,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W3-03,90,0,70,35,0,0.25,0.02,2,2,SE,5,0,0,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,10,0.02,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W3-04,98,0,92,55,0,0.5,0.1,2,2,E,7,0,2,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W3-05,95,0,95,35,0,0.2,0.1,2,2,NE,10,0,0,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W3-06,95,0,90,75,0,0.4,0.05,2,2,NE,5,0,2,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W3-07,95,0,90,10,0,0.1,0.03,2,2,NE,5,0,5,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W3-08,98,0,90,80,0,0.4,0.05,2,2,E,3,0,2,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W3-09,95,0,90,10,0,0.1,0.03,2,2,NE,5,0,5,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,1,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W3-10,93,0,85,60,0,0.5,0.2,2,2,SE,3,0,0,0,2009-06-12,47.553078,12.884208,50,1170,UNC,unclassified,0,7,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W4-01,77,0,35,45,0,0.3,0.1,2,2,NE,5,0,3,20,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W4-02,80,8,60,40,0.8,0.5,0.1,2,2,NE,5,0,2,20,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,5,0.03,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W4-03,78,30,60,20,1.5,0.15,0.03,2,2,NE,5,0,2,20,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W4-04,85,0,80,30,0,0.4,0.1,2,2,NE,5,0,3,12,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,5,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W4-05,69,0,50,20,0,0.15,0.05,2,2,NE,5,0,1,30,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W4-06,65,5,45,40,0.7,0.4,0.1,2,2,NE,5,0,5,28,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,2,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W4-07,40,0,35,10,0,0.05,0.02,2,2,NE,5,0,1,60,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W4-08,60,0,45,30,0,0.3,0.05,2,2,NE,5,0,6,32,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,2,0.03,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W4-09,88,0,70,25,0,0.15,0.03,2,2,NE,5,0,2,10,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W4-10,85,15,70,60,0.7,0.5,0.1,2,2,NE,5,0,3,5,2009-06-12,47.548599,12.878048,50,1240,UNC,unclassified,0,7,0.03,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W5-01,30,0,30,1,0,0.05,0.03,2,2,E,40,0,0,20,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W5-02,75,0,45,50,0,0.1,0.05,2,2,NE,10,0,0,25,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W5-03,70,2,60,25,0.35,0.05,0.02,2,2,NE,15,0,2,28,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W5-04,85,15,60,75,0.7,0.1,0.05,2,2,NE,15,0,2,13,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,5,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W5-05,85,5,45,60,3,0.06,0.03,2,2,NE,15,0,10,5,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,1.6,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W5-06,95,10,60,90,0.7,0.1,0.05,2,2,NE,5,0,2,3,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W5-07,90,45,60,15,2,0.1,0.05,2,2,NE,15,0,1,5,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,15,0.02,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W5-08,75,5,45,60,0.5,0.15,0.05,2,2,N,12,0,2,23,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W5-09,95,45,75,10,5,0.15,0.1,2,2,NE,15,0,0,5,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,30,0.02,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W5-10,97,20,95,15,1.3,0.25,0.1,2,2,NE,15,0,3,0,2009-06-29,47.531697,12.897659,50,1440,UNC,unclassified,0,10,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W6-01,96,0,96,20,0,0.15,0.05,2,2,S,25,0,4,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,15,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W6-02,97,0,97,15,0,0.15,0.1,2,2,S,20,0,3,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,25,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W6-03,72,0,70,25,0,0.2,0.1,2,2,S,30,20,3,5,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,25,0,0.4,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W6-04,85,0,78,35,0,0.2,0.1,2,2,S,35,0,15,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,40,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W6-05,92,0,90,15,0,0.2,0.1,2,2,S,35,0,8,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,40,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W6-06,93,0,93,15,0,0.2,0.1,2,2,S,35,0,7,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,35,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W6-07,96,0,85,45,0,0.15,0.1,2,2,S,35,0,4,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,25,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W6-08,95,0,90,15,0,0.3,0.15,2,2,S,30,3,2,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,15,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W6-09,93,0,93,25,0,0.2,0.1,2,2,S,25,2,5,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,15,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W6-10,95,0,88,30,0,0.25,0.1,2,2,S,30,0,5,0,2009-06-29,47.526297,12.914267,50,1810,UNC,unclassified,0,25,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W7-01,97,0,90,10,0,0.2,0.1,2,2,W,5,3,0,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,20,0.02,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W7-02,96,0,95,10,0,0.2,0.1,2,2,SW,5,4,0,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,20,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W7-03,95,0,90,35,0,0.1,0.04,2,2,NE,35,3,2,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,20,0.01,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W7-04,70,0,65,15,0,0.1,0.05,2,2,N,10,30,0,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,5,0.01,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W7-05,98,0,95,0,0,0.2,0.1,2,2,N,5,2,0,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0.1,15,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W7-06,53,0,50,10,0,0.1,0.03,2,2,N,40,45,1,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,3,0.01,0.5,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W7-07,98,0,95,5,0,0.25,0.1,2,2,N,5,2,0,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W7-08,65,0,60,5,0,0.1,0.04,2,2,NE,5,35,0,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W7-09,91,0,85,35,0,0.1,0.03,2,2,NE,5,5,4,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,3,0.01,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+W7-10,90,0,80,25,0,0.1,0.03,2,2,SE,15,25,0,0,2009-06-29,47.527883,12.918724,50,2000,UNC,unclassified,0,2,0.01,0.15,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa1-01,98,0,85,45,0,0.15,0.1,,,N,15,2,0,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,3,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa1-02,98,0,80,70,0,0.5,0.2,,,N,15,0,2,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,5,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa1-03,98,0,85,55,0,0.15,0.05,,,N,25,1,1,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa1-04,93,0,85,65,0,0.6,0.2,,,N,5,7,0,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,5,0.05,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa1-05,93,0,75,80,0,0.15,0.05,,,N,30,5,0,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,2,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa1-06,95,0,85,70,0,0.7,0.2,,,NE,15,5,1,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,3,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa1-07,98,0,98,15,0,0.25,0.1,,,S,5,0,2,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa1-08,95,0,75,75,0,0.5,0.2,,,W,25,5,1,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,1,2,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa1-09,97,0,90,65,0,0.15,0.05,,,N,15,0,3,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa1-10,95,0,92,35,0,0.7,0.2,,,F,0,5,0,0,2009-06-13,47.595143,12.923739,50,760,UNC,unclassified,0,2,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa2-01,95,0,80,65,0,0.07,0.02,,,NE,5,2,3,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa2-02,94,0,90,15,0,0.3,0.1,,,F,0,0,4,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,2,5,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa2-03,97,0,95,40,0,0.1,0.03,,,NE,5,0,3,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,0,2,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa2-04,90,0,75,40,0,0.3,0.05,,,NE,5,0,6,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,4,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa2-05,97,0,90,40,0,0.1,0.05,,,E,5,0,3,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa2-06,95,0,90,40,0,0.4,0.2,,,F,0,0,5,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,0,5,0.2,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa2-07,93,0,85,60,0,0.25,0.05,,,N,2,1,5,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,1,1,0.01,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa2-08,95,0,90,25,0,0.3,0.1,,,SE,5,0,3,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,0,3,0.1,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa2-09,95,0,87,50,0,0.25,0.05,,,NE,5,0,3,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,0,2,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa2-10,95,0,90,40,0,0.3,0.1,,,W,5,0,5,0,2009-06-13,47.583541,12.940872,50,1250,UNC,unclassified,0,2,0.1,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa3-01,59,0,59,3,0,0.2,0.1,,,W,15,1,40,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,15,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa3-02,95,0,92,30,0,0.3,0.1,,,W,20,2,3,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa3-03,92,0,85,30,0,0.1,0.05,,,W,10,4,4,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa3-04,94,0,94,25,0,0.35,0.1,,,W,15,5,1,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,5,0,0.5,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa3-05,98,0,98,5,0,0.3,0.15,,,W,5,2,0,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,5,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa3-06,95,0,95,10,0,0.4,0.2,,,W,10,5,0,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,0,0,0.35,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa3-07,99,0,98,5,0,0.35,0.15,,,W,15,1,0,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,55,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa3-08,15,0,80,20,0,0.35,0.15,,,W,20,15,5,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,0,0,0.6,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa3-09,98,0,97,5,0,0.3,0.15,,,W,10,2,0,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,10,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa3-10,95,0,80,80,0,0.2,0.1,,,NW,20,0,5,0,2009-06-17,47.577525,12.942976,50,1420,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa4-01,98,0,95,0,0,0.15,0.05,,,E,25,1,1,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,40,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa4-02,98,0,98,25,0,0.7,0.35,,,E,25,0,2,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,30,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa4-03,97,0,75,35,0,0.2,0.1,,,E,15,2,1,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,45,0.01,0.03,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa4-04,95,0,92,60,0,0.6,0.25,,,NE,20,3,2,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,15,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa4-05,99,0,97,25,0,0.2,0.07,,,S,15,1,0,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,30,0.01,0.01,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa4-06,90,0,87,25,0,0.6,0.2,,,E,20,2,8,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,3,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa4-07,96,0,95,15,0,0.25,0.1,,,E,15,2,2,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,25,0.02,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa4-08,90,0,85,35,0,0.5,0.3,,,E,20,5,5,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,30,0,0.15,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa4-09,96,0,70,15,0,0.15,0.1,,,E,10,3,1,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,65,0.02,0.25,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa4-10,93,0,90,25,0,0.8,0.35,,,E,10,1,6,0,2009-06-17,47.572059,12.940277,50,1650,UNC,unclassified,0,20,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa5-01,99,0,99,2,0,0.04,0.02,,,N,25,0,0,1,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa5-02,98,0,98,1,0,0.05,0.03,,,N,25,0,0,2,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa5-03,94,0,94,2,0,0.04,0.02,,,N,25,0,2,2,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa5-04,100,0,100,0,0,0.05,0.03,,,N,30,0,0,0,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa5-05,74,0,74,2,0,0.05,0.03,,,N,25,5,1,20,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa5-06,97,0,97,0,0,0.05,0.03,,,N,30,3,0,0,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa5-07,96,0,96,1,0,0.05,0.02,,,N,15,2,1,0,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa5-08,40,0,40,0,0,0.05,0.03,,,N,40,50,0,10,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0.4,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa5-09,38,0,38,2,0,0.05,0.03,,,N,20,0,2,60,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMa5-10,95,0,95,1,0,0.05,0.03,,,N,35,3,0,2,2009-06-17,47.568199,12.930988,50,2010,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb1-01,98,0,97,60,0,0.2,0.05,,,N,10,0,0,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,1,0.01,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb1-02,98,0,95,70,0,0.7,0.3,,,N,10,0,2,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,2,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb1-03,98,0,95,35,0,0.1,0.02,,,N,5,0,2,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb1-04,93,0,85,60,0,0.5,0.2,,,N,15,0,7,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb1-05,95,0,90,50,0,0.1,0.03,,,N,10,0,5,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb1-06,98,0,98,65,0,1,0.4,,,N,10,0,2,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb1-07,98,0,95,85,0,0.1,0.03,,,N,10,1,1,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb1-08,99,0,95,70,0,1,0.4,,,N,5,0,1,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb1-09,98,0,95,50,0,0.25,0.1,,,N,10,0,2,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb1-10,95,0,90,65,0,0.5,0.2,,,N,10,2,3,0,2009-06-13,47.589927,12.943890,50,960,UNC,unclassified,0,2,0,0.05,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb2-01,97,0,85,90,0,0.05,0,,,NW,20,0,3,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0.1,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb2-02,98,0,98,50,0,1,0.3,,,NW,10,0,2,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb2-03,99,0,70,95,0,0.1,0.02,,,NW,10,0,1,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb2-04,93,0,90,45,0,0.6,0.3,,,NW,5,3,4,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,2,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb2-05,98,0,90,75,0,0.05,0.02,,,NW,10,0,2,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb2-06,95,0,80,55,0,0.5,0.2,,,NW,5,2,3,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb2-07,98,0,90,80,0,0.15,0.05,,,NW,5,1,1,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb2-08,98,0,97,25,0,0.8,0.3,,,NW,5,0,2,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb2-09,99,0,95,45,0,0.4,0.1,,,NW,5,0,1,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb2-10,98,0,90,45,0,0.8,0.2,,,NW,15,0,2,0,2009-06-13,47.576168,12.955422,50,1130,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb3-01,99,0,95,25,0,0.15,0.1,,,S,10,0,1,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb3-02,98,0,98,10,0,0.5,0.3,,,NE,10,0,2,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb3-03,93,0,85,25,0,0.1,0.03,,,SW,5,3,4,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb3-04,93,0,90,15,0,0.6,0.25,,,F,0,1,3,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,3,2,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb3-05,88,0,85,25,0,0.2,0.1,,,S,10,10,2,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,0,0,0,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb3-06,93,0,85,35,0,0.3,0.1,,,SW,5,2,3,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,2,1,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb3-07,94,0,90,25,0,0.25,0.15,,,S,10,2,2,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,0,0,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb3-08,90,0,90,10,0,0.8,0.3,,,W,15,7,0,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,3,0,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb3-09,99,0,98,30,0,0.3,0.15,,,SW,10,0,1,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,0,0,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb3-10,93,0,93,15,0,0.7,0.3,,,E,10,1,4,0,2009-06-16,47.569099,12.961588,50,1420,UNC,unclassified,0,4,0.2,0.4,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb4-01,59,5,55,25,0.5,0.2,0.05,,,N,30,40,1,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,25,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb4-02,95,3,93,75,1.5,0.5,0.25,,,N,35,5,0,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,25,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb4-03,98,0,80,15,0,0.15,0.05,,,N,30,1,1,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,25,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb4-04,80,0,80,15,0,0.1,0.05,,,N,25,3,17,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,40,0,0.2,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb4-05,97,0,85,15,0,0.2,0.1,,,N,25,1,2,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,35,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb4-06,90,0,90,15,0,0.15,0.05,,,N,10,0,10,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,20,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb4-07,99,0,85,10,0,0.25,0.1,,,N,15,0,1,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,45,0.04,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb4-08,90,3,90,10,1,0.25,0.1,,,N,30,0,10,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,40,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb4-09,94,0,90,10,0,0.2,0.1,,,N,30,2,2,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,40,0.02,0.1,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb4-10,30,5,90,15,1,0.25,0.1,,,N,25,0,10,0,2009-06-17,47.574483,12.924078,50,1750,UNC,unclassified,0,40,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb5-01,98,0,98,5,0,0.3,0.15,,,E,50,0,0,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,85,0.07,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb5-02,97,0,97,10,0,0.6,0.35,,,E,45,0,3,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,40,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb5-03,80,0,75,10,0,0.2,0.1,,,E,60,0,15,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,50,0.05,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb5-04,89,0,80,60,0,0.6,0.3,,,E,60,8,3,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,35,0,0.5,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb5-05,100,0,100,5,0,0.3,0.15,,,E,25,0,0,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,30,0.04,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb5-06,95,0,92,10,0,0.7,0.3,,,E,45,0,5,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,60,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb5-07,97,0,95,10,0,0.35,0.15,,,E,25,2,1,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,45,0.05,0.25,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb5-08,96,0,93,40,0,0.4,0.2,,,E,25,0,4,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,35,0,0,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb5-09,97,0,95,15,0,0.3,0.15,,,E,35,1,2,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,45,0,0.02,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser
+WMb5-10,75,0,70,10,0,0.4,0.2,,,E,50,18,7,0,2009-06-17,47.571948,12.935916,50,1810,UNC,unclassified,0,7,0,0.3,Nationalpark Berchtesgaden,T. Eberl & R. Kaiser

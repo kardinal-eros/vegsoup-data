@@ -5,14 +5,13 @@ A repository of plant species co-occurrence data (vegetation data, phytosociolog
 
 ***This is our vegetation database (spatially and temporally explicit species co-occurrence data). Essentially, it serves as an incubator for collecting data on vegetation plots. Currently, the repository contains a number of unpublished data sets, as well as computerized data taken from the literature.***
 
-The condensed data sets in the folder [mirror](mirror) contain 9,185 relevés (as of January 2027):
+The condensed data sets in the folder [mirror](mirror) contain 8,855 relevés (as of December 2026):
 
 - 4,407 genuine relevés were observed by R. Kaiser and/or T. Eberl.
 - 2,812 relevés originate from literature sources and other authors and were digitized by R. Kaiser.
-- 330 relevés are repetitions of 2019 by L. Bofinger in [berchtesgaden dta](berchtesgaden%20dta).
 - 1,636 relevés are provided by M. Staudinger.
 
-The first three groups involve 2,799 taxa and the last 1,311 taxa (including bryophytes and lichens). Data sets that use their own taxonomy, e.g. lichens or data from other parts of the world, and unfinished data sets are not included in these numbers.
+The first two groups involve 2,800 taxa and the third 1,311 taxa (including bryophytes and lichens). Data sets that use their own taxonomy, e.g. lichens or data from other parts of the world, and unfinished data sets are not included in these numbers.
 
 Up to now, R. Kaiser, M. Staudinger, and T. Eberl are the main contributors. You are welcome to join the project!
 

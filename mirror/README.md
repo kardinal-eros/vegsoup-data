@@ -8,11 +8,10 @@ and Eberl, 2011-2014](#bib-aw); [Kaiser and Eberl, 2011](#bib-aa);
 2019](https://www.zobodat.at/pdf/InatForschOn_67_0001-0023.pdf); [Kaiser
 and Eberl, 2022](#bib-hraw); [Kaiser and Eberl, 2024](#bib-abaa);
 [Kaiser and Eberl, 2010](#bib-bb); [Kaiser, 2007](#bib-ba); [Kaiser and
-Eberl, 2009-2016](#bib-bs); [Beiser, 2014](#bib-Beiser2014); [Kaiser,
-Eberl, and Bofinger, 2009](#bib-bg); [Kaiser and Eberl,
-2007-2017](#bib-bi); [Kaiser, 2015](#bib-bt); [Kaiser and Eberl,
-2007](#bib-bh); [Kaiser, 2007](#bib-bu); [Kaiser, 2007-2013](#bib-bm);
-[Chytrý and Vicherek,
+Eberl, 2009-2016](#bib-bs); [Beiser, 2014](#bib-Beiser2014); [Kaiser and
+Eberl, 2009](#bib-bg); [Kaiser and Eberl, 2007-2017](#bib-bi); [Kaiser,
+2015](#bib-bt); [Kaiser and Eberl, 2007](#bib-bh); [Kaiser,
+2007](#bib-bu); [Kaiser, 2007-2013](#bib-bm); [Chytrý and Vicherek,
 1995](http://www.sci.muni.cz/botany/chytry/Chytry-Vicherek1995_Lesni-vegetace-NP-Podyji.pdf);
 [Chytrý and Vicherek,
 1996](http://www.sci.muni.cz/botany/chytry/Chytry-Vicherek1996_Prirod-Sborn-Zapadomor-Muz-Trebic.pdf);
@@ -194,9 +193,9 @@ Mitteleuropas im Gebiet Röfina‐Davenna (Gemeinden St. Anton i. M.,
 Bartholomäberg) als Basis für die Nominierung als Natura 2000‐Gebiet*.
 Tech. rep. Renat AG, 2014.
 
-<a name=bib-bg></a>[*bg*](#cite-bg) R. Kaiser, T. Eberl, and L.
-Bofinger. “Berchtesgaden”. Grasslands in the Nationalpark Berchtesgaden
-(Bavaria, Germany). 2009.
+<a name=bib-bg></a>[*bg*](#cite-bg) R. Kaiser and T. Eberl.
+“Berchtesgaden”. Grasslands in the Nationalpark Berchtesgaden (Bavaria,
+Germany). 2009.
 
 <a name=bib-bh></a>[*bh*](#cite-bh) R. Kaiser and T. Eberl.
 “Burghausen”. Dry rocky grassland in the Salzach valley near Duttendorf
